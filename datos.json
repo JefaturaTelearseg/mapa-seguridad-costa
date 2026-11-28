@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-11-27T06:00:00-05:00",
-  "actualizado_texto": "viernes 27 nov 2026, 06:00",
+  "actualizado": "2026-11-28T06:00:00-05:00",
+  "actualizado_texto": "sábado 28 nov 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 27 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
+      "texto": "Puná: sin hechos nuevos al 28 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 27 nov (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 17 nov: controles de Policía y FF.AA. en Naranjal y Balao."
+      "texto": "Taura: sin hechos delictivos nuevos al 28 nov. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 16 nov: se ratificó el proyecto de aeropuerto junto a la Base Aérea."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h. Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao. Antecedente cargado: 14 ago 2026, 4 cadáveres y 3 osamentas en La Herradura (límite con Durán)."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h. Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao. Antecedente cargado: 28 mar 2026, Policía y FF.AA. destruyeron un inmueble usado para delinquir."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos en 36 h. Último grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: noche del 27 nov, inundaciones en la bajada de Progreso y El Manantial; precaución en la vía a Puerto Sabana Grande. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
       "tipo": "operativo",
-      "texto": "Apolo 41 (25–26 nov): 26 aprehendidos y 17 armas en 47 intervenciones en Guayaquil, Durán y Samborondón. Expolicía detenido por presuntos vínculos con la Mafia 18 en el distrito Esteros."
+      "texto": "Guayaquil (27 nov): 21 allanamientos y 11 detenidos de una banda de sicariato en Bastión Popular, Malvinas, Sauces, Alborada y La Floresta. Apolo 41 (25–26 nov): 26 aprehendidos y 17 armas en Guayaquil, Durán y Samborondón."
     },
     {
       "tipo": "alta",
-      "texto": "Santa Elena: amenaza de muerte con corona fúnebre a director de una radio de Salinas; suspendió noticieros (26 nov). Manabí: 2 asesinados en un bus en Pedernales (25 nov) y 1 en Charapotó (26 nov). Estado de excepción vigente en ocho provincias, sin toque de queda."
+      "texto": "Santa Elena: amenaza con corona fúnebre a Radio Salinas (24 nov), suspendió noticieros. Manabí: 2 asesinados en un bus en Pedernales (25 nov). Estado de excepción vigente en ocho provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -4914,6 +4914,42 @@
       "detalle": "Amenaza de muerte con una corona fúnebre al director de una radio local; la emisora suspendió sus noticieros. No se nombra banda ni hay detenidos.",
       "fuente": "Vistazo / Extra / Teleamazonas, 26 nov 2026",
       "url": "https://www.vistazo.com/seguridad/2026-11-26-dueno-radio-amenaza-muerte-corona-funebre-santa-elena-LA11338267"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "lugar": "Cantón Yaguachi (sector no precisado)",
+      "lat": -2.095,
+      "lon": -79.695,
+      "fecha": "2026-03-28",
+      "general": true,
+      "quien": "Policía Nacional y Fuerzas Armadas",
+      "detalle": "Durante el toque de queda (vigente desde el 15 mar en Guayas, Los Ríos, El Oro y Santo Domingo), Policía y FF.AA. destruyeron en Yaguachi un inmueble que según las autoridades se usaba para actividades delictivas. En la jornada hubo 65 aprehendidos a nivel nacional (9 en Guayas fuera de Guayaquil). No se nombra banda.",
+      "fuente": "Teleamazonas, 28 mar 2026",
+      "url": "https://www.teleamazonas.com/actualidad/noticias/seguridad/policia-destruye-inmueble-yaguachi-ecuador-113222/"
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Sabana Grande",
+      "lugar": "Bajada de Progreso y sector El Manantial, parroquia Progreso",
+      "lat": -2.42,
+      "lon": -80.37,
+      "fecha": "2026-11-27",
+      "quien": "Empresa municipal de Guayaquil (reporte de lluvias)",
+      "detalle": "Hecho climático, no delictivo: en la noche, fuerte lluvia causó inundaciones en la bajada de Progreso, el sector El Manantial y otra zona de Progreso, además de Cerecita y el recinto San Isidro. Precaución en la vía Progreso – Puerto Sabana Grande para traslados y relevos de guardias.",
+      "fuente": "Primicias, 27 nov 2026",
+      "url": "https://www.primicias.ec/sociedad/lluvias-fenomeno-elnino-27noviembre-inundaciones-machala-clima-ecuador-138111/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Bastión Popular, Malvinas, El Cóndor, Sauces, Colinas de la Alborada y La Floresta (Guayaquil)",
+      "lat": -2.1,
+      "lon": -79.92,
+      "fecha": "2026-11-27",
+      "quien": "Fiscalía y Policía Nacional (Policía Judicial del Guayas)",
+      "detalle": "Madrugada: 21 allanamientos contra una banda dedicada principalmente al sicariato; 11 detenidos. Decomiso de municiones de varios calibres, réplicas de armas, droga y dinero. La fuente no nombra la banda.",
+      "fuente": "El Comercio, 28 nov 2026",
+      "url": "https://www.elcomercio.com/actualidad/seguridad/detenidos-operativo-guayaquil-policia-ecuador/"
     }
   ],
   "zonas_criticas": [
@@ -4933,7 +4969,7 @@
       "lat": -2.495,
       "lon": -80.2,
       "radio_m": 9000,
-      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate.",
+      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial.",
       "fuente": "El Universo / Expreso",
       "url": "https://www.expreso.ec/justicia/hallan-16-fusiles-operativo-camaronera-guayas-hay-4-detenidos-294966.html"
     },
