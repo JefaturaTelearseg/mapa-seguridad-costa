@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-11-28T06:00:00-05:00",
-  "actualizado_texto": "sábado 28 nov 2026, 06:00",
+  "actualizado": "2026-11-29T06:00:00-05:00",
+  "actualizado_texto": "domingo 29 nov 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 28 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
+      "texto": "Puná: sin hechos nuevos al 29 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 28 nov. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 16 nov: se ratificó el proyecto de aeropuerto junto a la Base Aérea."
+      "texto": "Taura: sin hechos delictivos nuevos al 29 nov. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 16 nov: se ratificó el proyecto de aeropuerto junto a la Base Aérea."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h. Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao. Antecedente cargado: 28 mar 2026, Policía y FF.AA. destruyeron un inmueble usado para delinquir."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 29 nov). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: noche del 27 nov, inundaciones en la bajada de Progreso y El Manantial; precaución en la vía a Puerto Sabana Grande. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 29 nov. 27 nov: inundaciones en la bajada de Progreso y El Manantial (vía a Puerto Sabana Grande). Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
       "tipo": "operativo",
-      "texto": "Guayaquil (27 nov): 21 allanamientos y 11 detenidos de una banda de sicariato en Bastión Popular, Malvinas, Sauces, Alborada y La Floresta. Apolo 41 (25–26 nov): 26 aprehendidos y 17 armas en Guayaquil, Durán y Samborondón."
+      "texto": "Hoy 29 nov, elecciones seccionales: fronteras con Colombia y Perú cerradas por orden del Gobierno y despliegue de Policía y FF.AA. en recintos. 27 nov: Fiscalía allanó 5 inmuebles en Guayaquil y Samborondón; 21 allanamientos y 11 detenidos de una banda de sicariato en el norte de Guayaquil."
     },
     {
       "tipo": "alta",
-      "texto": "Santa Elena: amenaza con corona fúnebre a Radio Salinas (24 nov), suspendió noticieros. Manabí: 2 asesinados en un bus en Pedernales (25 nov). Estado de excepción vigente en ocho provincias, sin toque de queda."
+      "texto": "Estado de excepción vigente (Decreto 532) en El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Santa Elena, Pichincha y Santo Domingo, sin toque de queda. Semana del 19–25 nov: unos 56 asesinatos reportados por la prensa, incluida la Refinería La Libertad (24 nov)."
     }
   ],
   "toque_de_queda": null,
@@ -1169,6 +1169,18 @@
     }
   ],
   "eventos": [
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil y Samborondón (Guayas), sectores no precisados",
+      "lat": -2.15,
+      "lon": -79.88,
+      "fecha": "2026-11-27",
+      "quien": "Fiscalía General del Estado",
+      "detalle": "Allanamiento de cinco inmuebles en Guayaquil y Samborondón. El avance de la nota no precisa detenidos, decomisos ni la banda investigada.",
+      "fuente": "Primicias, 27 nov 2026",
+      "url": "https://www.primicias.ec/sucesos/allanamientos-guayaquil-samborondon-operativo-fiscalia-guayas-138110/",
+      "general": true
+    },
     {
       "tipo": "operativo",
       "lugar": "Naranjal y Balao (Guayas), diferentes sectores",
