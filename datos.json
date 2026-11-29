@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-11-29T06:00:00-05:00",
-  "actualizado_texto": "domingo 29 nov 2026, 06:00",
+  "actualizado": "2026-11-29T18:00:00-05:00",
+  "actualizado_texto": "domingo 29 nov 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 29 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
+      "texto": "Puná: sin hechos nuevos al 29 nov (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo; sin detenidos. 28 oct: se hundió la estación guardacostas flotante al sur de la isla."
     },
     {
       "tipo": "camaronera",
@@ -20,7 +20,7 @@
     },
     {
       "tipo": "operativo",
-      "texto": "Hoy 29 nov, elecciones seccionales: fronteras con Colombia y Perú cerradas por orden del Gobierno y despliegue de Policía y FF.AA. en recintos. 27 nov: Fiscalía allanó 5 inmuebles en Guayaquil y Samborondón; 21 allanamientos y 11 detenidos de una banda de sicariato en el norte de Guayaquil."
+      "texto": "29 nov, elecciones seccionales: balance nacional de 271 detenidos por boletas de captura y 67 incidencias atendidas por FF.AA.; en la Zona 8, 2.500 policías en 516 recintos. 28 nov: 2 asesinatos en Manta–Montecristi (461 en el año en ese distrito) y 1 en Portoviejo."
     },
     {
       "tipo": "alta",
@@ -4962,6 +4962,64 @@
       "detalle": "Madrugada: 21 allanamientos contra una banda dedicada principalmente al sicariato; 11 detenidos. Decomiso de municiones de varios calibres, réplicas de armas, droga y dinero. La fuente no nombra la banda.",
       "fuente": "El Comercio, 28 nov 2026",
       "url": "https://www.elcomercio.com/actualidad/seguridad/detenidos-operativo-guayaquil-policia-ecuador/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Zona 8: Guayaquil, Durán y Samborondón (recintos electorales)",
+      "lat": -2.19,
+      "lon": -79.89,
+      "fecha": "2026-11-29",
+      "quien": "Policía Nacional",
+      "general": true,
+      "detalle": "Elecciones seccionales: desde el 28 nov, 2.500 policías en 516 recintos y operativos «convoy» y «megaconvoy». Balance de la mañana del 29 nov: 131 citaciones por ley seca (20 por venta de alcohol) y 8 aprehendidos; la fuente no precisa delitos ni sectores.",
+      "fuente": "Metro Ecuador, 29 nov 2026",
+      "url": "https://www.metroecuador.com.ec/noticias/2026/11/29/elecciones-2026-131-citaciones-por-ley-seca-y-ocho-aprehendidos-en-la-zona-8-de-guayaquil/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayas (balance de la jornada electoral, sectores no precisados)",
+      "lat": -2.17,
+      "lon": -79.92,
+      "fecha": "2026-11-29",
+      "quien": "ECU 911, Policía Nacional y Fuerzas Armadas",
+      "general": true,
+      "detalle": "Jornada electoral (07:00–14:00): 2.403 emergencias en el país, 541 en Guayas (382 en Guayaquil), la mayoría de seguridad ciudadana. A nivel nacional: 271 detenidos por boletas de captura, 7 aprehendidos en flagrancia y 1.170 citaciones electorales; las FF.AA. atendieron 67 incidencias (una en Esmeraldas con seguimiento especial). Sin muertos ni heridos reportados.",
+      "fuente": "El Comercio, 29 nov 2026",
+      "url": "https://www.elcomercio.com/elecciones/ecu-911-emergencias-elecciones-ecuador-29-noviembre/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Manta y Montecristi (Manabí), sectores no precisados",
+      "lat": -0.98,
+      "lon": -80.7,
+      "fecha": "2026-11-28",
+      "quien": "Policía Nacional (distrito Manta)",
+      "general": true,
+      "detalle": "Noche del sábado: 2 ataques armados en Manta y Montecristi dejaron 2 hombres muertos; el distrito policial Manta suma 461 muertes violentas en 2026. Sin más detalles públicos.",
+      "fuente": "El Diario, 29 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/dos-nuevos-asesinatos-elevan-a-461-las-muertes-violentas-en-el-distrito-policial-manta-29112026"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Zona urbana de Portoviejo (Manabí)",
+      "lat": -1.054,
+      "lon": -80.454,
+      "fecha": "2026-11-28",
+      "quien": "Policía Nacional / Dinased",
+      "detalle": "En la noche, un atacante disparó varias veces contra un hombre en la calle y huyó; la víctima murió en la vereda. Sin detenidos; la Dinased investiga. La fuente no nombra banda.",
+      "fuente": "El Diario, 29 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/hombre-es-asesinado-por-un-sicario-en-portoviejo-29112026"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Machala (El Oro) – captura en Lima, Perú",
+      "lat": -3.258,
+      "lon": -79.955,
+      "fecha": "2026-11-27",
+      "quien": "Policía Nacional (GCO) con la Policía del Perú",
+      "detalle": "Noche del 27 nov: capturado en Lima el segundo más buscado de El Oro, con notificación roja de Interpol y procesos por asesinato y delincuencia organizada por un hecho violento en Machala (marzo 2022).",
+      "fuente": "Notimundo, 28 nov 2026",
+      "url": "https://fmmundo.com/notimundo/actualidad/detienen-peru-segundo-mas-buscado-oro-n90183"
     }
   ],
   "zonas_criticas": [
