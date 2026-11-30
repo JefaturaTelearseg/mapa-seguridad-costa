@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-11-30T06:00:00-05:00",
-  "actualizado_texto": "lunes 30 nov 2026, 06:00",
+  "actualizado": "2026-11-30T18:00:00-05:00",
+  "actualizado_texto": "lunes 30 nov 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 30 nov (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo. Se suma al mapa el antecedente de jun 2026: uno de los 6 guardias de custodia de camarón desaparecidos apareció sin vida cerca de la isla."
+      "texto": "Puná: sin hechos nuevos al 30 nov (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo. Se suma al mapa el antecedente de jun 2026: uno de los 6 guardias de custodia de camarón desaparecidos apareció sin vida cerca de la isla."
     },
     {
       "tipo": "camaronera",
@@ -19,8 +19,8 @@
       "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 30 nov. 27 nov: inundaciones en la bajada de Progreso y El Manantial (vía a Puerto Sabana Grande). Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
-      "tipo": "operativo",
-      "texto": "29 nov: en Machala, Operativo Fénix 681 capturó a 3 presuntos extorsionadores (vinculados a Los Lobos) durante un atentado armado. En Manabí, al menos 7 asesinatos en las horas previas a las elecciones (Paján, Sucre, Jipijapa, Manta, Portoviejo)."
+      "tipo": "critica",
+      "texto": "30 nov: masacre en el barrio La Unión de Puerto Bolívar (Machala): 5 muertos de una misma familia que habría sido extorsionada. Además, el operativo Némesis I dejó 7 detenidos en El Oro, Guayas, Loja y Santa Elena."
     },
     {
       "tipo": "alta",
@@ -5077,6 +5077,29 @@
       "detalle": "La Policía confirmó al menos 7 asesinatos en Manabí entre el 28 nov y la madrugada del 29 nov (cantones Paján, Sucre, Jipijapa, Manta y Portoviejo); 6 de ellos con arma de fuego. 17 personas sancionadas por incumplir la ley seca. La fuente no detalla los sectores de Paján y Jipijapa.",
       "fuente": "Primicias, 29 nov 2026",
       "url": "https://www.primicias.ec/sucesos/horas-previas-elecciones-seccionales-ecuador-asesinatos-manabi-138254/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio La Unión, parroquia Puerto Bolívar (Machala, El Oro)",
+      "lat": -3.262,
+      "lon": -80.005,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional (Dinased, Criminalística)",
+      "detalle": "Masacre: un ataque armado dentro de una vivienda dejó 5 fallecidos (4 hombres y 1 mujer) del mismo núcleo familiar. Información preliminar: la familia había sido extorsionada. Sin detenidos ni banda nombrada.",
+      "fuente": "El Diario, 30 nov 2026",
+      "url": "https://eldiario.ec/seguridad/cinco-personas-fueron-asesinadas-en-una-vivienda-de-puerto-bolivar-en-machala-30112026"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "El Oro, Guayas, Loja y Santa Elena (22 allanamientos, sectores no precisados)",
+      "lat": -3.26,
+      "lon": -79.96,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional, Ministerio del Interior y Fiscalía (14 fiscales)",
+      "detalle": "Operativo Némesis I: 22 allanamientos, 7 detenidos; se intervino una empresa de seguridad privada y dos celdas de un centro penitenciario. Se identificaron operaciones financieras por unos USD 12,4 millones en 18 meses de investigación (no es dinero incautado). La fuente no nombra la organización.",
+      "fuente": "El Diario, 30 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/policia-identifica-operaciones-financieras-por-usd-12-4-millones-en-presunta-red-de-alias-saoko-30112026/",
+      "general": true
     }
   ],
   "zonas_criticas": [
