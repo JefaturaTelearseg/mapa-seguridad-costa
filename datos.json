@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-11-30T18:00:00-05:00",
-  "actualizado_texto": "lunes 30 nov 2026, 18:00",
+  "actualizado": "2026-12-01T06:00:00-05:00",
+  "actualizado_texto": "martes 1 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 30 nov (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo. Se suma al mapa el antecedente de jun 2026: uno de los 6 guardias de custodia de camarón desaparecidos apareció sin vida cerca de la isla."
+      "texto": "Puná: sin hechos nuevos al 1 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo. Se suma al mapa el antecedente de jul 2021: un pescador asesinado por piratas cerca de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 30 nov. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 16 nov: se ratificó el proyecto de aeropuerto junto a la Base Aérea."
+      "texto": "Taura: sin hechos delictivos nuevos al 1 dic. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 30 nov). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 1 dic). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 30 nov. 27 nov: inundaciones en la bajada de Progreso y El Manantial (vía a Puerto Sabana Grande). Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 1 dic. 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
       "tipo": "critica",
-      "texto": "30 nov: masacre en el barrio La Unión de Puerto Bolívar (Machala): 5 muertos de una misma familia que habría sido extorsionada. Además, el operativo Némesis I dejó 7 detenidos en El Oro, Guayas, Loja y Santa Elena."
+      "texto": "El Oro: masacre de 5 familiares en Puerto Bolívar (madrugada del 30 nov) y, horas antes, un cantante urbano asesinado en la av. 25 de Junio de Machala. 30 nov: 22 detenidos por extorsión en 9 provincias (operativos Libertad)."
     },
     {
       "tipo": "alta",
@@ -5085,8 +5085,8 @@
       "lon": -80.005,
       "fecha": "2026-11-30",
       "quien": "Policía Nacional (Dinased, Criminalística)",
-      "detalle": "Masacre: un ataque armado dentro de una vivienda dejó 5 fallecidos (4 hombres y 1 mujer) del mismo núcleo familiar. Información preliminar: la familia había sido extorsionada. Sin detenidos ni banda nombrada.",
-      "fuente": "El Diario, 30 nov 2026",
+      "detalle": "Masacre: un ataque armado dentro de una vivienda dejó 5 fallecidos (4 hombres y 1 mujer) del mismo núcleo familiar. Información preliminar: la familia había sido extorsionada. Sin detenidos ni banda nombrada. Según el registro policial, ocurrió hacia las 03:57; los familiares oyeron motos huir; uno de los 5 fallecidos tenía antecedentes.",
+      "fuente": "El Diario, 30 nov 2026 · Teleamazonas, 30 nov 2026",
       "url": "https://eldiario.ec/seguridad/cinco-personas-fueron-asesinadas-en-una-vivienda-de-puerto-bolivar-en-machala-30112026"
     },
     {
@@ -5099,6 +5099,65 @@
       "detalle": "Operativo Némesis I: 22 allanamientos, 7 detenidos; se intervino una empresa de seguridad privada y dos celdas de un centro penitenciario. Se identificaron operaciones financieras por unos USD 12,4 millones en 18 meses de investigación (no es dinero incautado). La fuente no nombra la organización.",
       "fuente": "El Diario, 30 nov 2026",
       "url": "https://www.eldiario.ec/seguridad/policia-identifica-operaciones-financieras-por-usd-12-4-millones-en-presunta-red-de-alias-saoko-30112026/",
+      "general": true
+    },
+    {
+      "tipo": "camaronera",
+      "lugar": "Zona de pesca cerca de la Isla Puná (persecución hacia Puerto Bolívar)",
+      "lat": -2.78,
+      "lon": -80.25,
+      "fecha": "2021-07-07",
+      "quien": "Delincuentes armados (piratas); sin banda identificada",
+      "detalle": "En la tarde, cuatro asaltantes armados interceptaron una embarcación con cuatro pescadores cerca de Puná; un pescador que se resistió murió de un disparo en el pecho. Pescadores del sector persiguieron a los asaltantes: tres fueron capturados por los moradores y su lancha fue quemada.",
+      "fuente": "Extra, 8 jul 2021",
+      "url": "https://www.extra.ec/noticia/actualidad/piratas-acecho-golfo-guayaquil-54640.html",
+      "zona": "Puná",
+      "antecedente": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Av. 25 de Junio, Machala (El Oro)",
+      "lat": -3.262,
+      "lon": -79.955,
+      "fecha": "2026-11-29",
+      "quien": "Atacantes no identificados",
+      "detalle": "Hacia las 22:00 del domingo dispararon contra un cantante urbano de 29 años que conducía por la avenida 25 de Junio; su vehículo se impactó contra un poste y murió. Horas después ocurrió la masacre de Puerto Bolívar. Sin detenidos ni móvil establecido.",
+      "fuente": "Vistazo, 30 nov 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-11-30-registran-multiples-asesinatos-familia-cantante-urbano-machala-PH11346018"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Mirador de San Mateo, Manta (Manabí)",
+      "lat": -0.958,
+      "lon": -80.79,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional",
+      "detalle": "Un policía repelió un asalto (abordaje) armado: un presunto asaltante murió y otra persona quedó herida. En el lugar se halló un arma de juguete.",
+      "fuente": "El Diario, 30 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/un-hombre-fue-abatido-por-la-policia-en-el-mirador-de-san-mateo-en-manta-30112026"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Manabí y Santo Domingo (Zona 4), sectores no precisados",
+      "lat": -1.054,
+      "lon": -80.454,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional (Zona 4)",
+      "detalle": "Balance de controles durante la ley seca de las elecciones (27 nov 12:00 a 30 nov 12:00): 74 detenidos y 58 citaciones; en Manabí 44 detenidos y 2 adolescentes aislados. 49 tenían boletas de captura vigentes.",
+      "fuente": "El Diario, 30 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/controles-durante-la-jornada-electoral-dejaron-74-detenidos-y-58-citaciones-en-manabi-y-santo-domingo-30112026/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Santa Elena, El Oro, Esmeraldas, Manabí y Los Ríos (sectores no precisados)",
+      "lat": -2.226,
+      "lon": -80.858,
+      "fecha": "2026-11-30",
+      "quien": "Ministerio del Interior / UNASE (operativos Libertad)",
+      "detalle": "Nueve operativos antiextorsión en varias provincias (también Santo Domingo, Carchi, Imbabura y Quito): 22 detenidos, 2 víctimas liberadas ilesas y se evitó el pago de unos USD 99.000. Entre los aprehendidos hay 2 adolescentes.",
+      "fuente": "El Universo, 30 nov 2026",
+      "url": "https://www.eluniverso.com/politica/seguridad/policia-detiene-a-22-personas-por-extorsion-en-operativos-ejecutados-en-nueve-provincias-y-quito-nota/",
       "general": true
     }
   ],
@@ -5155,7 +5214,7 @@
       "lat": -2.86,
       "lon": -80.12,
       "radio_m": 13000,
-      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo.",
+      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná.",
       "fuente": "Primicias, 29 oct 2026",
       "url": "https://www.primicias.ec/sucesos/estacion-guardacostas-armada-hundimiento-incendio-isla-puna-guayaquil-135955/",
       "zona": "Puná"
