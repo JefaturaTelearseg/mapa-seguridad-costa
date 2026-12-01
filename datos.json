@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-01T06:00:00-05:00",
-  "actualizado_texto": "martes 1 dic 2026, 06:00",
+  "actualizado": "2026-12-01T18:00:00-05:00",
+  "actualizado_texto": "martes 1 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos nuevos al 1 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo. Se suma al mapa el antecedente de jul 2021: un pescador asesinado por piratas cerca de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 1 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo. 30 nov–1 dic: lluvias moderadas sobre la isla (INAMHI/COE)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 1 dic. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Taura: sin hechos delictivos nuevos al 1 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 1 dic). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 1 dic, 18:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 1 dic. 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 1 dic (18:00). 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
       "tipo": "critica",
-      "texto": "El Oro: masacre de 5 familiares en Puerto Bolívar (madrugada del 30 nov) y, horas antes, un cantante urbano asesinado en la av. 25 de Junio de Machala. 30 nov: 22 detenidos por extorsión en 9 provincias (operativos Libertad)."
+      "texto": "1 dic: dos estudiantes presuntamente secuestrados afuera de un colegio en Portoviejo; Policía en búsqueda. El Oro sigue golpeado por la masacre de 5 familiares en Puerto Bolívar (30 nov)."
     },
     {
-      "tipo": "alta",
-      "texto": "Estado de excepción vigente (renovado el 11 nov por 30 días) en El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Santa Elena, Pichincha y Santo Domingo, sin toque de queda."
+      "tipo": "operativo",
+      "texto": "1 dic: casi 1 t de cocaína en contenedores de fruta en el puerto de Posorja (Fénix 0685). Balance policial: 54 detenidos y 15 secuestrados liberados en 29 operativos. Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -1169,6 +1169,41 @@
     }
   ],
   "eventos": [
+    {
+      "tipo": "operativo",
+      "lugar": "Puerto de Posorja (Guayaquil, Guayas)",
+      "lat": -2.705,
+      "lon": -80.25,
+      "fecha": "2026-12-01",
+      "quien": "Policía Nacional (operativo Fénix 0685)",
+      "detalle": "En la madrugada, con orden judicial, agentes revisaron dos contenedores de fruta con destino a Países Bajos: 2.156 cajas contaminadas con cocaína, unos 1.078 kg (cerca de 10,7 millones de dosis, avaluadas en USD 50,3 millones según el Ministerio del Interior). No se reportaron detenidos.",
+      "fuente": "EFE / ABC Color, 1 dic 2026",
+      "url": "https://www.abc.com.py/internacionales/2026/12/01/ecuador-incauta-una-tonelada-de-cocaina-oculta-en-contenedores-que-iban-a-los-paises-bajos/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Portoviejo (Manabí), afueras de un colegio particular",
+      "lat": -1.054,
+      "lon": -80.454,
+      "fecha": "2026-12-01",
+      "quien": "Desconocidos",
+      "detalle": "En la mañana, dos estudiantes (de unos 12 y 17 años, según datos preliminares) fueron interceptados y presuntamente secuestrados afuera de su colegio antes de entrar a clases. La Policía mantenía un operativo de búsqueda en varios sectores; sin detenidos reportados. Noticia en desarrollo.",
+      "fuente": "El Diario, 1 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/dos-estudiantes-fueron-presuntamente-secuestrados-antes-de-entrar-a-clases-policia-mantiene-operativo-01122026/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Los Ríos, Guayas, El Oro, Manabí, Esmeraldas, Santo Domingo y otras provincias (sectores no precisados)",
+      "lat": -1.8,
+      "lon": -79.53,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional",
+      "detalle": "Balance de 29 operativos contra el secuestro y la extorsión: 54 detenidos y 15 víctimas liberadas; 28 detenidos vinculados a Los Lobos, Los Tiguerones y Los Choneros. En la Costa se cita una captura de 2 personas en Rioverde (Esmeraldas). Decomiso: 37 celulares, 3 armas de fuego y 9 cartuchos; la Policía estima que se evitaron pagos por unos USD 416.800.",
+      "fuente": "El Diario, 1 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/54-detenidos-y-15-personas-liberadas-tras-operativos-contra-el-secuestro-y-la-extorsion-en-varias-provincias-del-pais-01122026/",
+      "general": true
+    },
     {
       "tipo": "operativo",
       "lugar": "Guayaquil y Samborondón (Guayas), sectores no precisados",
@@ -5247,5 +5282,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE"
 }
