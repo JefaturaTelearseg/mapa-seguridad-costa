@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-02T06:00:00-05:00",
-  "actualizado_texto": "miércoles 2 dic 2026, 06:00",
+  "actualizado": "2026-12-02T18:00:00-05:00",
+  "actualizado_texto": "miércoles 2 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 2 dic (06:00). Último: noche del 16 nov, disparos e incendio de embarcaciones en el atracadero de Barrio Lindo (El Comercio reporta 2 lanchas atacadas). 2 dic: lluvias leves previstas en la isla (INAMHI)."
+      "texto": "Puná: sin hechos delictivos nuevos al 2 dic (18:00). Último: noche del 16 nov, disparos e incendio de embarcaciones en el atracadero de Barrio Lindo (2 lanchas atacadas). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 2 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso, Durán, Playas y Guayaquil: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Taura: sin hechos delictivos nuevos al 2 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 2 dic, 06:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 2 dic (06:00). 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 2 dic, 18:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "critica",
-      "texto": "El Oro: tras la masacre de 5 familiares en Puerto Bolívar (30 nov), un adolescente de 16 años fue asesinado en Florida 5, sur de Machala. Portoviejo: sigue la búsqueda de 2 estudiantes presuntamente secuestrados (1 dic)."
+      "texto": "Machala: la Policía atribuye la masacre de 5 personas en Puerto Bolívar (30 nov) a una represalia por el crimen de un cantante urbano; disputa Lobos–Águilas. Durán: mujer asesinada en su casa en El Recreo (30 nov)."
     },
     {
       "tipo": "operativo",
-      "texto": "1 dic: prisión preventiva para 7 detenidos de Némesis I (lavado, USD 12,4 M; Fiscalía los vincula a Sao Box). Ejército detuvo a 3 de un GAO en El Desquite (Los Ríos). Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "2 dic: 23 detenidos en dos operativos (Libertador 08 y Fénix): cae una red con policías activos que usaba información reservada para asesinatos, secuestros y robo de armas. Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -773,13 +773,14 @@
       "bandas": [
         "lobos",
         "choneros",
-        "saobox"
+        "saobox",
+        "aguilas"
       ],
       "disputa": true,
-      "fecha": "2026-10-31",
-      "detalle": "Primicias (29 oct 2026) nombra a Los Lobos, Lobos Espejo, Sao Box y Los Choneros en disputa por el microtráfico, con ataques coordinados en moto; Puerto Bolívar es el distrito más violento y Las Kattyas (norte) también es foco. 406 muertes violentas de enero a septiembre de 2026 (+52,6 %). Entre el 26 y el 28 oct no hubo homicidios: la Policía lo atribuye a las inundaciones. 31 oct 2026: explosivo detonado en un camión de gas en el barrio Autoridad Portuaria de Puerto Bolívar; la Policía lo atribuye a la disputa Lobos–Sao Box.",
-      "fuente": "El Comercio, 31 oct 2026",
-      "url": "https://www.elcomercio.com/actualidad/seguridad/camion-de-gas-domestico-en-puerto-bolivar-atentado-recompensas-2026/"
+      "fecha": "2026-12-02",
+      "detalle": "Primicias (29 oct 2026) nombra a Los Lobos, Lobos Espejo, Sao Box y Los Choneros en disputa por el microtráfico, con ataques coordinados en moto; Puerto Bolívar es el distrito más violento y Las Kattyas (norte) también es foco. 406 muertes violentas de enero a septiembre de 2026 (+52,6 %). Entre el 26 y el 28 oct no hubo homicidios: la Policía lo atribuye a las inundaciones. 31 oct 2026: explosivo detonado en un camión de gas en el barrio Autoridad Portuaria de Puerto Bolívar; la Policía lo atribuye a la disputa Lobos–Sao Box. 2 dic 2026: la Policía atribuye la masacre de 5 personas en Puerto Bolívar (30 nov) a una represalia; El Diario la enmarca en la disputa territorial entre Los Lobos y Las Águilas en Machala y vincula a las víctimas con Sao Box. El Oro suma 964 muertes violentas en 2026.",
+      "fuente": "El Diario, 2 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/masacre-en-puerto-bolivar-en-represalia-por-crimen-artista-urbano-tiwinza-02122026/"
     },
     {
       "id": "pasaje",
@@ -5120,9 +5121,9 @@
       "lon": -80.005,
       "fecha": "2026-11-30",
       "quien": "Policía Nacional (Dinased, Criminalística)",
-      "detalle": "Masacre: un ataque armado dentro de una vivienda dejó 5 fallecidos (4 hombres y 1 mujer) del mismo núcleo familiar. Información preliminar: la familia había sido extorsionada. Sin detenidos ni banda nombrada. Según el registro policial, ocurrió hacia las 03:57; los familiares oyeron motos huir; uno de los 5 fallecidos tenía antecedentes.",
-      "fuente": "El Diario, 30 nov 2026 · Teleamazonas, 30 nov 2026",
-      "url": "https://eldiario.ec/seguridad/cinco-personas-fueron-asesinadas-en-una-vivienda-de-puerto-bolivar-en-machala-30112026"
+      "detalle": "Masacre: un ataque armado dentro de una vivienda dejó 5 fallecidos (4 hombres y 1 mujer; dos eran hermanos). Ocurrió hacia las 03:00; varios atacantes llegaron en motos y huyeron; unos 15 casquillos 9 mm. Según la Policía (Zona 7, 2 dic), habría sido una represalia por el asesinato de un cantante urbano la noche del 29 nov en Machala; las víctimas pertenecerían a un grupo rival y el medio vincula a las víctimas con Sao Box, en el marco de la disputa entre Los Lobos y Las Águilas. Sin detenidos. El Oro suma 964 muertes violentas en 2026.",
+      "fuente": "El Diario, 30 nov y 2 dic 2026 · Teleamazonas, 30 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/masacre-en-puerto-bolivar-en-represalia-por-crimen-artista-urbano-tiwinza-02122026/"
     },
     {
       "tipo": "operativo",
@@ -5230,6 +5231,42 @@
       "fuente": "Primicias, 1 sep 2025",
       "url": "https://www.primicias.ec/sucesos/ataque-golfo-guayaquil-militares-fuerzas-armadas-operativo-104180/",
       "general": true
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Sabana Grande",
+      "general": true,
+      "lugar": "Parroquia Progreso (Guayas) y otros sectores: Nueva Prosperina, Pascuales y Portete (Guayaquil), Durán y Playas",
+      "lat": -2.43,
+      "lon": -80.3,
+      "fecha": "2026-12-01",
+      "quien": "Policía Nacional (unidades especializadas) con la Fiscalía",
+      "detalle": "Operativo Fénix 0686: allanamientos en varios sectores, entre ellos Progreso, dejaron 13 detenidos (11 mujeres y 2 hombres) por un secuestro extorsivo ocurrido el 27 mar 2026 en el sector La Ladrillera (Nueva Prosperina), donde unos 12 armados en motos se llevaron a un empresario y luego exigieron USD 130.000. Se decomisaron 13 celulares y una moto. La fuente no precisa el sector exacto de Progreso ni nombra banda.",
+      "fuente": "El Diario, 2 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/allanamientos-en-guayas-dejan-13-detenidos-por-secuestro-extorsivo-02122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cdla. El Recreo (4.ª etapa), Durán",
+      "lat": -2.19,
+      "lon": -79.83,
+      "fecha": "2026-11-30",
+      "quien": "Policía Nacional (Dinased)",
+      "detalle": "En la tarde, un hombre llegó en moto, forzó la puerta de una vivienda y mató a tiros a una mujer de 27 años. Sin detenidos; móvil desconocido.",
+      "fuente": "Extra, 2 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/ataque-armado-termino-vida-joven-27-anos-duran-169664.html"
+    },
+    {
+      "tipo": "operativo",
+      "general": true,
+      "lugar": "Guayaquil (16 allanamientos) y operativo en Guayas, Los Ríos, Manabí, Tungurahua y Napo",
+      "lat": -2.17,
+      "lon": -79.9,
+      "fecha": "2026-12-02",
+      "quien": "Policía Nacional · Ministerio del Interior",
+      "detalle": "Madrugada: dos operativos contra el crimen organizado con 23 detenidos. Libertador 08: 8 detenidos (entre ellos policías activos y un exagente) en 15 allanamientos contra una red que usaba información policial reservada para planificar asesinatos, secuestros, tráfico de armas y robos; se le vincula al robo de unas 52 armas policiales en Puyo (nov 2025), un asesinato en Daule (feb 2026) y un intento de robo de droga incautada en Babahoyo (abr 2026). Operativo Fénix: 15 detenidos en 16 allanamientos en Guayaquil. Sin bandas nombradas.",
+      "fuente": "Extra, 2 dic 2026 · Policía Nacional, 2 dic 2026",
+      "url": "https://www.extra.ec/noticia/justicia/ocho-detenidos-ecuador-presuntos-vinculos-red-criminal-integrada-policias-169676.html"
     }
   ],
   "zonas_criticas": [
@@ -5249,7 +5286,7 @@
       "lat": -2.495,
       "lon": -80.2,
       "radio_m": 9000,
-      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial.",
+      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial. 1 dic 2026: operativo Fénix 0686 con allanamientos en Progreso y otros sectores (13 detenidos por un secuestro extorsivo de marzo en Guayaquil).",
       "fuente": "El Universo / Expreso",
       "url": "https://www.expreso.ec/justicia/hallan-16-fusiles-operativo-camaronera-guayas-hay-4-detenidos-294966.html"
     },
