@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-01T18:00:00-05:00",
-  "actualizado_texto": "martes 1 dic 2026, 18:00",
+  "actualizado": "2026-12-02T06:00:00-05:00",
+  "actualizado_texto": "miércoles 2 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 1 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha con combustible en el atracadero de Barrio Lindo. 30 nov–1 dic: lluvias moderadas sobre la isla (INAMHI/COE)."
+      "texto": "Puná: sin hechos delictivos nuevos al 2 dic (06:00). Último: noche del 16 nov, disparos e incendio de embarcaciones en el atracadero de Barrio Lindo (El Comercio reporta 2 lanchas atacadas). 2 dic: lluvias leves previstas en la isla (INAMHI)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 1 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Taura: sin hechos delictivos nuevos al 2 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 1 dic, 18:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 2 dic, 06:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 1 dic (18:00). 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 2 dic (06:00). 27 nov: inundaciones en la bajada de Progreso y El Manantial. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
     },
     {
       "tipo": "critica",
-      "texto": "1 dic: dos estudiantes presuntamente secuestrados afuera de un colegio en Portoviejo; Policía en búsqueda. El Oro sigue golpeado por la masacre de 5 familiares en Puerto Bolívar (30 nov)."
+      "texto": "El Oro: tras la masacre de 5 familiares en Puerto Bolívar (30 nov), un adolescente de 16 años fue asesinado en Florida 5, sur de Machala. Portoviejo: sigue la búsqueda de 2 estudiantes presuntamente secuestrados (1 dic)."
     },
     {
       "tipo": "operativo",
-      "texto": "1 dic: casi 1 t de cocaína en contenedores de fruta en el puerto de Posorja (Fénix 0685). Balance policial: 54 detenidos y 15 secuestrados liberados en 29 operativos. Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "1 dic: prisión preventiva para 7 detenidos de Némesis I (lavado, USD 12,4 M; Fiscalía los vincula a Sao Box). Ejército detuvo a 3 de un GAO en El Desquite (Los Ríos). Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5131,8 +5131,8 @@
       "lon": -79.96,
       "fecha": "2026-11-30",
       "quien": "Policía Nacional, Ministerio del Interior y Fiscalía (14 fiscales)",
-      "detalle": "Operativo Némesis I: 22 allanamientos, 7 detenidos; se intervino una empresa de seguridad privada y dos celdas de un centro penitenciario. Se identificaron operaciones financieras por unos USD 12,4 millones en 18 meses de investigación (no es dinero incautado). La fuente no nombra la organización.",
-      "fuente": "El Diario, 30 nov 2026",
+      "detalle": "Operativo Némesis I: 22 allanamientos, 7 detenidos; se intervino una empresa de seguridad privada y dos celdas de un centro penitenciario. Se identificaron operaciones por unos USD 12,4 millones en 65 cuentas (no es dinero incautado). 1 dic: prisión preventiva para los 7 por lavado de activos; según la Fiscalía pertenecen a Sao Box.",
+      "fuente": "El Diario, 30 nov 2026; EFE/Infobae, 1 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/policia-identifica-operaciones-financieras-por-usd-12-4-millones-en-presunta-red-de-alias-saoko-30112026/",
       "general": true
     },
@@ -5193,6 +5193,42 @@
       "detalle": "Nueve operativos antiextorsión en varias provincias (también Santo Domingo, Carchi, Imbabura y Quito): 22 detenidos, 2 víctimas liberadas ilesas y se evitó el pago de unos USD 99.000. Entre los aprehendidos hay 2 adolescentes.",
       "fuente": "El Universo, 30 nov 2026",
       "url": "https://www.eluniverso.com/politica/seguridad/policia-detiene-a-22-personas-por-extorsion-en-operativos-ejecutados-en-nueve-provincias-y-quito-nota/",
+      "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Florida 5, sur de Machala (El Oro)",
+      "lat": -3.285,
+      "lon": -79.955,
+      "fecha": "2026-11-30",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "En la tarde, dos hombres en una moto eléctrica dispararon contra un adolescente de 16 años que circulaba en un vehículo similar; murió en el sitio. Criminalística recogió 5 vainas; sin detenidos.",
+      "fuente": "El Diario, 1 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/adolescente-de-16-anos-muere-tras-ataque-armado-en-el-sur-de-machala-el-oro-01122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "El Desquite (Los Ríos)",
+      "lat": -1.33,
+      "lon": -79.47,
+      "fecha": "2026-12-01",
+      "quien": "Fuerzas Armadas (Ejército)",
+      "detalle": "Operativo militar: 3 presuntos integrantes de un grupo armado organizado (la fuente no lo nombra) detenidos con 2 pistolas, municiones, 2 vehículos con reporte de robo y 3 celulares.",
+      "fuente": "El Diario, 1 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/en-el-desquite-en-los-rios-detienen-a-tres-presuntos-integrantes-de-una-banda-organizada-01122026/",
+      "general": true
+    },
+    {
+      "tipo": "camaronera",
+      "antecedente": true,
+      "lugar": "Tres Bocas, Golfo de Guayaquil",
+      "lat": -2.5,
+      "lon": -80.0,
+      "fecha": "2025-09-01",
+      "quien": "Armada (Infantería de Marina)",
+      "detalle": "En la tarde, tripulantes de una lancha dispararon con fusiles contra una patrulla de Infantería de Marina en control marítimo; la Armada repelió y los atacantes huyeron al manglar dejando una lancha de fibra, un motor fuera de borda, un fusil, una alimentadora y una caleta improvisada.",
+      "fuente": "Primicias, 1 sep 2025",
+      "url": "https://www.primicias.ec/sucesos/ataque-golfo-guayaquil-militares-fuerzas-armadas-operativo-104180/",
       "general": true
     }
   ],
