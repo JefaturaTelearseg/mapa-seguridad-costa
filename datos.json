@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-02T18:00:00-05:00",
-  "actualizado_texto": "miércoles 2 dic 2026, 18:00",
+  "actualizado": "2026-12-03T06:00:00-05:00",
+  "actualizado_texto": "jueves 3 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 2 dic (18:00). Último: noche del 16 nov, disparos e incendio de embarcaciones en el atracadero de Barrio Lindo (2 lanchas atacadas). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 3 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo (la Armada apagó el fuego). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso, Durán, Playas y Guayaquil: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar."
+      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso, Durán, Playas y Guayaquil: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y lanchas ocultos en el manglar de Progreso."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 2 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Taura: sin hechos delictivos nuevos al 3 dic. Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 2 dic, 18:00). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
+      "texto": "Yaguachi: sin hechos nuevos en 36 h (al 3 dic). Último en Tres Postes: 15 oct, falso control policial para robar un camión de cacao; ese mes 7 detenidos de Las Águilas en Tres Postes y Jujan."
     },
     {
       "tipo": "critica",
-      "texto": "Machala: la Policía atribuye la masacre de 5 personas en Puerto Bolívar (30 nov) a una represalia por el crimen de un cantante urbano; disputa Lobos–Águilas. Durán: mujer asesinada en su casa en El Recreo (30 nov)."
+      "texto": "Manabí: 2 dic, ataque a un carro con 6 ocupantes en San Clemente (Sucre): 3 muertos y 3 heridos (preliminar); además, crímenes en Portoviejo (Subidita al Cielo) y Sancán, Jipijapa."
     },
     {
       "tipo": "operativo",
-      "texto": "2 dic: 23 detenidos en dos operativos (Libertador 08 y Fénix): cae una red con policías activos que usaba información reservada para asesinatos, secuestros y robo de armas. Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "2 dic: 23 detenidos — 15 de Los Tiguerones Fénix en Flor de Bastión, Pascuales y Mucho Lote (op. Fénix) y 8 de Los Lobos, con policías activos (Libertador 08). Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -453,10 +453,10 @@
         "choneros"
       ],
       "disputa": true,
-      "fecha": "2025-03-28",
-      "detalle": "Bloques 4 al 9 con Tiguerones Igualitos. En la zona norte, presencia de Choneros y su brazo Águilas.",
-      "fuente": "El Universo, 28 mar 2025",
-      "url": "https://www.eluniverso.com/noticias/seguridad/los-siete-cabecillas-de-bandas-que-operan-en-nueva-prosperina-policia-va-por-su-captura-nota/"
+      "fecha": "2026-12-02",
+      "detalle": "Bloques 4 al 9 con Tiguerones Igualitos (mar 2025); en la zona norte, Choneros y su brazo Águilas. 2 dic 2026: operativo Fénix con allanamientos en Flor de Bastión contra Los Tiguerones Fénix (15 detenidos en el norte de Guayaquil).",
+      "fuente": "La República y Vistazo, 2 dic 2026 / El Universo, 28 mar 2025",
+      "url": "https://www.larepublica.ec/blog/2026/12/02/golpe-a-los-tiguerones-fenix-en-guayaquil-15-detenidos-incluido-su-presunto-cabecilla-alias-cangrejo/"
     },
     {
       "id": "paraiso-flor",
@@ -488,10 +488,10 @@
         "lamafia"
       ],
       "disputa": true,
-      "fecha": "2026-11-07",
-      "detalle": "Sector de Tiguerones, facción Fénix (mar 2025). 7 nov 2026: 2 aprehendidos por extorsión de la presunta estructura «La Mafia» en Pascuales.",
-      "fuente": "El Universo, 7 nov 2026 / El Universo, 28 mar 2025",
-      "url": "https://www.eluniverso.com/politica/seguridad/diez-operativos-policiales-contra-extorsion-secuestro-permiten-liberar-tres-victimas-aprehender-31-personas-nota/"
+      "fecha": "2026-12-02",
+      "detalle": "Sector de Tiguerones, facción Fénix. 7 nov 2026: 2 aprehendidos por extorsión de «La Mafia». 2 dic 2026: operativo Fénix con allanamientos en Pascuales contra Los Tiguerones Fénix (15 detenidos en el norte de Guayaquil).",
+      "fuente": "La República y Vistazo, 2 dic 2026 / El Universo, 7 nov 2026",
+      "url": "https://www.larepublica.ec/blog/2026/12/02/golpe-a-los-tiguerones-fenix-en-guayaquil-15-detenidos-incluido-su-presunto-cabecilla-alias-cangrejo/"
     },
     {
       "id": "balerio",
@@ -987,7 +987,7 @@
       ],
       "disputa": true,
       "fecha": "2026-11-12",
-      "detalle": "Declarada zona de guerra entre Choneros y Lobos. 12 nov 2026: FF.AA. detienen en Las Orquídeas a 1 presunto integrante de Los Lobos con arma, droga y dinero.",
+      "detalle": "Declarada zona de guerra entre Choneros y Lobos. 12 nov 2026: FF.AA. detienen en Las Orquídeas a 1 presunto integrante de Los Lobos con arma, droga y dinero. 2 dic 2026: hombre asesinado a tiros en Subidita al Cielo (Francisco Pacheco).",
       "fuente": "El Diario, 12 nov 2026",
       "url": "https://www.eldiario.ec/seguridad/dinero-en-efectivo-un-arma-un-detenido-y-presuntas-drogas-hallan-en-intervencion-en-portoviejo-12112026/"
     },
@@ -5258,15 +5258,47 @@
     },
     {
       "tipo": "operativo",
-      "general": true,
-      "lugar": "Guayaquil (16 allanamientos) y operativo en Guayas, Los Ríos, Manabí, Tungurahua y Napo",
-      "lat": -2.17,
-      "lon": -79.9,
+      "lugar": "Guayaquil (Flor de Bastión, Pascuales, Villa Bonita, Mucho Lote) y operativo en Guayas, Los Ríos, Manabí, Tungurahua y Napo",
+      "lat": -2.09,
+      "lon": -79.94,
       "fecha": "2026-12-02",
       "quien": "Policía Nacional · Ministerio del Interior",
-      "detalle": "Madrugada: dos operativos contra el crimen organizado con 23 detenidos. Libertador 08: 8 detenidos (entre ellos policías activos y un exagente) en 15 allanamientos contra una red que usaba información policial reservada para planificar asesinatos, secuestros, tráfico de armas y robos; se le vincula al robo de unas 52 armas policiales en Puyo (nov 2025), un asesinato en Daule (feb 2026) y un intento de robo de droga incautada en Babahoyo (abr 2026). Operativo Fénix: 15 detenidos en 16 allanamientos en Guayaquil. Sin bandas nombradas.",
-      "fuente": "Extra, 2 dic 2026 · Policía Nacional, 2 dic 2026",
-      "url": "https://www.extra.ec/noticia/justicia/ocho-detenidos-ecuador-presuntos-vinculos-red-criminal-integrada-policias-169676.html"
+      "detalle": "Madrugada: dos operativos con 23 detenidos. Operativo Fénix: 15 detenidos de Los Tiguerones Fénix en 16 allanamientos en el norte de Guayaquil (Flor de Bastión, Pascuales, Villa Bonita, Mucho Lote 1 y 2); se les atribuye extorsión, secuestro, sicariato, narcotráfico, reclutamiento de menores y robo de vehículos; decomiso de 2 fusiles, municiones, 5 vehículos, un radio con frecuencia policial y 10 celulares escondidos en muñecas. Libertador 08: 8 detenidos de Los Lobos (entre ellos policías activos y un exagente) en 9 allanamientos; investigación de 12 meses con la Fiscalía por robo de 52 armas policiales en Puyo, un asesinato en Daule, un secuestro y un intento de robo en bodegas de Antinarcóticos en Babahoyo.",
+      "fuente": "Vistazo, 2 dic 2026 · La República, 2 dic 2026 · Primicias, 2 dic 2026 · Extra, 2 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-12-02-operativos-ecuador-23-detenidos-tiguerones-lobos-NH11349433"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "San Clemente, sector San José (vía a Bahía de Caráquez), cantón Sucre (Manabí)",
+      "lat": -0.775,
+      "lon": -80.5,
+      "fecha": "2026-12-02",
+      "quien": "Policía Nacional (acordonamiento y levantamiento de indicios)",
+      "detalle": "Pasadas las 19:30, otro vehículo interceptó un carro con 6 ocupantes y dispararon contra él; el carro huyó y se estrelló. Reporte preliminar: 3 muertos en el sitio y 3 heridos graves (cifras aún no confirmadas). Sin bandas nombradas.",
+      "fuente": "El Diario, 2 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/noche-de-terror-en-san-clemente-seis-ocupantes-de-un-carro-de-color-negro-fueron-baleados-02122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Comuna Sancán, cantón Jipijapa (Manabí)",
+      "lat": -1.26,
+      "lon": -80.6,
+      "fecha": "2026-12-01",
+      "quien": "Desconocidos (sin detalles oficiales)",
+      "detalle": "En la noche, dispararon contra dos mujeres a una cuadra del parque central de la comuna: una murió en el hospital de Jipijapa y la otra, comerciante local, fue llevada herida a Manta. Móvil y autores no establecidos.",
+      "fuente": "El Diario, 2 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/ataque-armado-deja-una-mujer-fallecida-y-otra-herida-en-sancan-jipijapa-02122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cdla. Cevallos («Subidita al Cielo»), parroquia Francisco Pacheco, Portoviejo (Manabí)",
+      "lat": -1.06,
+      "lon": -80.45,
+      "fecha": "2026-12-02",
+      "quien": "Desconocidos · Criminalística (Policía)",
+      "detalle": "En la tarde, un hombre recibió varios disparos y murió en el hospital Verdi Cevallos Balda. Criminalística levantó vainas; móvil y autores no establecidos.",
+      "fuente": "El Diario, 2 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/ataque-armado-termina-con-la-vida-de-un-hombre-en-el-sector-subidita-al-cielo-de-portoviejo-02122026/"
     }
   ],
   "zonas_criticas": [
