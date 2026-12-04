@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-03T18:00:00-05:00",
-  "actualizado_texto": "jueves 3 dic 2026, 18:00",
+  "actualizado": "2026-12-04T06:00:00-05:00",
+  "actualizado_texto": "viernes 4 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 3 dic, operativo Libertad 1300 — 12 aprehendidos de Los Águilas que secuestraban viajeros en el peaje de la vía Durán–Tambo, los llevaban al Km 26 y pedían rescate; también robaban camiones y mercadería."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 — 12 aprehendidos de Los Águilas (uno más notificado en la cárcel de Guayaquil, que negociaba rescates por teléfono): secuestraban viajeros en el peaje de la vía Durán–Tambo y los llevaban al Km 26."
     },
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 3 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo (la Armada apagó el fuego). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 4 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo (la Armada apagó el fuego). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
@@ -16,7 +16,7 @@
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 3 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Taura: sin hechos delictivos nuevos al 4 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
     },
     {
       "tipo": "critica",
@@ -24,7 +24,7 @@
     },
     {
       "tipo": "operativo",
-      "texto": "3 dic: en Guayaquil, 2 aprehendidos por exigir USD 10.000 a un comerciante de Portete. 2 dic: 23 detenidos de Los Tiguerones Fénix y Los Lobos. Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "2–3 dic: operativo Fénix 688, 7 aprehendidos por extorsión en Vuelta Larga y Barrio Lindo (Esmeraldas) y Portovelo (El Oro); en Guayaquil, 5 aprehendidos por extorsión en Portete y Ceibos. Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5314,14 +5314,25 @@
     },
     {
       "tipo": "operativo",
-      "lugar": "Distrito Portete y sector Batallón del Suburbio (Guayaquil)",
+      "lugar": "Distritos Portete (Batallón del Suburbio) y Ceibos, Guayaquil",
       "lat": -2.225,
       "lon": -79.915,
       "fecha": "2026-12-03",
       "quien": "Policía Nacional (DINASED y UNASE)",
-      "detalle": "2 aprehendidos (en Guayaquil y en Ambato) por extorsionar a un comerciante del distrito Portete: le exigían USD 10.000 con amenazas contra su familia. Decomiso: 1 celular y 2 comprobantes de depósito. No se nombra banda.",
-      "fuente": "Metro Ecuador, 3 dic 2026",
-      "url": "https://www.metroecuador.com.ec/noticias/2026/12/03/exigian-usd-10000-a-comerciante-de-guayaquil-para-no-atentar-contra-su-familia/"
+      "detalle": "Dos casos de extorsión con exigencias de USD 10.000 cada uno: 5 aprehendidos en total (2 por el caso de Portete, con apoyo investigativo en Ambato, y 3 en el distrito Ceibos). Decomiso: 5 celulares y 4 comprobantes de depósito. No se nombra banda.",
+      "fuente": "Policía Nacional, 3 dic 2026 / Metro Ecuador, 3 dic 2026",
+      "url": "https://noticias.policia.gob.ec/policia-nacional-aprehende-a-cinco-personas-por-extorsion-en-los-distritos-ceibos-y-portete-de-guayaquil/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sectores Vuelta Larga y Barrio Lindo (Esmeraldas) y cantón Portovelo (El Oro)",
+      "lat": 0.93,
+      "lon": -79.68,
+      "fecha": "2026-12-02",
+      "quien": "Policía Nacional (DINAE–UNASE, con DGI y GOE)",
+      "detalle": "Operativo Fénix 688 (tarde del 2 dic): 7 aprehendidos en flagrancia por extorsión (4 en Vuelta Larga, 2 en Barrio Lindo de Esmeraldas y 1 en Portovelo); las amenazas habían empezado el 24 nov. Decomiso: 8 celulares, 1 vehículo, 1 taco de dinamita, USD 300 y 1 comprobante bancario. No se nombra banda.",
+      "fuente": "Policía Nacional, 3 dic 2026",
+      "url": "https://noticias.policia.gob.ec/policia-nacional-afecta-presunta-estructura-extorsiva-y-aprehende-a-siete-implicados-en-esmeraldas-y-el-oro/"
     }
   ],
   "zonas_criticas": [
