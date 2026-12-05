@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-04T18:00:00-05:00",
-  "actualizado_texto": "viernes 4 dic 2026, 18:00",
+  "actualizado": "2026-12-05T06:00:00-05:00",
+  "actualizado_texto": "sábado 5 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 — 12 aprehendidos de Los Águilas que secuestraban viajeros en el peaje de la vía Durán–Tambo y los llevaban al Km 26; el balance policial del 4 dic cuenta 11 detenidos por extorsión en Yaguachi."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 — 12 aprehendidos de Los Águilas que secuestraban viajeros en el peaje de la vía Durán–Tambo y los llevaban al Km 26; El Universo cuenta 15 aprehendidos en operativos antiextorsión en Yaguachi, Guayaquil y Ambato."
     },
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 4 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo (la Armada apagó el fuego). 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 5 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso, Durán, Playas y Guayaquil: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y lanchas ocultos en el manglar de Progreso."
+      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso y otros sectores: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar de Progreso."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 4 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura. 20 nov: desborde del río Culebra en el recinto Cascajal."
+      "texto": "Taura: sin hechos delictivos nuevos al 5 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
     },
     {
       "tipo": "critica",
-      "texto": "Guayaquil: 3 dic, ataque a una vivienda en la zona Jessy (Vía Perimetral, sur) dejó 6 muertos y 1 herido; 4 dic, asesinatos en un parqueadero del norte (av. Orrantia) y en el km 15,5 de la Vía a la Costa. Manabí: funcionario municipal asesinado en Montecristi."
+      "texto": "El Oro: 4 dic, restos de 3 trabajadores secuestrados en Ponce Enríquez (trabajaban en Balao) hallados en sacos en Río Bonito, El Guabo, con panfleto «prohibido robar». Guayaquil: 3 dic, 6 muertos en la zona Jessy por atacantes vestidos como policías."
     },
     {
       "tipo": "operativo",
-      "texto": "4 dic: balance de 7 operativos antiextorsión (Libertad y Fénix 688) — 32 aprehendidos en Guayas, Esmeraldas y Manabí, USD 164.000 en pagos evitados. Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "4 dic: 5 presuntos Choneros aprehendidos en Manta con armas y explosivos; 32 aprehendidos en 7 operativos antiextorsión en 4 provincias. Estado de excepción vigente en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -923,10 +923,10 @@
         "r7"
       ],
       "disputa": true,
-      "fecha": "2026-11-10",
-      "detalle": "Guerra entre Choneros y Lobos por la salida de droga; los R7 se sumaron del lado de los Lobos. Explosión de barcos atribuida a la disputa (jun 2026). En noviembre, la Policía atribuye la ola de crímenes en Manabí a la disputa de rutas; Lobos y Choneros se disputan la Cdla. 20 de Mayo (Tarqui).",
-      "fuente": "Vistazo, 6 jun 2026 / La República, 10 nov 2026",
-      "url": "https://www.larepublica.ec/blog/2026/11/10/al-menos-45-asesinatos-desde-la-madrugada-del-viernes-en-pleno-estado-de-emergencia-y-toque-de-queda/"
+      "fecha": "2026-12-04",
+      "detalle": "Guerra entre Choneros y Lobos por la salida de droga; los R7 se sumaron del lado de los Lobos. Explosión de barcos atribuida a la disputa (jun 2026). En noviembre, la Policía atribuye la ola de crímenes en Manabí a la disputa de rutas; Lobos y Choneros se disputan la Cdla. 20 de Mayo (Tarqui). 4 dic 2026: allanamiento en Manta con 5 presuntos Choneros aprehendidos (armas y explosivos).",
+      "fuente": "El Diario, 4 dic 2026 / La República, 10 nov 2026",
+      "url": "https://www.eldiario.ec/seguridad/tres-detenidos-y-dos-adolescentes-aislados-dejo-un-operativo-en-manta-donde-hallaron-armas-y-explosivos-04122026/"
     },
     {
       "id": "montecristi",
@@ -5308,8 +5308,8 @@
       "lon": -79.6,
       "fecha": "2026-12-03",
       "quien": "Policía Nacional (UNASE, Zona 8)",
-      "detalle": "Operativo Libertad 1300 (madrugada del 2–3 dic): 12 aprehendidos en Yaguachi de una estructura de Los Águilas que escogía víctimas en el peaje de la vía Durán–Tambo y en la vía Guayaquil–Durán–Virgen de Fátima, las secuestraba y llevaba al sector del Km 26, pedía rescate a familiares, vaciaba sus cuentas por transferencias y cobraba por devolver camiones y mercadería; también asaltaba buses hacia Azuay. Un preso de la cárcel de Guayaquil actuaba como negociador por teléfono. Decomiso: 8 celulares, 4 motos y dinero. Balance oficial del 4 dic (siete operativos Libertad y Fénix en 4 provincias, 32 aprehendidos): en el cantón Yaguachi se reportan 11 detenidos por extorsión y secuestro.",
-      "fuente": "Extra, 3 dic 2026 / El Diario, 3 dic 2026 / Extra, 4 dic 2026",
+      "detalle": "Operativo Libertad 1300 (madrugada del 2–3 dic): 12 aprehendidos en Yaguachi de una estructura de Los Águilas que escogía víctimas en el peaje de la vía Durán–Tambo y en la vía Guayaquil–Durán–Virgen de Fátima, las secuestraba y llevaba al sector del Km 26, pedía rescate a familiares, vaciaba sus cuentas por transferencias y cobraba por devolver camiones y mercadería; también asaltaba buses hacia Azuay. Un preso de la cárcel de Guayaquil actuaba como negociador por teléfono. Decomiso: 8 celulares, 4 motos y dinero. Balance oficial del 4 dic (siete operativos Libertad y Fénix en 4 provincias, 32 aprehendidos): en el cantón Yaguachi se reportan 11 detenidos por extorsión y secuestro. El Universo (3 dic) reporta además 15 aprehendidos en operativos antiextorsión del 2–3 dic en Yaguachi, Guayaquil y Ambato, con exigencias de hasta USD 100.000.",
+      "fuente": "Extra, 3 dic 2026 / El Diario, 3 dic 2026 / Extra, 4 dic 2026 / El Universo, 3 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/banda-robos-secuestros-guayas-preso-filas-duran-tambo-169756.html"
     },
     {
@@ -5411,6 +5411,67 @@
       "fuente": "Extra, 4 dic 2026 / El Universo, 4 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/32-aprehendidos-extorsion-siete-operativos-evitaron-pagos-164-000-169903.html",
       "general": true
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Puná",
+      "antecedente": true,
+      "lugar": "Zona norte de la Isla Puná",
+      "lat": -2.72,
+      "lon": -80.1,
+      "fecha": "2023-06-19",
+      "quien": "Grupo armado de al menos 20 personas (sin banda identificada)",
+      "detalle": "Robo de unas 30.000 libras de camarón en una camaronera del norte de la isla. La empresa denunció que el producto se vendió con guías falsas a través de intermediarios y empacadoras.",
+      "fuente": "El Comercio, 23 jun 2023",
+      "url": "https://www.elcomercio.com/actualidad/negocios/empresa-denuncia-robo-camaron-isla-puna/"
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Puná",
+      "antecedente": true,
+      "lugar": "Ruta marítima Guayaquil – Isla Puná",
+      "lat": -2.68,
+      "lon": -80.02,
+      "fecha": "2023-04-12",
+      "quien": "Grupo armado (sin banda identificada)",
+      "detalle": "Ataque a trabajadores de una camaronera que salieron de un muelle del sur de Guayaquil hacia la Isla Puná: 6 heridos con perdigones.",
+      "fuente": "El Comercio, 23 jun 2023",
+      "url": "https://www.elcomercio.com/actualidad/negocios/empresa-denuncia-robo-camaron-isla-puna/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Taura",
+      "antecedente": true,
+      "lugar": "Base Aérea de Taura, Naranjal",
+      "lat": -2.261,
+      "lon": -79.68,
+      "fecha": "2024-12-23",
+      "quien": "Fiscalía General del Estado con apoyo de la Policía Nacional",
+      "detalle": "Madrugada: la Fiscalía allanó la base aérea dentro de la investigación por la desaparición de 4 menores detenidos por una patrulla militar el 8 dic 2024 en el sur de Guayaquil. Sin detenidos reportados en la diligencia.",
+      "fuente": "Radio Naval (con El Universo), 24 dic 2024",
+      "url": "https://radionaval.com.ec/base-de-taura-es-allanada-por-la-fiscalia/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Parroquia Río Bonito, cantón El Guabo (El Oro) – vía Panamericana",
+      "lat": -3.25,
+      "lon": -79.78,
+      "fecha": "2026-12-04",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "En la mañana se hallaron, en seis sacos junto a la Panamericana, los restos de 3 trabajadores vinculados a la minería, secuestrados el 3 dic en Camilo Ponce Enríquez (Azuay); según la nota trabajaban en Balao. Un cuarto trabajador escapó y fue baleado en el sector El Pontazgo; sobrevivió. Junto a los restos había un panfleto de «prohibido robar». Sin detenidos.",
+      "fuente": "Extra, 4 dic 2026 / El Mercurio, 4 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/tres-hombres-secuestrados-encontrados-vida-seis-sacos-guabo-oro-169833.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Manta (Manabí)",
+      "lat": -0.957,
+      "lon": -80.713,
+      "fecha": "2026-12-04",
+      "quien": "Policía Nacional (ejes Investigativo e Inteligencia)",
+      "detalle": "Allanamiento: 3 adultos aprehendidos y 2 adolescentes aislados, presuntos integrantes de Los Choneros; se hallaron armas de fuego, munición y explosivos.",
+      "fuente": "El Diario, 4 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/tres-detenidos-y-dos-adolescentes-aislados-dejo-un-operativo-en-manta-donde-hallaron-armas-y-explosivos-04122026/"
     }
   ],
   "zonas_criticas": [
@@ -5419,7 +5480,7 @@
       "lat": -2.32,
       "lon": -79.7,
       "radio_m": 7000,
-      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura).",
+      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos.",
       "fuente": "Primicias / Metro Ecuador / El Universo",
       "url": "https://www.primicias.ec/seguridad/asaltos-extorsion-puntos-criticos-cadena-logistica-exportacion-guayas-eloro-76025/",
       "zona": "Taura"
@@ -5466,7 +5527,7 @@
       "lat": -2.86,
       "lon": -80.12,
       "radio_m": 13000,
-      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná.",
+      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná. Antecedentes 2023: 12 abr, 6 trabajadores heridos con perdigones en la ruta Guayaquil–Puná; 19 jun, robo de unas 30.000 libras de camarón en el norte de la isla.",
       "fuente": "Primicias, 29 oct 2026",
       "url": "https://www.primicias.ec/sucesos/estacion-guardacostas-armada-hundimiento-incendio-isla-puna-guayaquil-135955/",
       "zona": "Puná"
@@ -5499,5 +5560,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval"
 }
