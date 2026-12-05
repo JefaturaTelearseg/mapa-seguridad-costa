@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T06:00:00-05:00",
-  "actualizado_texto": "sábado 5 dic 2026, 06:00",
+  "actualizado": "2026-12-05T18:00:00-05:00",
+  "actualizado_texto": "sábado 5 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
@@ -8,7 +8,7 @@
     },
     {
       "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 5 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 5 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
@@ -16,15 +16,15 @@
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 5 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+      "texto": "Taura: sin hechos delictivos nuevos al 5 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
     },
     {
       "tipo": "critica",
-      "texto": "El Oro: 4 dic, restos de 3 trabajadores secuestrados en Ponce Enríquez (trabajaban en Balao) hallados en sacos en Río Bonito, El Guabo, con panfleto «prohibido robar». Guayaquil: 3 dic, 6 muertos en la zona Jessy por atacantes vestidos como policías."
+      "texto": "Guayaquil: la masacre del 3 dic en la zona Jessy (6 muertos, atacantes con cascos y chalecos como policías) sería una venganza tras el robo de una moto, según la Policía. El Oro: 4 dic, restos de 3 trabajadores secuestrados hallados en sacos en Río Bonito, El Guabo."
     },
     {
       "tipo": "operativo",
-      "texto": "4 dic: 5 presuntos Choneros aprehendidos en Manta con armas y explosivos; 32 aprehendidos en 7 operativos antiextorsión en 4 provincias. Estado de excepción vigente en 8 provincias, sin toque de queda."
+      "texto": "4 dic: FTC Guayas aprehendió a 7 de Mafia 18 en Las Malvinas; 5 Choneros aprehendidos en Manta; 32 aprehendidos en 7 operativos antiextorsión. 5 dic: otro asesinato en Manta. Estado de excepción en 8 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -399,10 +399,10 @@
         "carniceros"
       ],
       "disputa": true,
-      "fecha": "2025-10-24",
-      "detalle": "Mafia 18 en disputa con Los Carniceros, que además captan a sus miembros.",
-      "fuente": "Primicias, 24 oct 2025",
-      "url": "https://www.primicias.ec/seguridad/bandas-cimiminales-sur-guayaquil-violencia-distritos-esteros-portete-puertos-maritimos-107873/"
+      "fecha": "2026-12-04",
+      "detalle": "Mafia 18 en disputa con Los Carniceros, que además captan a sus miembros (Primicias, oct 2025). 4 dic 2026: la Fuerza de Tarea Conjunta Guayas aprehendió a 7 presuntos integrantes de Mafia 18 en Las Malvinas.",
+      "fuente": "El Diario, 4 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/detienen-a-siete-presuntos-miembros-de-una-banda-en-las-malvinas-guayaquil-04122026/"
     },
     {
       "id": "portete",
@@ -5341,9 +5341,9 @@
       "lon": -79.925,
       "fecha": "2026-12-03",
       "quien": "Desconocidos (vestimenta similar a uniformes policiales)",
-      "detalle": "Hacia las 16:00, atacantes en una moto y un carro dispararon contra personas reunidas en una vivienda: 6 muertos y 1 herido. Una fuente policial dice que las víctimas serían presuntos asaltantes; se verifica. Sin detenidos.",
-      "fuente": "Extra, 4 dic 2026",
-      "url": "https://www.extra.ec/noticia/guayaquil/seis-victimas-mortales-guayaquil-sujetos-atacaron-ciudadanos-vivienda-169844.html"
+      "detalle": "Hacia las 16:00, atacantes en una moto y un carro, con cascos y chalecos negros similares a los policiales, dispararon contra personas reunidas en una vivienda: 6 muertos (entre ellos un adolescente de 17 años) y un adolescente de 15 años herido, estable. El jefe policial de la Zona 8 dijo que sería una venganza entre grupos tras el robo de una moto. Sin detenidos.",
+      "fuente": "Extra, 5 dic 2026 / Vistazo, 4 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/ataque-victimas-multiples-zona-jessy-guayaquil-habria-sido-venganza-169957.html"
     },
     {
       "tipo": "ataque",
@@ -5472,6 +5472,42 @@
       "detalle": "Allanamiento: 3 adultos aprehendidos y 2 adolescentes aislados, presuntos integrantes de Los Choneros; se hallaron armas de fuego, munición y explosivos.",
       "fuente": "El Diario, 4 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/tres-detenidos-y-dos-adolescentes-aislados-dejo-un-operativo-en-manta-donde-hallaron-armas-y-explosivos-04122026/"
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Puná",
+      "antecedente": true,
+      "general": true,
+      "lugar": "Zona de pesca cerca de Boya 3, Isla Puná",
+      "lat": -2.8,
+      "lon": -80.15,
+      "fecha": "2020-01-29",
+      "quien": "Presuntos piratas (llegan en lanchas, algunos desde Puerto Bolívar según moradores)",
+      "detalle": "En la madrugada, un pescador fue asesinado a tiros y un familiar resultó herido en un ataque en el mar; fueron 3 pescadores baleados en diez días. Sin detenidos. Moradores denunciaron piratería contra pescadores y poca presencia policial (un control en la cabecera y una plataforma flotante).",
+      "fuente": "Expreso, 2 feb 2020",
+      "url": "https://www.expreso.ec/actualidad/puna-piratas-matan-pesca-4472.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Las Malvinas, sur de Guayaquil",
+      "lat": -2.246,
+      "lon": -79.913,
+      "fecha": "2026-12-04",
+      "quien": "Fuerza de Tarea Conjunta Guayas · Mafia 18",
+      "detalle": "Operativo militar: 7 presuntos integrantes del GDO Mafia 18 aprehendidos; decomiso de 2 armas de fuego, municiones y una moto robada.",
+      "fuente": "El Diario, 4 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/detienen-a-siete-presuntos-miembros-de-una-banda-en-las-malvinas-guayaquil-04122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Vía Circunvalación, Manta (Manabí)",
+      "lat": -0.96,
+      "lon": -80.72,
+      "fecha": "2026-12-05",
+      "quien": "Desconocidos armados",
+      "detalle": "Un joven de 20 años fue asesinado en un ataque armado en la vía Circunvalación, 28 días después del asesinato de su hermano. La fuente no precisa hora ni detenidos (fecha de publicación: 5 dic).",
+      "fuente": "El Diario, 5 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/david-cedeno-de-20-anos-es-asesinado-en-manta-a-menos-de-un-mes-del-crimen-de-su-hermano-yandri-cedeno-05122026"
     }
   ],
   "zonas_criticas": [
@@ -5527,7 +5563,7 @@
       "lat": -2.86,
       "lon": -80.12,
       "radio_m": 13000,
-      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná. Antecedentes 2023: 12 abr, 6 trabajadores heridos con perdigones en la ruta Guayaquil–Puná; 19 jun, robo de unas 30.000 libras de camarón en el norte de la isla.",
+      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná. Antecedentes 2023: 12 abr, 6 trabajadores heridos con perdigones en la ruta Guayaquil–Puná; 19 jun, robo de unas 30.000 libras de camarón en el norte de la isla. Antecedente: ene 2020, piratas mataron a un pescador cerca de Boya 3 (3 pescadores baleados en diez días).",
       "fuente": "Primicias, 29 oct 2026",
       "url": "https://www.primicias.ec/sucesos/estacion-guardacostas-armada-hundimiento-incendio-isla-puna-guayaquil-135955/",
       "zona": "Puná"
