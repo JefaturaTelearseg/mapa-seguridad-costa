@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-05T18:00:00-05:00",
-  "actualizado_texto": "sábado 5 dic 2026, 18:00",
+  "actualizado": "2026-12-06T06:00:00-05:00",
+  "actualizado_texto": "domingo 6 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 — 12 aprehendidos de Los Águilas que secuestraban viajeros en el peaje de la vía Durán–Tambo y los llevaban al Km 26; El Universo cuenta 15 aprehendidos en operativos antiextorsión en Yaguachi, Guayaquil y Ambato."
-    },
-    {
-      "tipo": "critica",
-      "texto": "Puná: sin hechos delictivos nuevos al 5 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11–12 aprehendidos de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate. Sin hechos nuevos al 6 dic (06:00)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso y otros sectores: 13 detenidos por un secuestro extorsivo. Último delito grave en camaronera: 6 sep, 16 fusiles y 3 lanchas ocultos en el manglar de Progreso."
+      "texto": "Puná: sin hechos delictivos nuevos al 6 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 5 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+      "texto": "Sabana Grande / Progreso: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Se suma al historial: oct 2026, un presunto extorsionador murió en enfrentamiento con la Policía en una entrega controlada en Progreso."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Taura: sin hechos delictivos nuevos al 6 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
     },
     {
       "tipo": "critica",
-      "texto": "Guayaquil: la masacre del 3 dic en la zona Jessy (6 muertos, atacantes con cascos y chalecos como policías) sería una venganza tras el robo de una moto, según la Policía. El Oro: 4 dic, restos de 3 trabajadores secuestrados hallados en sacos en Río Bonito, El Guabo."
+      "texto": "Guayaquil: 5 dic, un auxiliar de enfermería fue asesinado a tiros dentro de un hospital del día en el suroeste (distrito Portete). 3 dic: masacre en la zona Jessy (6 muertos, atacantes con cascos y chalecos tipo policial)."
     },
     {
-      "tipo": "operativo",
-      "texto": "4 dic: FTC Guayas aprehendió a 7 de Mafia 18 en Las Malvinas; 5 Choneros aprehendidos en Manta; 32 aprehendidos en 7 operativos antiextorsión. 5 dic: otro asesinato en Manta. Estado de excepción en 8 provincias, sin toque de queda."
+      "tipo": "info",
+      "texto": "Estado de excepción renovado el 11 nov por 30 días en 8 provincias, sin toque de queda. Lluvias intensas en Guayaquil y la Costa el 5 dic."
     }
   ],
   "toque_de_queda": null,
@@ -5309,7 +5309,7 @@
       "fecha": "2026-12-03",
       "quien": "Policía Nacional (UNASE, Zona 8)",
       "detalle": "Operativo Libertad 1300 (madrugada del 2–3 dic): 12 aprehendidos en Yaguachi de una estructura de Los Águilas que escogía víctimas en el peaje de la vía Durán–Tambo y en la vía Guayaquil–Durán–Virgen de Fátima, las secuestraba y llevaba al sector del Km 26, pedía rescate a familiares, vaciaba sus cuentas por transferencias y cobraba por devolver camiones y mercadería; también asaltaba buses hacia Azuay. Un preso de la cárcel de Guayaquil actuaba como negociador por teléfono. Decomiso: 8 celulares, 4 motos y dinero. Balance oficial del 4 dic (siete operativos Libertad y Fénix en 4 provincias, 32 aprehendidos): en el cantón Yaguachi se reportan 11 detenidos por extorsión y secuestro. El Universo (3 dic) reporta además 15 aprehendidos en operativos antiextorsión del 2–3 dic en Yaguachi, Guayaquil y Ambato, con exigencias de hasta USD 100.000.",
-      "fuente": "Extra, 3 dic 2026 / El Diario, 3 dic 2026 / Extra, 4 dic 2026 / El Universo, 3 dic 2026",
+      "fuente": "Extra, 3 dic 2026 / El Diario, 3 dic 2026 / Extra, 4 dic 2026 / El Universo, 3 dic 2026 / Extra, 3 dic 2026 (UNASE: 11 aprehendidos y un preso notificado)",
       "url": "https://www.extra.ec/noticia/ecuador/banda-robos-secuestros-guayas-preso-filas-duran-tambo-169756.html"
     },
     {
@@ -5508,6 +5508,30 @@
       "detalle": "Un joven de 20 años fue asesinado en un ataque armado en la vía Circunvalación, 28 días después del asesinato de su hermano. La fuente no precisa hora ni detenidos (fecha de publicación: 5 dic).",
       "fuente": "El Diario, 5 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/david-cedeno-de-20-anos-es-asesinado-en-manta-a-menos-de-un-mes-del-crimen-de-su-hermano-yandri-cedeno-05122026"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Sabana Grande",
+      "general": true,
+      "lugar": "Parroquia Progreso (Guayas), sector no precisado",
+      "lat": -2.43,
+      "lon": -80.3,
+      "fecha": "2026-10-17",
+      "quien": "Policía Nacional (operativos Fénix y Libertad)",
+      "detalle": "Dentro de un balance de ocho operativos antiextorsión en El Oro, Azuay, Guayas y Santa Elena (40 aprehendidos, 3 secuestrados rescatados en Balzar), en Progreso un presunto extorsionador murió en un enfrentamiento con la Policía durante una entrega controlada de dinero. La fuente menciona a Los Lobos entre los detenidos del balance, sin precisar el sector. Fecha exacta del hecho no precisada (publicado el 17 oct 2026).",
+      "fuente": "Expreso, 17 oct 2026",
+      "url": "https://www.expreso.ec/ecuador/policia-nacional-captura-40-implicados-extorsion-rescata-tres-secuestrados-299741.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Hospital del Día, calles 27 y Rosendo Avilés, suroeste de Guayaquil (distrito Portete)",
+      "lat": -2.213,
+      "lon": -79.918,
+      "fecha": "2026-12-05",
+      "quien": "Desconocido armado",
+      "detalle": "Hacia las 19:30 del sábado, un hombre que se hizo pasar por paciente entró a un hospital del día, esperó en el baño y disparó tres veces contra un auxiliar de enfermería, que murió. La Policía investiga el móvil; extraoficialmente se menciona una demora en una atención. Sin detenidos reportados.",
+      "fuente": "Extra, 5 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/hospital-guayaquil-hubo-crimen-armado-auxiliar-enfermeria-169980.html"
     }
   ],
   "zonas_criticas": [
@@ -5527,7 +5551,7 @@
       "lat": -2.495,
       "lon": -80.2,
       "radio_m": 9000,
-      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial. 1 dic 2026: operativo Fénix 0686 con allanamientos en Progreso y otros sectores (13 detenidos por un secuestro extorsivo de marzo en Guayaquil).",
+      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial. 1 dic 2026: operativo Fénix 0686 con allanamientos en Progreso y otros sectores (13 detenidos por un secuestro extorsivo de marzo en Guayaquil). Oct 2026: en Progreso un presunto extorsionador murió en un enfrentamiento con la Policía durante una entrega controlada de dinero (Expreso, 17 oct).",
       "fuente": "El Universo / Expreso",
       "url": "https://www.expreso.ec/justicia/hallan-16-fusiles-operativo-camaronera-guayas-hay-4-detenidos-294966.html"
     },
