@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-06T18:00:00-05:00",
-  "actualizado_texto": "domingo 6 dic 2026, 18:00",
+  "actualizado": "2026-12-07T06:00:00-05:00",
+  "actualizado_texto": "lunes 7 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 6 dic (18:00)."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 7 dic (06:00)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 6 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 7 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 6 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 7 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 6 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+      "texto": "Taura: sin hechos delictivos nuevos al 7 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
     },
     {
       "tipo": "critica",
-      "texto": "Guayaquil: madrugada del 6 dic, masacre en Mapasingue Oeste — 6 muertos y 3 heridos; atacantes con ropa tipo policial/militar. 5 dic: auxiliar de enfermería asesinado dentro de un hospital del día (distrito Portete)."
+      "texto": "Guayaquil: madrugada del 6 dic, masacre en Mapasingue Oeste — 6 muertos (16 a 23 años) y heridos; atacantes con ropa tipo policial/militar, sin detenidos. 5 dic: auxiliar de enfermería asesinado dentro de un hospital del día (Portete); la Policía investiga una disputa por turnos."
     },
     {
       "tipo": "alta",
@@ -5529,8 +5529,8 @@
       "lon": -79.918,
       "fecha": "2026-12-05",
       "quien": "Desconocido armado",
-      "detalle": "Hacia las 19:30 del sábado, un hombre que se hizo pasar por paciente entró a un hospital del día, esperó en el baño y disparó tres veces contra un auxiliar de enfermería, que murió. La Policía investiga el móvil; extraoficialmente se menciona una demora en una atención. Sin detenidos reportados.",
-      "fuente": "Extra, 5 dic 2026",
+      "detalle": "Hacia las 19:30 del sábado, un hombre que se hizo pasar por paciente entró a un hospital del día, esperó en el baño y disparó tres veces contra un auxiliar de enfermería, que murió. La Policía investiga el móvil; extraoficialmente se menciona una demora en una atención. Sin detenidos reportados. Según la Policía se investiga una posible disputa previa relacionada con los turnos de atención; sin detenidos.",
+      "fuente": "Extra, 5 dic 2026; Teleamazonas, 6 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/hospital-guayaquil-hubo-crimen-armado-auxiliar-enfermeria-169980.html"
     },
     {
@@ -5540,8 +5540,8 @@
       "lon": -79.935,
       "fecha": "2026-12-06",
       "quien": "Ataque armado (hombres con ropa similar a uniformes policiales/militares)",
-      "detalle": "Hacia las 02:25, unos 8 hombres armados dispararon contra un grupo que estaba reunido en la calle afuera de una vivienda: 6 muertos (4 en el sitio) y 3 heridos. Según la información preliminar de la Policía participaron falsos gendarmes y militares; se hallaron 14 vainas 9 mm y 11 vainas 5,56 mm. Sin detenidos; se investiga si fue un ataque dirigido.",
-      "fuente": "Extra, 6 dic 2026",
+      "detalle": "Hacia las 02:00–02:25, unos 8 hombres armados con ropa similar a uniformes policiales o militares llegaron en una furgoneta y dispararon contra un grupo reunido afuera de una vivienda: 6 muertos (jóvenes de 16 a 23 años; 4 en el sitio) y heridos (Extra reportó 3; Teleamazonas, con cifras de la Policía, 2). Se hallaron 14 vainas 9 mm y 11 vainas 5,56 mm. Sin detenidos ni banda identificada; se investiga si fue un ataque dirigido.",
+      "fuente": "Extra, 6 dic 2026; Teleamazonas, 6 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/parranda-mapasingue-oeste-guayaquil-termino-ataque-6-fallecidos-169998.html"
     },
     {
