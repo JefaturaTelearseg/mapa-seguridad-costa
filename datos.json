@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-07T06:00:00-05:00",
-  "actualizado_texto": "lunes 7 dic 2026, 06:00",
+  "actualizado": "2026-12-07T18:00:00-05:00",
+  "actualizado_texto": "lunes 7 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 7 dic (06:00)."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 7 dic (18:00)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 7 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 7 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 7 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 7 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 7 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+      "texto": "Taura: sin hechos delictivos nuevos al 7 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+    },
+    {
+      "tipo": "operativo",
+      "texto": "7 dic, operativo «Apocalipsis»: 32 allanamientos en 7 provincias (Guayas incluida) contra una red de contaminación de contenedores bananeros ligada a Los Lagartos; 16 detenidos, entre ellos policías y expolicías."
     },
     {
       "tipo": "critica",
-      "texto": "Guayaquil: madrugada del 6 dic, masacre en Mapasingue Oeste — 6 muertos (16 a 23 años) y heridos; atacantes con ropa tipo policial/militar, sin detenidos. 5 dic: auxiliar de enfermería asesinado dentro de un hospital del día (Portete); la Policía investiga una disputa por turnos."
-    },
-    {
-      "tipo": "alta",
-      "texto": "Salinas: madrugada del 6 dic dispararon contra el destacamento de la CTE y dejaron un panfleto con amenazas de muerte a los agentes. Estado de excepción vigente (renovado 11 nov), sin toque de queda; lluvias intensas en Guayas."
+      "texto": "Guayaquil: madrugada del 6 dic, masacre en Mapasingue Oeste — 6 muertos y heridos; atacantes con ropa tipo policial. Salinas: 6 dic dispararon contra el destacamento de la CTE. Estado de excepción vigente, sin toque de queda; lluvias y ríos desbordados en Guayas."
     }
   ],
   "toque_de_queda": null,
@@ -5554,6 +5554,18 @@
       "detalle": "Madrugada: desconocidos dispararon contra el destacamento de la CTE; 2 impactos (presuntamente 9 mm) en las ventanas de la garita, que estaba vacía en ese momento. Dejaron un panfleto con amenazas de muerte a los agentes. Sin heridos ni detenidos; la Policía revisa cámaras.",
       "fuente": "Extra, 6 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/atacaron-tiros-destacamento-cte-salinas-170000.html"
+    },
+    {
+      "tipo": "operativo",
+      "general": true,
+      "lugar": "Guayas (incl. vía a la Costa, Guayaquil), Los Ríos, Manabí, Esmeraldas, Santo Domingo, Carchi y Morona Santiago",
+      "lat": -2.19,
+      "lon": -79.99,
+      "fecha": "2026-12-07",
+      "quien": "Policía Nacional y Fiscalía, con Europol y la Policía de Francia",
+      "detalle": "Madrugada: operativo Gran Fénix «Apocalipsis», 32 allanamientos en 7 provincias contra una red que contaminaba contenedores de banano con cocaína. 16 detenidos para formulación de cargos (otra fuente: 15 + 4 con fines investigativos), entre ellos servidores y exservidores policiales. Se le atribuyen 7,5 t de cocaína (unos USD 430 millones en Europa). Vínculos con Los Lagartos, Clan del Golfo y 'Ndrangheta; las exportadoras serían víctimas, según la versión oficial.",
+      "fuente": "Primicias y El Mercurio, 7 dic 2026",
+      "url": "https://www.primicias.ec/seguridad/operativo-narcotrafico-noboa-trading-contenedores-contaminados-cocaina-ecuador-138797/"
     }
   ],
   "zonas_criticas": [
