@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-07T18:00:00-05:00",
-  "actualizado_texto": "lunes 7 dic 2026, 18:00",
+  "actualizado": "2026-12-08T06:00:00-05:00",
+  "actualizado_texto": "martes 8 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 7 dic (18:00)."
+      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 8 dic (06:00)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 7 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 8 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 7 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 8 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 7 dic (18:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
-    },
-    {
-      "tipo": "operativo",
-      "texto": "7 dic, operativo «Apocalipsis»: 32 allanamientos en 7 provincias (Guayas incluida) contra una red de contaminación de contenedores bananeros ligada a Los Lagartos; 16 detenidos, entre ellos policías y expolicías."
+      "texto": "Taura: sin hechos delictivos nuevos al 8 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
     },
     {
       "tipo": "critica",
-      "texto": "Guayaquil: madrugada del 6 dic, masacre en Mapasingue Oeste — 6 muertos y heridos; atacantes con ropa tipo policial. Salinas: 6 dic dispararon contra el destacamento de la CTE. Estado de excepción vigente, sin toque de queda; lluvias y ríos desbordados en Guayas."
+      "texto": "El Oro, 7 dic: día violento — 2 asesinados en el centro de Machala por presunta extorsión ('vacunas'), 2 en Santa Rosa, cabezas humanas halladas en Pasaje y Puerto Bolívar, y un cuerpo en un predio camaronero de Costa Azul (Machala)."
+    },
+    {
+      "tipo": "alta",
+      "texto": "Manabí, 7 dic: 4 muertos en cuatro ataques en Manta y Montecristi en 24 h. Guayaquil: masacre del 6 dic en Mapasingue Oeste (6 muertos). Estado de excepción vigente en ocho provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5566,6 +5566,63 @@
       "detalle": "Madrugada: operativo Gran Fénix «Apocalipsis», 32 allanamientos en 7 provincias contra una red que contaminaba contenedores de banano con cocaína. 16 detenidos para formulación de cargos (otra fuente: 15 + 4 con fines investigativos), entre ellos servidores y exservidores policiales. Se le atribuyen 7,5 t de cocaína (unos USD 430 millones en Europa). Vínculos con Los Lagartos, Clan del Golfo y 'Ndrangheta; las exportadoras serían víctimas, según la versión oficial.",
       "fuente": "Primicias y El Mercurio, 7 dic 2026",
       "url": "https://www.primicias.ec/seguridad/operativo-narcotrafico-noboa-trading-contenedores-contaminados-cocaina-ecuador-138797/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Centro de Machala (El Oro), exterior de un centro de tolerancia",
+      "lat": -3.258,
+      "lon": -79.955,
+      "fecha": "2026-12-07",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "2 hombres (70 y 53 años) asesinados frente al local; según el jefe policial de El Oro, el propietario recibía amenazas por 'vacunas' y le exigían montos crecientes. La extorsión es la principal línea de investigación.",
+      "fuente": "Extra, 7 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/oro-vivio-dia-violento-seis-muertos-dos-hallazgos-alarmantes-170122.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Santa Rosa (El Oro): barrio Calderón y sector La Bombonera, vía a Bellavista",
+      "lat": -3.449,
+      "lon": -79.96,
+      "fecha": "2026-12-07",
+      "quien": "Atacantes en motocicleta",
+      "detalle": "Dos asesinatos el mismo día: un camionero baleado por la espalda tras una discusión de tránsito con ocupantes de una moto (murió en el hospital), y un conductor de 36 años interceptado por motorizados que siguieron disparando tras perder él el control del carro. Sin detenidos.",
+      "fuente": "Extra, 7 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/oro-vivio-dia-violento-seis-muertos-dos-hallazgos-alarmantes-170122.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Pasaje y Puerto Bolívar (El Oro)",
+      "lat": -3.3,
+      "lon": -79.88,
+      "fecha": "2026-12-07",
+      "general": true,
+      "quien": "Desconocidos",
+      "detalle": "Hallazgo de dos cabezas humanas: en la mañana, en una funda en una calle de Pasaje, con un panfleto de amenazas (la habrían dejado ocupantes de una moto); hacia las 15:30, en una caja de cartón en la av. Quinta Norte de Puerto Bolívar. La Policía no reporta vínculo entre ambos casos.",
+      "fuente": "Extra, 7 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/oro-vivio-dia-violento-seis-muertos-dos-hallazgos-alarmantes-170122.html"
+    },
+    {
+      "tipo": "camaronera",
+      "lugar": "Barrio Costa Azul, sur de Machala (predio camaronero)",
+      "lat": -3.29,
+      "lon": -79.96,
+      "fecha": "2026-12-07",
+      "quien": "Sin determinar",
+      "detalle": "Hallan el cuerpo de un hombre de 31 años en un camino de tierra dentro de un predio camaronero; transeúntes alertaron a la Policía. La causa de muerte está en investigación (la fuente menciona como hipótesis preliminar asfixia por sumersión, sin signos visibles de violencia).",
+      "fuente": "Extra, 7 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/oro-vivio-dia-violento-seis-muertos-dos-hallazgos-alarmantes-170122.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Manta y Montecristi (Manabí)",
+      "lat": -0.97,
+      "lon": -80.7,
+      "fecha": "2026-12-07",
+      "general": true,
+      "quien": "Sin banda identificada en la fuente",
+      "detalle": "Cuatro ataques armados en 24 horas dejaron 4 fallecidos en Manta y Montecristi (balance con datos de la Policía). Ese mismo día, un ataque en Picoazá (Portoviejo) dejó un muerto y un herido grave.",
+      "fuente": "El Diario, 7 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/rafaga-de-violencia-en-manta-y-montecristi-deja-cuatro-personas-asesinadas-en-varios-ataques-07122026"
     }
   ],
   "zonas_criticas": [
