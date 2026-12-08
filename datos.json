@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-08T06:00:00-05:00",
-  "actualizado_texto": "martes 8 dic 2026, 06:00",
+  "actualizado": "2026-12-08T18:00:00-05:00",
+  "actualizado_texto": "martes 8 dic 2026, 18:00",
   "alertas": [
     {
-      "tipo": "critica",
-      "texto": "Yaguachi / Km 26: 2–3 dic, operativo Libertad 1300 (UNASE) — 11 aprehendidos y un preso notificado de una estructura que secuestraba viajeros en la vía Guayaquil–Durán–Virgen de Fátima y los llevaba al Km 26 para cobrar rescate (boletín oficial de la Policía). Sin hechos nuevos al 8 dic (06:00)."
-    },
-    {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 8 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 8 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Taura: sin hechos delictivos nuevos al 8 dic (06:00). Último delito: 10 nov, la UNASE rescató a 2 secuestrados en un camión por Taura."
+      "texto": "Taura, 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la base aérea de Taura), la sentencia contra 16 militares sigue apelada y la investigación del asesinato está estancada; un testigo apunta a Las Águilas, que operan en Taura. Último delito en la zona: 10 nov, UNASE rescató a 2 secuestrados en un camión."
     },
     {
       "tipo": "critica",
-      "texto": "El Oro, 7 dic: día violento — 2 asesinados en el centro de Machala por presunta extorsión ('vacunas'), 2 en Santa Rosa, cabezas humanas halladas en Pasaje y Puerto Bolívar, y un cuerpo en un predio camaronero de Costa Azul (Machala)."
+      "texto": "Yaguachi / Km 26: sin hechos graves nuevos al 8 dic (18:00). Último: 2–3 dic, operativo Libertad 1300 — 11 aprehendidos de una estructura que secuestraba viajeros en la vía Guayaquil–Durán y los llevaba al Km 26. 1 dic: Policía recuperó una camioneta robada en Yaguachi."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Puná: sin hechos delictivos nuevos al 8 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 8 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "Manabí, 7 dic: 4 muertos en cuatro ataques en Manta y Montecristi en 24 h. Guayaquil: masacre del 6 dic en Mapasingue Oeste (6 muertos). Estado de excepción vigente en ocho provincias, sin toque de queda."
+      "texto": "Durán / vía a Naranjal, 8 dic: 2 detenidos tras persecución hasta el km 11 con USD 47.770, chalecos y cascos con distintivos de FF.AA. — atención a uniformes militares falsos en accesos a Taura. 6 dic: rescate de 2 secuestrados en Peñón del Río (Durán)."
+    },
+    {
+      "tipo": "operativo",
+      "texto": "8 dic: UNASE reporta 6 operativos antiextorsión con 22 aprehendidos (incluye Durán y Monte Sinaí). Estado de excepción en ocho provincias (renovado el 11 nov por 30 días), sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -172,9 +172,9 @@
         "lamafia"
       ],
       "disputa": false,
-      "fecha": "2026-04-17",
-      "detalle": "Habitantes y analistas señalan a Las Águilas (alineadas con Los Choneros) como la banda que controla la parroquia: vacunas de USD 5.000–8.000 al año a comerciantes, amenazas a docentes y 8 muertes violentas en 2024. En julio de 2025 aparecieron panfletos extorsivos firmados por \"La Mafia\". El 17 abr 2026 el Ejército capturó en Churute a un presunto integrante de Las Águilas de una red que extorsionaba camaroneras de Taura, Churute y Puerto Inca.",
-      "fuente": "Expreso, 2 feb 2025 / El Universo, 17 jul 2025 / El Diario, 17 abr 2026",
+      "fecha": "2026-12-08",
+      "detalle": "Habitantes y analistas señalan a Las Águilas (alineadas con Los Choneros) como la banda que controla la parroquia: vacunas de USD 5.000–8.000 al año a comerciantes, amenazas a docentes y 8 muertes violentas en 2024. En julio de 2025 aparecieron panfletos extorsivos firmados por \"La Mafia\". El 17 abr 2026 el Ejército capturó en Churute a un presunto integrante de Las Águilas de una red que extorsionaba camaroneras de Taura, Churute y Puerto Inca. 8 dic 2026: El Comercio y EFE describen a Los Águilas como el grupo que opera en Taura, mencionado por un testigo del caso Las Malvinas.",
+      "fuente": "Expreso, 2 feb 2025 / El Universo, 17 jul 2025 / El Diario, 17 abr 2026 / El Comercio, 8 dic 2026",
       "url": "https://www.expreso.ec/actualidad/taura-miedo-policia-nacional-fuerzas-armadas-aguilas-extorsion-vacunas-muertes-violentas-230020.html"
     },
     {
@@ -5623,6 +5623,75 @@
       "detalle": "Cuatro ataques armados en 24 horas dejaron 4 fallecidos en Manta y Montecristi (balance con datos de la Policía). Ese mismo día, un ataque en Picoazá (Portoviejo) dejó un muerto y un herido grave.",
       "fuente": "El Diario, 7 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/rafaga-de-violencia-en-manta-y-montecristi-deja-cuatro-personas-asesinadas-en-varios-ataques-07122026"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Taura",
+      "lugar": "Taura, Naranjal – manglar cercano a la Base Aérea de Taura",
+      "lat": -2.29,
+      "lon": -79.69,
+      "fecha": "2026-12-08",
+      "quien": "FF.AA. (FAE) / Fiscalía – Las Águilas mencionadas por un testigo",
+      "detalle": "Segundo aniversario del caso Las Malvinas (4 menores detenidos por militares el 8 dic 2024, llevados a las inmediaciones de la base aérea de Taura y hallados calcinados en un manglar). 16 militares de la FAE fueron sentenciados en dic 2025 por desaparición forzada (11 a 34 años 8 meses; 5 a 30 meses), pero la sentencia no está ejecutoriada por apelación. La investigación por el asesinato sigue estancada: un testigo vincula a integrantes de Las Águilas, grupo que opera en Taura. Amnistía Internacional pidió cumplir el fallo de la Corte Constitucional.",
+      "fuente": "El Comercio / EFE, 8 dic 2026",
+      "url": "https://www.elcomercio.com/actualidad/seguridad/caso-las-malvinas-cumple-dos-anos-pedidos-reparacion-justicia-2026/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "lugar": "San Jacinto de Yaguachi (Distrito Yaguachi)",
+      "lat": -2.095,
+      "lon": -79.69,
+      "fecha": "2026-12-01",
+      "quien": "Policía Nacional – Distrito Yaguachi",
+      "detalle": "En patrullaje y control, la Policía recuperó una camioneta doble cabina con alerta de robo tras detectar inconsistencias en sus datos de identificación; fue entregada a la Policía Judicial. Sin detenidos reportados.",
+      "fuente": "La Primera Estación, 1 dic 2026",
+      "url": "https://laprimeraestacion.com/noticia/policia-recupera-camioneta-reportada-como-robada-en-yaguachi-tras-patrullaje-i731ca"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Durán – peaje Durán–Boliche hasta el km 11 de la vía a Naranjal (Guayas)",
+      "lat": -2.21,
+      "lon": -79.74,
+      "fecha": "2026-12-08",
+      "quien": "Policía Nacional (Zona 8) – sin banda identificada",
+      "detalle": "Persecución a una camioneta con alerta de robo que evadió controles: 2 detenidos en el km 11 de la vía a Naranjal, que se despojaron de prendas tipo militar. Decomiso: USD 47.770 en efectivo sin justificar, 2 chalecos balísticos y 2 cascos tácticos con distintivos de FF.AA., cinturón táctico y prendas tipo BAF. Se investiga nexo con un GDO y un segundo vehículo. Vía de acceso hacia Taura y zona camaronera.",
+      "fuente": "Metro Ecuador, 8 dic 2026",
+      "url": "https://www.metroecuador.com.ec/noticias/2026/12/08/persecucion-policial-en-duran-termina-con-dos-detenidos-y-usd-47770-incautados/"
+    },
+    {
+      "tipo": "operativo",
+      "general": true,
+      "lugar": "Guayas (Durán; Monte Sinaí y Simón Bolívar), Santa Elena, Los Ríos y Sierra",
+      "lat": -2.17,
+      "lon": -79.83,
+      "fecha": "2026-12-08",
+      "quien": "UNASE – Policía Nacional; sin banda identificada",
+      "detalle": "Seis operativos antiextorsión (Libertad 1303 a 1310): 22 aprehendidos y 1 secuestrado liberado. En Durán, 4 detenidos que dejaron panfletos y un presunto artefacto explosivo en una fábrica de pallets para cobrar USD 8.000; 6 detenidos en Monte Sinaí, Tarifa y Simón Bolívar (USD 10.000); un secuestro extorsivo (USD 70.000) con la víctima hallada en Santa Elena; 2 detenidos en Guayaquil por un caso de Buena Fe.",
+      "fuente": "Metro Ecuador, 8 dic 2026",
+      "url": "https://www.metroecuador.com.ec/noticias/2026/12/08/seis-operativos-policiales-dejan-22-aprehendidos-por-presunta-extorsion-en-ecuador/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Durán: El Arbolito, Peñón del Río y vía a El Recreo (Guayas)",
+      "lat": -2.16,
+      "lon": -79.84,
+      "fecha": "2026-12-06",
+      "quien": "Policía Nacional – sin banda identificada en el texto",
+      "detalle": "Tras alerta del ECU 911, más de 8 allanamientos: 2 personas secuestradas fueron halladas en Peñón del Río vigiladas por menores armados. 1 adulto aprehendido y 5 adolescentes aislados; decomiso de 3 armas de fuego, 2 alimentadoras y un automóvil; recuperado un camión de las víctimas.",
+      "fuente": "Extra, 7 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/duran-rescatan-dos-secuestrados-vigilados-adolescentes-armados-170052.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio San Jorge Bajo, sur de Esmeraldas",
+      "lat": 0.94,
+      "lon": -79.66,
+      "fecha": "2026-12-07",
+      "quien": "Sin banda identificada en la fuente",
+      "detalle": "En la noche, hombres armados ingresaron a una vivienda y dispararon contra una pareja: ambos fallecieron (uno en el lugar y otra en el hospital). Sin detenidos.",
+      "fuente": "Extra, 8 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/esmeraldas-esposos-asesinados-tiros-vivienda-barrio-san-jorge-170181.html"
     }
   ],
   "zonas_criticas": [
@@ -5631,7 +5700,7 @@
       "lat": -2.32,
       "lon": -79.7,
       "radio_m": 7000,
-      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos.",
+      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). 8 dic 2026: a dos años del caso Las Malvinas, la sentencia contra 16 militares de la FAE sigue apelada y la investigación del asesinato está estancada (un testigo vincula a Las Águilas). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos.",
       "fuente": "Primicias / Metro Ecuador / El Universo",
       "url": "https://www.primicias.ec/seguridad/asaltos-extorsion-puntos-criticos-cadena-logistica-exportacion-guayas-eloro-76025/",
       "zona": "Taura"
@@ -5711,5 +5780,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación"
 }
