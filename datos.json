@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-09T06:00:00-05:00",
-  "actualizado_texto": "miércoles 9 dic 2026, 06:00",
+  "actualizado": "2026-12-09T18:00:00-05:00",
+  "actualizado_texto": "miércoles 9 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 9 dic (06:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia contra 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
+      "texto": "Taura: sin hechos nuevos al 9 dic (18:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos graves nuevos al 9 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 — 11 aprehendidos de una estructura de Las Águilas que secuestraba viajeros en la vía Durán–Tambo y los llevaba al Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 9 dic (18:00); en la mañana hubo un choque con heridos en el km 25 de la vía Durán–Tambo (Virgen de Fátima). Último delito: 2–3 dic, operativo Libertad 1300 — aprehendidos de Las Águilas que secuestraban viajeros y los llevaban al Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 9 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 9 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 9 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
-    },
-    {
-      "tipo": "alta",
-      "texto": "Guayaquil, 7 dic (23:00): ataque desde moto en el Suburbio (calle 41 y Francisco Segura), 1 muerto y 1 herido. 8 dic: 2 detenidos en Durán–vía a Naranjal con USD 47.770 y prendas con distintivos militares — atención a uniformes falsos en accesos a Taura."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 9 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "operativo",
-      "texto": "7–8 dic: FF.AA. aprehenden en Nueva Prosperina a una presunta integrante de Los Fénix con un arma; UNASE reporta 6 operativos antiextorsión (22 aprehendidos). Estado de excepción en ocho provincias (renovado el 11 nov por 30 días), sin toque de queda."
+      "texto": "9 dic: el Ejército aprehende en Milagro (recinto El Recreo, Venecia) a 4 presuntos miembros de Las Águilas con armas y cámaras; hallan una poza con cocodrilos usada presuntamente para desaparecer víctimas. Las Águilas también son señaladas en Taura y Km 26."
+    },
+    {
+      "tipo": "alta",
+      "texto": "9 dic: asesinan a tiros a un excandidato a la Prefectura en Chipipe, Salinas (2 detenidos). 8 dic (noche): 2 muertos y 2 heridos en Puerto Bolívar y la Zona Rosa de Machala. Estado de excepción en ocho provincias vigente hasta mediados de diciembre, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -704,10 +704,10 @@
         "aguilas"
       ],
       "disputa": false,
-      "fecha": "2026-06-08",
-      "detalle": "Principal zona de operaciones de Los Águilas, brazo armado de Los Choneros.",
-      "fuente": "Primicias, 8 jun 2026",
-      "url": "https://www.primicias.ec/seguridad/crimen-falsa-bandera-masacre-ocho-daule-sombra-alias-doblea-firma-lobos-124841/"
+      "fecha": "2026-12-09",
+      "detalle": "Principal zona de operaciones de Los Águilas, brazo armado de Los Choneros. 9 dic 2026: el Ejército aprehendió a 4 presuntos integrantes de Las Águilas en el recinto El Recreo (parroquia Venecia) con armas, radios y cámaras; hallaron una poza con cocodrilos que se presume usaban para desaparecer víctimas.",
+      "fuente": "Ecuador 221 / Reuters, 9 dic 2026",
+      "url": "https://ecuador221.com.ec/militares-detienen-a-cuatro-miembros-de-los-aguilas-en-milagro/"
     },
     {
       "id": "playas",
@@ -5739,6 +5739,39 @@
       "detalle": "Caso de secuestro extorsivo del 28 jul 2026: 5 hombres armados interceptaron a 3 personas en la vía Naranjal–La Troncal y obligaron a una a transferir USD 3.000. La Policía ubicó en el sector Virgen de Fátima al titular de la cuenta que recibió el dinero (retirado en Durán). 2 procesados: uno con prisión preventiva y otro con medidas alternativas.",
       "fuente": "Fiscalía General del Estado, 3 ago 2026",
       "url": "https://www.fiscalia.gob.ec/2-procesados-por-presunto-secuestro-extorsivo-en-yaguachi/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Chipipe, cantón Salinas (Santa Elena)",
+      "lat": -2.205,
+      "lon": -80.975,
+      "fecha": "2026-12-09",
+      "quien": "Sicarios (sin banda identificada) – Policía Nacional",
+      "detalle": "En la tarde, un excandidato a la Prefectura de Santa Elena fue atacado a tiros (unos 10 impactos) mientras conducía una camioneta y murió en el sitio. Según el reporte preliminar, 2 sospechosos fueron detenidos en la vía hacia Punta Carnero.",
+      "fuente": "Vistazo, 9 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-12-09-andres-drouet-excandidato-santa-elena-adn-asesinado-salinas-DF11361266"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Recinto El Recreo, parroquia Venecia, Milagro (Guayas)",
+      "lat": -2.17,
+      "lon": -79.55,
+      "fecha": "2026-12-09",
+      "quien": "Ejército / Ministerio de Defensa – Las Águilas",
+      "detalle": "Operación militar en tres predios: 4 presuntos integrantes del GDO Las Águilas aprehendidos mientras custodiaban armas. Decomiso de 3 armas de fuego, 25 municiones, alimentadoras, 3 radios, 3 motos y 7 cámaras de videovigilancia. En una poza se hallaron unos 10 cocodrilos/lagartos que, según el Ministerio, se presume eran usados para desaparecer víctimas; fueron entregados a la autoridad ambiental.",
+      "fuente": "Ecuador 221 / Reuters (La República), 9 dic 2026",
+      "url": "https://ecuador221.com.ec/militares-detienen-a-cuatro-miembros-de-los-aguilas-en-milagro/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Puerto Bolívar (barrio 12 de Noviembre) y Zona Rosa de Machala (El Oro)",
+      "lat": -3.265,
+      "lon": -79.975,
+      "fecha": "2026-12-08",
+      "quien": "Sicarios (sin banda identificada)",
+      "detalle": "Noche del martes: dos ataques armados. En Puerto Bolívar un joven fue perseguido por hombres en moto y asesinado (presuntamente por una moto eléctrica robada); en una discoteca de la Zona Rosa de Machala varios atacantes mataron a un hombre y dejaron 2 heridos. Sin detenidos.",
+      "fuente": "Extra, 9 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/ataques-armados-oro-dos-hombres-asesinados-machala-170253.html"
     }
   ],
   "zonas_criticas": [
@@ -5827,5 +5860,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters"
 }
