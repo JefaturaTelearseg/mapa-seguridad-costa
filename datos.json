@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-08T18:00:00-05:00",
-  "actualizado_texto": "martes 8 dic 2026, 18:00",
+  "actualizado": "2026-12-09T06:00:00-05:00",
+  "actualizado_texto": "miércoles 9 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura, 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la base aérea de Taura), la sentencia contra 16 militares sigue apelada y la investigación del asesinato está estancada; un testigo apunta a Las Águilas, que operan en Taura. Último delito en la zona: 10 nov, UNASE rescató a 2 secuestrados en un camión."
+      "texto": "Taura: sin hechos nuevos al 9 dic (06:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia contra 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos graves nuevos al 8 dic (18:00). Último: 2–3 dic, operativo Libertad 1300 — 11 aprehendidos de una estructura que secuestraba viajeros en la vía Guayaquil–Durán y los llevaba al Km 26. 1 dic: Policía recuperó una camioneta robada en Yaguachi."
+      "texto": "Yaguachi / Km 26: sin hechos graves nuevos al 9 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 — 11 aprehendidos de una estructura de Las Águilas que secuestraba viajeros en la vía Durán–Tambo y los llevaba al Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 8 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 9 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 8 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 9 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "Durán / vía a Naranjal, 8 dic: 2 detenidos tras persecución hasta el km 11 con USD 47.770, chalecos y cascos con distintivos de FF.AA. — atención a uniformes militares falsos en accesos a Taura. 6 dic: rescate de 2 secuestrados en Peñón del Río (Durán)."
+      "texto": "Guayaquil, 7 dic (23:00): ataque desde moto en el Suburbio (calle 41 y Francisco Segura), 1 muerto y 1 herido. 8 dic: 2 detenidos en Durán–vía a Naranjal con USD 47.770 y prendas con distintivos militares — atención a uniformes falsos en accesos a Taura."
     },
     {
       "tipo": "operativo",
-      "texto": "8 dic: UNASE reporta 6 operativos antiextorsión con 22 aprehendidos (incluye Durán y Monte Sinaí). Estado de excepción en ocho provincias (renovado el 11 nov por 30 días), sin toque de queda."
+      "texto": "7–8 dic: FF.AA. aprehenden en Nueva Prosperina a una presunta integrante de Los Fénix con un arma; UNASE reporta 6 operativos antiextorsión (22 aprehendidos). Estado de excepción en ocho provincias (renovado el 11 nov por 30 días), sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5692,6 +5692,53 @@
       "detalle": "En la noche, hombres armados ingresaron a una vivienda y dispararon contra una pareja: ambos fallecieron (uno en el lugar y otra en el hospital). Sin detenidos.",
       "fuente": "Extra, 8 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/esmeraldas-esposos-asesinados-tiros-vivienda-barrio-san-jorge-170181.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Calle 41 y Francisco Segura, Suburbio (sur de Guayaquil)",
+      "lat": -2.215,
+      "lon": -79.918,
+      "fecha": "2026-12-07",
+      "quien": "Desconocidos en moto",
+      "detalle": "Hacia las 23:00, desde una moto dispararon varias veces contra un grupo de jóvenes (20 a 23 años) que estaba en la calle: 1 fallecido y 1 herido trasladado a una casa de salud. Sin detenidos reportados.",
+      "fuente": "Teleamazonas, 8 dic 2026",
+      "url": "https://www.teleamazonas.com/actualidad/reportajes-24horas/ataque-armado-suburbio-guayaquil-135247/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Nueva Prosperina, noroeste de Guayaquil",
+      "lat": -2.13,
+      "lon": -79.96,
+      "fecha": "2026-12-07",
+      "quien": "Fuerzas Armadas – Fuerza de Tarea Conjunta Guayas",
+      "detalle": "Operación militar: 1 mujer aprehendida por su presunta vinculación con el GDO Los Fénix; decomiso de un arma de fuego.",
+      "fuente": "El Diario, 7 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/detienen-a-una-mujer-en-guayaquil-por-su-presunta-vinculacion-con-una-banda-tenia-un-arma-07122026/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "general": true,
+      "lugar": "Yaguachi, Jujan, Milagro, Naranjal, El Triunfo y El Empalme (Guayas)",
+      "lat": -2.095,
+      "lon": -79.69,
+      "fecha": "2025-12-09",
+      "quien": "Policía Nacional y Fuerzas Armadas",
+      "detalle": "Operativo Apolo 13.0 (desde las 03:00) contra Los Choneros y Los Lobos por secuestro, extorsión y asaltos en carreteras, con intervenciones en varios cantones, entre ellos Yaguachi. En Naranjal se liberó a 2 secuestrados tras un enfrentamiento en el que murió un secuestrador; 9 detenidos, entre ellos un agente activo de la CTE señalado de montar controles falsos para asaltar buses y camiones. En Durán se capturó a un integrante de Chone Killers con armas, municiones y explosivos. Se retuvieron 8 vehículos y 8 motos.",
+      "fuente": "El Universo, 9 dic 2025",
+      "url": "https://www.eluniverso.com/noticias/seguridad/guayas-liberan-a-dos-personas-secuestradas-y-detienen-a-un-miembro-de-la-cte-que-estaria-involucrado-en-asaltos-en-carreteras-nota/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "lugar": "Virgen de Fátima (Km 26), Yaguachi – vía Naranjal–La Troncal",
+      "lat": -2.215,
+      "lon": -79.6,
+      "fecha": "2026-08-03",
+      "quien": "Fiscalía / Policía Nacional (Dinased)",
+      "detalle": "Caso de secuestro extorsivo del 28 jul 2026: 5 hombres armados interceptaron a 3 personas en la vía Naranjal–La Troncal y obligaron a una a transferir USD 3.000. La Policía ubicó en el sector Virgen de Fátima al titular de la cuenta que recibió el dinero (retirado en Durán). 2 procesados: uno con prisión preventiva y otro con medidas alternativas.",
+      "fuente": "Fiscalía General del Estado, 3 ago 2026",
+      "url": "https://www.fiscalia.gob.ec/2-procesados-por-presunto-secuestro-extorsivo-en-yaguachi/"
     }
   ],
   "zonas_criticas": [
