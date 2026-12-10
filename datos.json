@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-09T18:00:00-05:00",
-  "actualizado_texto": "miércoles 9 dic 2026, 18:00",
+  "actualizado": "2026-12-10T06:00:00-05:00",
+  "actualizado_texto": "jueves 10 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 9 dic (18:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
+      "texto": "Taura: sin hechos nuevos al 10 dic (06:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 9 dic (18:00); en la mañana hubo un choque con heridos en el km 25 de la vía Durán–Tambo (Virgen de Fátima). Último delito: 2–3 dic, operativo Libertad 1300 — aprehendidos de Las Águilas que secuestraban viajeros y los llevaban al Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 10 dic (06:00). Último delito: 2–3 dic, operativo Libertad 1300 — aprehendidos de Las Águilas que secuestraban viajeros y los llevaban al Km 26. Las Águilas siguen bajo presión militar en Milagro (vecino)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 9 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 10 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 9 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 10 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "operativo",
-      "texto": "9 dic: el Ejército aprehende en Milagro (recinto El Recreo, Venecia) a 4 presuntos miembros de Las Águilas con armas y cámaras; hallan una poza con cocodrilos usada presuntamente para desaparecer víctimas. Las Águilas también son señaladas en Taura y Km 26."
+      "texto": "9 dic: el Ejército aprehende en Milagro (recinto El Recreo, Venecia) a 4 presuntos miembros de Las Águilas; el Ministerio de Defensa habla de un «centro de tortura» con caimanes para desaparecer víctimas. Ecuavisa reporta 5 detenidos vinculados al crimen de 8 jóvenes de Daule."
     },
     {
       "tipo": "alta",
-      "texto": "9 dic: asesinan a tiros a un excandidato a la Prefectura en Chipipe, Salinas (2 detenidos). 8 dic (noche): 2 muertos y 2 heridos en Puerto Bolívar y la Zona Rosa de Machala. Estado de excepción en ocho provincias vigente hasta mediados de diciembre, sin toque de queda."
+      "texto": "9 dic: asesinan a tiros a un excandidato a la Prefectura en Chipipe, Salinas — ya son 3 los aprehendidos. 8 dic (noche): 2 muertos y 2 heridos en Puerto Bolívar y Machala. Estado de excepción en ocho provincias vigente hasta el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5747,9 +5747,9 @@
       "lon": -80.975,
       "fecha": "2026-12-09",
       "quien": "Sicarios (sin banda identificada) – Policía Nacional",
-      "detalle": "En la tarde, un excandidato a la Prefectura de Santa Elena fue atacado a tiros (unos 10 impactos) mientras conducía una camioneta y murió en el sitio. Según el reporte preliminar, 2 sospechosos fueron detenidos en la vía hacia Punta Carnero.",
-      "fuente": "Vistazo, 9 dic 2026",
-      "url": "https://www.vistazo.com/seguridad/2026-12-09-andres-drouet-excandidato-santa-elena-adn-asesinado-salinas-DF11361266"
+      "detalle": "En la tarde, un excandidato a la Prefectura de Santa Elena fue atacado a tiros (unos 10 impactos) mientras conducía una camioneta y murió en el sitio. Tras una persecución hacia Punta Carnero, la Policía capturó a 2 sospechosos; al cierre del 9 dic ya eran 3 los aprehendidos procesados por la Fiscalía. Sin banda identificada en las fuentes.",
+      "fuente": "Vistazo / Extra, 9 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-12-09-tres-detenidos-persecucion-asesinato-andres-drouet-salinas-DF11361570"
     },
     {
       "tipo": "operativo",
@@ -5758,8 +5758,8 @@
       "lon": -79.55,
       "fecha": "2026-12-09",
       "quien": "Ejército / Ministerio de Defensa – Las Águilas",
-      "detalle": "Operación militar en tres predios: 4 presuntos integrantes del GDO Las Águilas aprehendidos mientras custodiaban armas. Decomiso de 3 armas de fuego, 25 municiones, alimentadoras, 3 radios, 3 motos y 7 cámaras de videovigilancia. En una poza se hallaron unos 10 cocodrilos/lagartos que, según el Ministerio, se presume eran usados para desaparecer víctimas; fueron entregados a la autoridad ambiental.",
-      "fuente": "Ecuador 221 / Reuters (La República), 9 dic 2026",
+      "detalle": "Operación militar en tres predios: 4 presuntos integrantes del GDO Las Águilas aprehendidos mientras custodiaban armas. Decomiso de 3 armas de fuego, 25 municiones, alimentadoras, 3 radios, 3 motos y 7 cámaras de videovigilancia. En una poza se hallaron unos 10 cocodrilos/lagartos que, según el Ministerio, se presume eran usados para desaparecer víctimas; fueron entregados a la autoridad ambiental. El Ministerio de Defensa calificó el lugar como un presunto «centro de tortura». Ecuavisa (9 dic) reporta 5 detenidos de Las Águilas en Milagro vinculados al crimen de 8 jóvenes de Daule.",
+      "fuente": "Ecuador 221 / El Universo / Ecuavisa, 9 dic 2026",
       "url": "https://ecuador221.com.ec/militares-detienen-a-cuatro-miembros-de-los-aguilas-en-milagro/"
     },
     {
