@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-11T06:00:00-05:00",
-  "actualizado_texto": "viernes 11 dic 2026, 06:00",
+  "actualizado": "2026-12-11T18:00:00-05:00",
+  "actualizado_texto": "viernes 11 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 11 dic (06:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
+      "texto": "Taura: sin hechos nuevos al 11 dic (18:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión. 8 dic: segundo aniversario del caso Las Malvinas (menores hallados junto a la Base Aérea), sentencia a 16 militares apelada."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 11 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (secuestro de viajeros llevados al Km 26). 9 dic: militares hallan en Milagro (vecino) inmuebles de Las Águilas con 10 caimanes usados para desaparecer víctimas."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 11 dic (18:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en una hacienda de Manga de Jején."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 11 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 11 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 11 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias: SNGR reporta desbordes en Progreso y Yaguachi (5 dic)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 11 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "10 dic: en Manabí, un adolescente asesinado en la vía Portoviejo–Pachinche y un comerciante en Ricaurte (Chone); en el distrito Manta liberan a 1 de 2 adolescentes secuestrados (pedían USD 2 millones)."
+      "texto": "11 dic: asesinan a tiros a una psicóloga afuera de la Universidad Técnica de Babahoyo. 10 dic: 4 aprehendidos con armas en Picoazá (Portoviejo)."
     },
     {
       "tipo": "operativo",
-      "texto": "10 dic: red de tráfico de armas desarticulada en Guayas, Los Ríos y El Oro (10 detenidos, incluido un policía). Estado de excepción en ocho provincias vigente hasta el 15 dic, sin toque de queda."
+      "texto": "10–11 dic: operación «Odisea» contra el brazo armado de Los Lobos (10 detenidos en El Oro, Guayas y Los Ríos, con apoyo DEA/Comando Sur) y Apolo 43 en Guayaquil y Durán (16–17 aprehendidos, 14 armas). Estado de excepción en ocho provincias hasta el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5775,14 +5775,13 @@
     },
     {
       "tipo": "operativo",
-      "lugar": "Guayas, Los Ríos y El Oro (sectores no precisados)",
-      "lat": -2.05,
-      "lon": -79.75,
+      "lugar": "Huaquillas, Santa Rosa, Pasaje y Machala (El Oro); Milagro y distrito 9 de Octubre de Guayaquil (Guayas); Babahoyo (Los Ríos)",
+      "lat": -3.26,
+      "lon": -79.96,
       "fecha": "2026-12-10",
-      "general": true,
-      "quien": "Fiscalía General del Estado y Policía Nacional",
-      "detalle": "Madrugada: operativo contra una presunta red de tráfico de armas de fuego y municiones que abastecía a grupos de delincuencia organizada en varias provincias. 10 detenidos, entre ellos un servidor policial. Indicios: municiones de varios calibres, vehículos y celulares.",
-      "fuente": "Primicias, 10 dic 2026",
+      "quien": "Policía Nacional (Antinarcóticos) y Fiscalía, con apoyo de la DEA y el Comando Sur de EE.UU.",
+      "detalle": "Operación «Odisea» (10 dic) tras 11 meses de investigación contra el brazo operativo de Los Lobos, dedicado al tráfico de drogas (centrado en Machala) y de armas: 10 detenidos en 7 distritos de El Oro, Guayas y Los Ríos, entre ellos un policía en servicio activo. Decomiso: 3 armas, 16.226 municiones, 14 celulares, 2 vehículos, 2 motos y 4 alimentadoras.",
+      "fuente": "Primicias, 10 dic 2026; Extra, 11 dic 2026",
       "url": "https://www.primicias.ec/sucesos/detenidos-trafico-armas-guayas-losrios-eloro-policia-fiscalia-139100/"
     },
     {
@@ -5864,6 +5863,62 @@
       "detalle": "Con rastreo satelital, el Ejército localizó y recuperó un camión reportado como robado. Sin detenidos reportados.",
       "fuente": "El Diario, 10 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/localizan-y-recuperan-camion-robado-mediante-rastreo-satelital-en-san-carlos-quevedo-10122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil y Durán (11 distritos)",
+      "lat": -2.17,
+      "lon": -79.9,
+      "fecha": "2026-12-11",
+      "general": true,
+      "quien": "Policía Nacional",
+      "detalle": "Operativo Apolo 43: 35 intervenciones en 11 distritos de Guayaquil y Durán contra 8 GDO (Tiguerones, Lobos, Fatales, Águilas, Mafia 18, Chone Killers, Lagartos y Freddy Krueger). 16–17 aprehendidos; 14 armas de fuego, 60 municiones, 16 armas blancas, 173 dosis de droga, 4 vehículos y 20 motos.",
+      "fuente": "El Diario, 11 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/operativo-apolo-43-deja-14-armas-decomisadas-y-17-personas-aprehendidas-en-guayas-11122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Parroquia Picoazá, Portoviejo (Manabí)",
+      "lat": -1.03,
+      "lon": -80.49,
+      "fecha": "2026-12-10",
+      "quien": "Policía Nacional",
+      "detalle": "Detención en flagrancia de 4 hombres que, según la Policía, planificaban un delito. Decomiso: 2 pistolas, 7 cartuchos, 2 alimentadoras, 2 motos y 3 celulares.",
+      "fuente": "El Universo, 10 dic 2026",
+      "url": "https://www.eluniverso.com/politica/seguridad/cuatro-hombres-fueron-aprehendidos-con-armas-mientras-presuntamente-planificaban-un-delito-en-portoviejo-nota/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Exteriores de la Universidad Técnica de Babahoyo (Los Ríos)",
+      "lat": -1.8,
+      "lon": -79.53,
+      "fecha": "2026-12-11",
+      "quien": "Desconocidos (sin información oficial)",
+      "detalle": "En la mañana, una psicóloga de 27 años que iba en moto a su trabajo fue interceptada y asesinada a tiros. Versión preliminar de intento de robo, sin confirmar; sin detenidos.",
+      "fuente": "El Diario, 11 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/asesinan-a-exreina-universitaria-cuando-se-dirigia-a-su-trabajo-en-babahoyo-los-rios-11122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Manga de Jején, circuito Roberto Astudillo, Milagro (Guayas)",
+      "lat": -2.1,
+      "lon": -79.52,
+      "fecha": "2026-12-10",
+      "quien": "Policía Nacional (GIR y Criminalística)",
+      "detalle": "Extorsión con explosivo: en la tarde, tras alerta de moradores, la Policía halló afuera de una hacienda un presunto artefacto explosivo de alto poder con mecha y un panfleto con amenazas al dueño, sus trabajadores y su familia. Sin detonación ni detenidos.",
+      "fuente": "Extra, 11 dic 2026",
+      "url": "https://extra.ec/noticia/justicia/policia-halla-artefacto-explosivo-amenaza-dueno-hacienda-milagro-170553.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Mapasingue Este – km 4,5 de la vía a Daule, Guayaquil",
+      "lat": -2.16,
+      "lon": -79.93,
+      "fecha": "2026-12-11",
+      "quien": "Policía Nacional (distrito Florida)",
+      "detalle": "Tras una alerta del ECU 911, dos hombres en moto huyeron de un control y fueron detenidos tras una persecución hasta el km 4,5 de la vía a Daule. Decomiso: dosis de presunta droga, 2 celulares y 1 moto.",
+      "fuente": "Extra, 11 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/persecucion-policial-termino-dos-sujetos-aprehendidos-via-daule-170585.html"
     }
   ],
   "zonas_criticas": [
