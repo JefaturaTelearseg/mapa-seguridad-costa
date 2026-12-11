@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-10T18:00:00-05:00",
-  "actualizado_texto": "jueves 10 dic 2026, 18:00",
+  "actualizado": "2026-12-11T06:00:00-05:00",
+  "actualizado_texto": "viernes 11 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 10 dic (18:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada; un testigo apunta a Las Águilas. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
+      "texto": "Taura: sin hechos nuevos al 11 dic (06:00). 8 dic: a dos años del caso Las Malvinas (menores hallados calcinados junto a la Base Aérea de Taura), la sentencia a 16 militares sigue apelada. Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 10 dic (18:00). Último delito: 2–3 dic, operativo Libertad 1300 — aprehendidos de Las Águilas que secuestraban viajeros y los llevaban al Km 26. Las Águilas siguen bajo presión militar en Milagro (vecino)."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 11 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (secuestro de viajeros llevados al Km 26). 9 dic: militares hallan en Milagro (vecino) inmuebles de Las Águilas con 10 caimanes usados para desaparecer víctimas."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 10 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 11 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 10 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
-    },
-    {
-      "tipo": "operativo",
-      "texto": "10 dic: Fiscalía y Policía desarticulan una red de tráfico de armas en Guayas, Los Ríos y El Oro — 10 detenidos, entre ellos un policía. En Manabí (Portoviejo y Manta) decomisan 7 fusiles ingresados por courier, atribuidos a Los Lobos. 9 dic: 4 de Las Águilas aprehendidos en Milagro (vecino de Yaguachi)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 11 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias: SNGR reporta desbordes en Progreso y Yaguachi (5 dic)."
     },
     {
       "tipo": "alta",
-      "texto": "9 dic: asesinan a tiros a un excandidato a la Prefectura en Chipipe, Salinas (3 aprehendidos). 8 dic: 2 muertos en Puerto Bolívar y Machala. Estado de excepción en ocho provincias vigente hasta el 15 dic, sin toque de queda."
+      "texto": "10 dic: en Manabí, un adolescente asesinado en la vía Portoviejo–Pachinche y un comerciante en Ricaurte (Chone); en el distrito Manta liberan a 1 de 2 adolescentes secuestrados (pedían USD 2 millones)."
+    },
+    {
+      "tipo": "operativo",
+      "texto": "10 dic: red de tráfico de armas desarticulada en Guayas, Los Ríos y El Oro (10 detenidos, incluido un policía). Estado de excepción en ocho provincias vigente hasta el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -5758,7 +5758,7 @@
       "lon": -79.55,
       "fecha": "2026-12-09",
       "quien": "Ejército / Ministerio de Defensa – Las Águilas",
-      "detalle": "Operación militar en tres predios: 4 presuntos integrantes del GDO Las Águilas aprehendidos mientras custodiaban armas. Decomiso de 3 armas de fuego, 25 municiones, alimentadoras, 3 radios, 3 motos y 7 cámaras de videovigilancia. En una poza se hallaron unos 10 cocodrilos/lagartos que, según el Ministerio, se presume eran usados para desaparecer víctimas; fueron entregados a la autoridad ambiental. El Ministerio de Defensa calificó el lugar como un presunto «centro de tortura». Ecuavisa (9 dic) reporta 5 detenidos de Las Águilas en Milagro vinculados al crimen de 8 jóvenes de Daule.",
+      "detalle": "Operación militar en tres predios: 4 presuntos integrantes del GDO Las Águilas aprehendidos mientras custodiaban armas. Decomiso de 3 armas de fuego, 25 municiones, alimentadoras, 3 radios, 3 motos y 7 cámaras de videovigilancia. En una poza se hallaron unos 10 cocodrilos/lagartos que, según el Ministerio, se presume eran usados para desaparecer víctimas; fueron entregados a la autoridad ambiental. El Ministerio de Defensa calificó el lugar como un presunto «centro de tortura». Ecuavisa (9 dic) reporta 5 detenidos de Las Águilas en Milagro vinculados al crimen de 8 jóvenes de Daule. Según el Ministerio de Defensa, en los inmuebles había 10 caimanes que habrían servido para deshacerse de restos de víctimas («centro de tortura»); también se decomisaron armas, municiones y equipos de vigilancia (El Universo, 9 dic).",
       "fuente": "Ecuador 221 / El Universo / Ecuavisa, 9 dic 2026",
       "url": "https://ecuador221.com.ec/militares-detienen-a-cuatro-miembros-de-los-aguilas-en-milagro/"
     },
@@ -5807,6 +5807,63 @@
       "detalle": "Operación Fénix 698: 5 allanamientos y 6 detenidos de una presunta banda que asaltaba fincas aisladas de noche, con armas de fuego, para robar ganado y maquinaria agrícola (caso previo en Pedernales, marzo 2026). Retenidos un camión y 5 celulares.",
       "fuente": "El Diario, 10 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/desarticulan-presunta-banda-dedicada-al-robo-de-ganado-y-maquinaria-agricola-en-cuatro-provincias-10122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector El Cady, vía Portoviejo–Pachinche (Manabí)",
+      "lat": -1.035,
+      "lon": -80.43,
+      "fecha": "2026-12-10",
+      "quien": "Desconocidos en moto",
+      "detalle": "En la tarde, dos hombres en una moto dispararon contra dos adolescentes: uno (de unos 16 años) murió y otro menor quedó herido. Sin detenidos ni móvil establecido.",
+      "fuente": "El Diario, 10 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/adolescente-muere-y-otro-resulta-herido-durante-ataque-armado-en-portoviejo-10122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Parroquia Ricaurte, cantón Chone (Manabí)",
+      "lat": -0.76,
+      "lon": -80.07,
+      "fecha": "2026-12-10",
+      "quien": "Desconocidos (3 sujetos)",
+      "detalle": "Hacia las 18:00, tres personas que se hicieron pasar por clientes entraron a una vulcanizadora y una de ellas mató a tiros al dueño, de 62 años. En el lugar la Policía halló un revólver y tres fundas de presunta droga. Sin detenidos.",
+      "fuente": "El Diario, 10 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/lo-asesinan-dentro-de-una-vulcanizadora-en-la-parroquia-ricaurte-de-chone-10122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Distrito Manta (Manabí)",
+      "lat": -0.96,
+      "lon": -80.71,
+      "fecha": "2026-12-10",
+      "quien": "Policía Nacional",
+      "detalle": "Liberan a uno de los dos adolescentes secuestrados por quienes los captores exigían USD 2 millones; continúa la búsqueda del segundo.",
+      "fuente": "El Diario, 10 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/liberan-a-uno-de-los-dos-adolescentes-secuestrados-por-quienes-exigian-dos-millones-de-dolares-en-el-distrito-manta-10122026/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Cantón Puebloviejo (Los Ríos)",
+      "lat": -1.55,
+      "lon": -79.53,
+      "fecha": "2026-12-10",
+      "quien": "Ejército Ecuatoriano",
+      "detalle": "Operativo militar: 1 detenido con 3 armas de fuego y 2 municiones calibre 16; entregado a la Policía y la Fiscalía.",
+      "fuente": "El Diario, 10 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/un-detenido-tres-armas-de-fuego-y-dos-municiones-calibre-16-en-puebloviejo-los-rios-10122026/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sector San Carlos, Quevedo (Los Ríos)",
+      "lat": -1.06,
+      "lon": -79.43,
+      "fecha": "2026-12-10",
+      "quien": "Ejército Ecuatoriano y ECU 911",
+      "detalle": "Con rastreo satelital, el Ejército localizó y recuperó un camión reportado como robado. Sin detenidos reportados.",
+      "fuente": "El Diario, 10 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/localizan-y-recuperan-camion-robado-mediante-rastreo-satelital-en-san-carlos-quevedo-10122026/"
     }
   ],
   "zonas_criticas": [
