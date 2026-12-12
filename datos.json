@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-12T06:00:00-05:00",
-  "actualizado_texto": "sábado 12 dic 2026, 06:00",
+  "actualizado": "2026-12-12T18:00:00-05:00",
+  "actualizado_texto": "sábado 12 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 12 dic (06:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión. 8 dic: segundo aniversario del caso Las Malvinas (menores hallados junto a la Base Aérea), sentencia a 16 militares apelada."
+      "texto": "Taura: sin hechos nuevos al 12 dic (18:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión. 8 dic: segundo aniversario del caso Las Malvinas (menores hallados junto a la Base Aérea), sentencia a 16 militares apelada."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 12 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en una hacienda de Manga de Jején."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 12 dic (18:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en una hacienda de Manga de Jején."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 12 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 12 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 12 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 12 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "11 dic: asesinan a tiros a una psicóloga afuera de la Universidad Técnica de Babahoyo. 10 dic: 4 aprehendidos con armas en Picoazá (Portoviejo)."
+      "texto": "11–12 dic: 1 asesinado en el Suburbio de Guayaquil; 2 muertos en dos ataques en Portoviejo; mecánico baleado en Jaramijó. 11 dic: asesinan a una psicóloga afuera de la Universidad Técnica de Babahoyo."
     },
     {
       "tipo": "operativo",
@@ -5919,6 +5919,51 @@
       "detalle": "Tras una alerta del ECU 911, dos hombres en moto huyeron de un control y fueron detenidos tras una persecución hasta el km 4,5 de la vía a Daule. Decomiso: dosis de presunta droga, 2 celulares y 1 moto.",
       "fuente": "Extra, 11 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/persecucion-policial-termino-dos-sujetos-aprehendidos-via-daule-170585.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Suburbio, suroeste de Guayaquil",
+      "lat": -2.215,
+      "lon": -79.915,
+      "fecha": "2026-12-11",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "Hacia las 21:15, un hombre que caminaba por la calle fue baleado varias veces por un atacante que huyó; murió en el lugar. Criminalística, Dinased y Policía Judicial levantaron indicios (vaina percutida) y revisan cámaras del sector.",
+      "fuente": "Extra, 12 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/hombre-victima-ataque-caminaba-suroeste-guayaquil-170624.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Portoviejo – centro (av. del Periodista) y ciudadela San Alejo (Manabí)",
+      "lat": -1.055,
+      "lon": -80.455,
+      "fecha": "2026-12-11",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "Dos ataques armados con unos cinco minutos de diferencia en la noche: hacia las 21:45 un hombre fue asesinado en un puesto de comida; el segundo, en la ciudadela San Alejo, murió en el Hospital de Especialidades. 2 fallecidos, sin detenidos.",
+      "fuente": "El Diario, 12 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/dos-personas-mueren-tras-ataques-armados-registrados-en-distintos-sectores-de-portoviejo-en-una-misma-noche-12122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio San Rafael, Jaramijó (Manabí)",
+      "lat": -0.948,
+      "lon": -80.63,
+      "fecha": "2026-12-12",
+      "quien": "Desconocido (sin banda identificada)",
+      "detalle": "Hacia las 11:00, un hombre entró a un taller mecánico y disparó contra el mecánico, que recibió 3 impactos y fue trasladado con pronóstico reservado. La Policía busca al atacante; sin detenidos.",
+      "fuente": "El Diario, 12 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/jaramijo-ataque-armado-mecanico-taller-12122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Manta y Montecristi (Manabí)",
+      "lat": -0.99,
+      "lon": -80.69,
+      "fecha": "2026-12-12",
+      "quien": "Policía Nacional (operativo Apolo LIX)",
+      "detalle": "Operativos contra el delito: 3 adultos aprehendidos y 2 adolescentes aislados; decomiso de droga, armas, municiones y material pirotécnico (446 tacos de pólvora).",
+      "fuente": "El Diario, 12 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/policia-detiene-a-tres-adultos-y-aisla-a-dos-adolescentes-en-operativos-contra-el-delito-en-manta-y-montecristi-12122026",
+      "general": true
     }
   ],
   "zonas_criticas": [
