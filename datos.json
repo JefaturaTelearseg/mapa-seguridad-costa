@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-11T18:00:00-05:00",
-  "actualizado_texto": "viernes 11 dic 2026, 18:00",
+  "actualizado": "2026-12-12T06:00:00-05:00",
+  "actualizado_texto": "sábado 12 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 11 dic (18:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión. 8 dic: segundo aniversario del caso Las Malvinas (menores hallados junto a la Base Aérea), sentencia a 16 militares apelada."
+      "texto": "Taura: sin hechos nuevos al 12 dic (06:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión. 8 dic: segundo aniversario del caso Las Malvinas (menores hallados junto a la Base Aérea), sentencia a 16 militares apelada."
     },
     {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 11 dic (18:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en una hacienda de Manga de Jején."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 12 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en una hacienda de Manga de Jején."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 11 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 12 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 11 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 12 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
