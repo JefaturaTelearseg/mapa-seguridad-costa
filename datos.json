@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-13T06:00:00-05:00",
-  "actualizado_texto": "domingo 13 dic 2026, 06:00",
+  "actualizado": "2026-12-13T18:00:00-05:00",
+  "actualizado_texto": "domingo 13 dic 2026, 18:00",
   "alertas": [
     {
-      "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 13 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
-    },
-    {
       "tipo": "critica",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 13 dic (06:00). Último: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos). En Milagro (vecino): 9 dic, militares capturan a 4 de Las Águilas en El Recreo; 10 dic, explosivo y panfleto extorsivo en Manga de Jején."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Taura: sin hechos nuevos al 13 dic (06:00). Último delito: 10 nov, UNASE rescató a 2 secuestrados en un camión (pedían USD 200.000). Ojo con traslados por la vía a Taura y la E-40."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 13 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, los captores huyeron sin detenidos. La alerta partió del Km 26. Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "11–12 dic: asesinan al presidente electo de El Anegado y a un adolescente en Julcuy (Jipijapa); 2 muertos en Portoviejo; mecánico baleado en Jaramijó; 1 asesinado en el Suburbio de Guayaquil; psicóloga asesinada en Babahoyo."
+      "texto": "Yaguachi / Km 26: 11 dic, desde el redondel de Virgen de Fátima se reportó el secuestro de 3 personas llevadas hacia Taura (rescatadas por la Policía). Antes: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Puná: sin hechos delictivos nuevos al 13 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 13 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+    },
+    {
+      "tipo": "alta",
+      "texto": "12–13 dic: 2 muertos en reunión familiar en el sur de Machala; 1 asesinado en el Suburbio de Guayaquil; 2 agricultores asesinados en un billar de Cube (Quinindé) y 2 muertos más en Esmeraldas ciudad."
     },
     {
       "tipo": "operativo",
@@ -5987,6 +5987,73 @@
       "detalle": "Madrugada: el presidente electo de la junta parroquial de El Anegado (ganó en las elecciones del 29 nov) y un adolescente de 17 años fueron asesinados a tiros dentro de una vivienda en Julcuy; 7 vainas recogidas. Sin antecedentes penales de las víctimas, motivo no determinado, sin detenidos.",
       "fuente": "El Universo, 11 dic 2026",
       "url": "https://www.eluniverso.com/politica/seguridad/asesinan-a-presidente-electo-de-junta-parroquial-de-el-anegado-en-manabi-nota/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Taura",
+      "lugar": "Recinto San Gerardo, sector Taura (Naranjal) – puente sobre el río Bulu Bulu",
+      "lat": -2.36,
+      "lon": -79.64,
+      "fecha": "2026-12-11",
+      "quien": "Policía Nacional (operativo Apolo 54) – banda no identificada",
+      "detalle": "Hacia las 23:00, tras una alerta ciudadana de secuestro originada en el redondel del Km 26 (Virgen de Fátima, Yaguachi), patrulleros buscaron una camioneta negra en la que hombres armados habían subido a 3 personas. Cerca del puente sobre el río Bulu Bulu hallaron a varios hombres en un mototaxi que dispararon contra la Policía; tras el intercambio de fuego huyeron hacia la vegetación. Las 3 víctimas fueron rescatadas en el mototaxi y la camioneta apareció metros más adelante; ambos vehículos llevados al Distrito Naranjal-Balao. Sin detenidos ni heridos reportados.",
+      "fuente": "Extra, 13 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/policia-rescata-tres-personas-secuestradas-enfrentamiento-armado-taura-170678.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Suburbio, suroeste de Guayaquil (calle 35)",
+      "lat": -2.212,
+      "lon": -79.918,
+      "fecha": "2026-12-12",
+      "quien": "Desconocido (hipótesis preliminar: disputa entre bandas, no confirmada)",
+      "detalle": "Hacia las 22:00 del sábado, sujetos en moto dispararon contra un hombre de unos 35 años, que murió. Moradores indicaron que había recibido amenazas para dejar el sector. Sin detenidos.",
+      "fuente": "Extra, 13 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/hombre-atacado-recordaba-cumpleanos-hijo-fallecido-guayaquil-170685.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Machalilla, sur de Machala (El Oro)",
+      "lat": -3.278,
+      "lon": -79.962,
+      "fecha": "2026-12-12",
+      "quien": "Desconocido (sin banda identificada)",
+      "detalle": "Madrugada del sábado: ataque a tiros durante una reunión familiar en una vivienda; 2 hombres (27 y 23 años) muertos y 1 herido. Criminalística levantó indicios; sin detenidos.",
+      "fuente": "Diario Correo, 12 dic 2026",
+      "url": "https://diariocorreo.com.ec/142669/sucesos/volvio-a-machala-para-reunirse-con-su-familia-pero-termino-asesinado-junto-a-su-primo"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Parroquia Cube, cantón Quinindé (Esmeraldas)",
+      "lat": 0.4,
+      "lon": -79.65,
+      "fecha": "2026-12-12",
+      "quien": "Sicarios (sin banda identificada)",
+      "detalle": "Noche del sábado: hombres en motos entraron a un billar del centro de Cube y mataron a tiros a 2 agricultores. La Policía lo considera un ataque selectivo. Sin detenidos.",
+      "fuente": "Extra, 13 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/quininde-sicarios-irrumpen-billar-parroquia-cube-asesinan-dos-agricultores-170716.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Monseñor Leonidas Proaño (barrio Tiwinza), sur de Esmeraldas",
+      "lat": 0.93,
+      "lon": -79.68,
+      "fecha": "2026-12-13",
+      "quien": "Desconocido (sin banda identificada)",
+      "detalle": "Tarde del domingo: un hombre de unos 34 años que iba en bicicleta fue asesinado con varios disparos afuera de una vulcanizadora. Dinased investiga; sin detenidos.",
+      "fuente": "Extra, 13 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/hombre-asesinado-tiros-afueras-vulcanizadora-sur-esmeraldas-170717.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Centro de Esmeraldas (Malecón y Eugenio Espejo)",
+      "lat": 0.965,
+      "lon": -79.653,
+      "fecha": "2026-12-11",
+      "quien": "Desconocido (sin banda identificada)",
+      "detalle": "Tarde del viernes: un motociclista de 25 a 35 años fue asesinado; al menos 7 vainas calibre 9 mm. La Policía desplegó operativos en las riberas del río Esmeraldas. Sin detenidos.",
+      "fuente": "Extra, 12 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/motociclista-victima-ataque-pleno-centro-esmeraldas-170640.html"
     }
   ],
   "zonas_criticas": [
@@ -5995,7 +6062,7 @@
       "lat": -2.32,
       "lon": -79.7,
       "radio_m": 7000,
-      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). 8 dic 2026: a dos años del caso Las Malvinas, la sentencia contra 16 militares de la FAE sigue apelada y la investigación del asesinato está estancada (un testigo vincula a Las Águilas). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos.",
+      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). 8 dic 2026: a dos años del caso Las Malvinas, la sentencia contra 16 militares de la FAE sigue apelada y la investigación del asesinato está estancada (un testigo vincula a Las Águilas). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos. 11 dic 2026: en el recinto San Gerardo (puente del río Bulu Bulu) la Policía se enfrentó a tiros con secuestradores y rescató a 3 personas raptadas tras una alerta desde el Km 26; los atacantes huyeron (Extra).",
       "fuente": "Primicias / Metro Ecuador / El Universo",
       "url": "https://www.primicias.ec/seguridad/asaltos-extorsion-puntos-criticos-cadena-logistica-exportacion-guayas-eloro-76025/",
       "zona": "Taura"
