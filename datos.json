@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T18:00:00-05:00",
-  "actualizado_texto": "domingo 13 dic 2026, 18:00",
+  "actualizado": "2026-12-14T06:00:00-05:00",
+  "actualizado_texto": "lunes 14 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
@@ -12,15 +12,15 @@
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 13 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 14 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 13 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 14 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "12–13 dic: 2 muertos en reunión familiar en el sur de Machala; 1 asesinado en el Suburbio de Guayaquil; 2 agricultores asesinados en un billar de Cube (Quinindé) y 2 muertos más en Esmeraldas ciudad."
+      "texto": "12–13 dic: 2 muertos en el sur de Machala; 1 asesinado en el Suburbio de Guayaquil; 2 jóvenes asesinados en su vivienda en Rocafuerte (Rioverde) y 2 agricultores en Cube (Quinindé), Esmeraldas."
     },
     {
       "tipo": "operativo",
@@ -6054,6 +6054,17 @@
       "detalle": "Tarde del viernes: un motociclista de 25 a 35 años fue asesinado; al menos 7 vainas calibre 9 mm. La Policía desplegó operativos en las riberas del río Esmeraldas. Sin detenidos.",
       "fuente": "Extra, 12 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/motociclista-victima-ataque-pleno-centro-esmeraldas-170640.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Nuevo Rocafuerte, parroquia Rocafuerte, cantón Rioverde (Esmeraldas)",
+      "lat": 0.92,
+      "lon": -79.45,
+      "fecha": "2026-12-13",
+      "quien": "Desconocido (sin banda identificada)",
+      "detalle": "Hacia la 01:30, atacantes forzaron la puerta de una vivienda y asesinaron a 2 jóvenes de 24 años. Sin heridos ni detenidos reportados; la familia pidió investigación a Policía y Fiscalía.",
+      "fuente": "Extra, 13 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/rioverde-dos-jovenes-24-anos-asesinados-ataque-armado-rocafuerte-170709.html"
     }
   ],
   "zonas_criticas": [
