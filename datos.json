@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-14T06:00:00-05:00",
-  "actualizado_texto": "lunes 14 dic 2026, 06:00",
+  "actualizado": "2026-12-14T17:50:00-05:00",
+  "actualizado_texto": "lunes 14 dic 2026, 17:50",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, los captores huyeron sin detenidos. La alerta partió del Km 26. Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 14 dic (17:50). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: 11 dic, desde el redondel de Virgen de Fátima se reportó el secuestro de 3 personas llevadas hacia Taura (rescatadas por la Policía). Antes: 2–3 dic, operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos al 14 dic (17:50). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 14 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 14 dic (17:50). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 14 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
-    },
-    {
-      "tipo": "alta",
-      "texto": "12–13 dic: 2 muertos en el sur de Machala; 1 asesinado en el Suburbio de Guayaquil; 2 jóvenes asesinados en su vivienda en Rocafuerte (Rioverde) y 2 agricultores en Cube (Quinindé), Esmeraldas."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 14 dic (17:50). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "operativo",
-      "texto": "Estado de excepción en ocho provincias vence el 15 dic (sin toque de queda); vigilar si se renueva. 10–11 dic: operación «Odisea» contra Los Lobos (10 detenidos en El Oro, Guayas y Los Ríos) y Apolo 43 en Guayaquil y Durán."
+      "texto": "Decreto 558: nuevo estado de excepción por 60 días desde las 00:00 del 15 dic en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; suspende inviolabilidad de domicilio y correspondencia (allanamientos de Policía y FF.AA.)."
+    },
+    {
+      "tipo": "alta",
+      "texto": "12–14 dic: 4 muertos en tres ataques en Durán (Cali Murillo, María Luisa, Los Helechos); 3 asesinados en Uzhuplaya y 1 frente a una clínica en Pasaje; 1 asesinado en un centro comercial de Machala."
     }
   ],
   "toque_de_queda": null,
@@ -6065,6 +6065,62 @@
       "detalle": "Hacia la 01:30, atacantes forzaron la puerta de una vivienda y asesinaron a 2 jóvenes de 24 años. Sin heridos ni detenidos reportados; la familia pidió investigación a Policía y Fiscalía.",
       "fuente": "Extra, 13 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/rioverde-dos-jovenes-24-anos-asesinados-ataque-armado-rocafuerte-170709.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cooperativas Cali Murillo y María Luisa, Durán (Guayas)",
+      "lat": -2.175,
+      "lon": -79.825,
+      "fecha": "2026-12-13",
+      "quien": "Desconocidos en moto (sin banda identificada)",
+      "detalle": "Dos ataques el domingo a menos de 2 km entre sí: en la tarde, el chofer de un tanquero de agua (33 años) fue baleado por un motociclista cerca de su casa (Cali Murillo; posible robo de celulares); y dos hermanos, uno posiblemente adolescente, asesinados por atacantes en moto en la cooperativa María Luisa. 3 muertos, sin detenidos.",
+      "fuente": "Extra, 14 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/semana-violento-duran-chofer-tanquero-dos-hermanos-victimas-170800.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Los Helechos, Durán (Guayas)",
+      "lat": -2.185,
+      "lon": -79.815,
+      "fecha": "2026-12-12",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "Sábado: ataque armado contra una madre y su hija; la madre murió después y la hija quedó herida. Bajo investigación policial; sin detenidos.",
+      "fuente": "Extra, 14 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/semana-violento-duran-chofer-tanquero-dos-hermanos-victimas-170800.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Uzhuplaya, cantón Pasaje (El Oro)",
+      "lat": -3.32,
+      "lon": -79.795,
+      "fecha": "2026-12-13",
+      "quien": "4 sujetos en 2 motos (sin banda identificada)",
+      "detalle": "Mañana del domingo: dispararon contra los asistentes a una reunión en los exteriores de una vivienda; 3 hombres muertos (dos hermanos y su cuñado). Criminalística levantó indicios balísticos; sin detenidos.",
+      "fuente": "Diario Correo, 13 dic 2026",
+      "url": "https://diariocorreo.com.ec/142716/sucesos/triple-asesinato-en-pasaje-dos-hermanos-y-su-cunado-fueron-acribillados"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Pasaje centro, frente a una clínica (El Oro)",
+      "lat": -3.327,
+      "lon": -79.807,
+      "fecha": "2026-12-12",
+      "quien": "Atacantes en moto (sin banda identificada)",
+      "detalle": "Madrugada del sábado: un hombre fue perseguido y asesinado a tiros frente a una clínica. La Policía aprehendió a un adolescente de 16 años.",
+      "fuente": "Radio Pichincha, 14 dic 2026",
+      "url": "https://www.radiopichincha.com/muertes-violentas-cuatro-provincias-ecuador/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Centro comercial de Machala (El Oro)",
+      "lat": -3.262,
+      "lon": -79.955,
+      "fecha": "2026-12-14",
+      "general": true,
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "Mañana del lunes: un hombre asesinado a tiros en un centro comercial de Machala. Sin detalles de detenidos.",
+      "fuente": "Radio Pichincha, 14 dic 2026",
+      "url": "https://www.radiopichincha.com/muertes-violentas-cuatro-provincias-ecuador/"
     }
   ],
   "zonas_criticas": [
@@ -6153,5 +6209,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha"
 }
