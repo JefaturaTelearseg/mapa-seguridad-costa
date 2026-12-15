@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-15T06:00:00-05:00",
-  "actualizado_texto": "martes 15 dic 2026, 06:00",
+  "actualizado": "2026-12-15T18:00:00-05:00",
+  "actualizado_texto": "martes 15 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 15 dic (06:00). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 15 dic (18:00). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos al 15 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos al 15 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 15 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 15 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 15 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 15 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+    },
+    {
+      "tipo": "alta",
+      "texto": "El Oro: 14 dic, 8 asesinatos en menos de 24 h (5 en Machala); 15 dic, ataque con explosivos destruyó 2 casas en Santa Rosa (panfletos extorsivos) y un estudiante asesinado en el centro de Machala. Daule: 15 dic, sujetos dispararon contra militares (1 detenido)."
     },
     {
       "tipo": "operativo",
-      "texto": "Decreto 558: estado de excepción vigente desde las 00:00 de hoy 15 dic, por 60 días, en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; suspende inviolabilidad de domicilio y correspondencia (allanamientos de Policía y FF.AA.)."
-    },
-    {
-      "tipo": "alta",
-      "texto": "14 dic: 2 asesinados desde un vehículo negro en Mapasingue Este (Guayaquil); 2 funcionarios municipales asesinados en la vía Ventanas–Puebloviejo (Los Ríos); 1 asesinado en Puerto Hualtaco (Huaquillas) y 1 en un centro comercial de Machala. 12–13 dic: 4 muertos en Durán."
+      "texto": "Decreto 558: estado de excepción vigente desde las 00:00 del 15 dic, por 60 días, en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; permite allanamientos de Policía y FF.AA."
     }
   ],
   "toque_de_queda": null,
@@ -6143,6 +6143,103 @@
       "detalle": "Mañana del lunes: un hombre murió en el sitio tras recibir varios disparos en Puerto Hualtaco. Sin detenidos.",
       "fuente": "Machala Móvil, 14 dic 2026",
       "url": "https://machalamovil.com/violento-ataque-armado-cobra-una-vida-en-el-sector-puerto-hualtaco/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio San Vicente, cantón Santa Rosa (El Oro)",
+      "lat": -3.452,
+      "lon": -79.962,
+      "fecha": "2026-12-15",
+      "quien": "Desconocidos (extorsión; sin banda identificada)",
+      "detalle": "Ataque con explosivos: 2 viviendas destruidas y unas 10 afectadas, sin víctimas. La Policía halló panfletos extorsivos en el lugar. Segundo ataque con explosivos en Santa Rosa en menos de un mes.",
+      "fuente": "Primicias, 15 dic 2026",
+      "url": "https://www.primicias.ec/sucesos/explosion-ataque-explosivos-santa-rosa-eloro-panfletos-extorsion-139486/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Machala: parque Zoila Ugarte, Cdla. El Bosque (sector 5, sur) y Cdla. Brisas del Mar (El Oro)",
+      "lat": -3.27,
+      "lon": -79.962,
+      "fecha": "2026-12-14",
+      "quien": "Sicarios en moto (sin banda identificada)",
+      "detalle": "Lunes con 8 asesinatos en El Oro en menos de 24 h, 5 en Machala: 2 muertos y 2 heridos cerca del parque Zoila Ugarte (atacantes en moto); 2 muertos en la Cdla. El Bosque hacia las 15:00; 1 joven de 19 años asesinado en Brisas del Mar, con un panfleto junto al cuerpo. Sin detenidos.",
+      "fuente": "Machala Móvil, 15 dic 2026",
+      "url": "https://machalamovil.com/violenciaeloro/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Calles Vela y Bolívar, centro de Machala (El Oro)",
+      "lat": -3.259,
+      "lon": -79.957,
+      "fecha": "2026-12-15",
+      "quien": "Sicarios en moto (sin banda identificada)",
+      "detalle": "Tarde del martes, a la salida de clases: un estudiante de colegio fue asesinado con al menos 7 disparos por dos personas en moto que huyeron. Policía acordonó la zona; sin detenidos.",
+      "fuente": "Machala Móvil, 15 dic 2026",
+      "url": "https://machalamovil.com/asesinan-a-estudiante-de-un-colegio-emblematico-en-pleno-centro-de-machala/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Cantón Daule (cementerio La Yolita – malecón), Guayas",
+      "lat": -1.862,
+      "lon": -79.977,
+      "fecha": "2026-12-15",
+      "quien": "Ejército Ecuatoriano / Policía Nacional",
+      "detalle": "Dos sujetos en moto huyeron de una patrulla militar y uno disparó contra los soldados; tras la persecución la moto se accidentó en el malecón: 1 detenido entregado a la Policía, el otro escapó. Sin heridos militares.",
+      "fuente": "La Prensa, 15 dic 2026",
+      "url": "https://laprensa.com.ec/sicarios-detenidos-disparar-a-militares-daule/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cancha cercana al hospital, cabecera de Yaguachi",
+      "lat": -2.097,
+      "lon": -79.693,
+      "fecha": "2024-04-02",
+      "quien": "Desconocidos en 3 motos (sin banda identificada)",
+      "detalle": "Hacia las 19:00, hombres en tres motos dispararon contra jóvenes que jugaban en una cancha: 2 heridos (18 y 20 años). Sin detenidos.",
+      "fuente": "El Universo, 2 abr 2024",
+      "url": "https://www.eluniverso.com/noticias/seguridad/dos-heridos-deja-ataque-armado-en-cancha-del-canton-yaguachi-nota/",
+      "zona": "Yaguachi",
+      "antecedente": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Cantón Yaguachi (sector no precisado)",
+      "lat": -2.1,
+      "lon": -79.69,
+      "fecha": "2024-08-03",
+      "quien": "Policía Nacional",
+      "detalle": "La Policía liberó a 3 víctimas de secuestro halladas en un inmueble del cantón; se recuperó un vehículo.",
+      "fuente": "El Universo, 3 ago 2024",
+      "url": "https://www.eluniverso.com/noticias/seguridad/policia-libera-a-tres-victimas-de-secuestro-en-yaguachi-nota/",
+      "zona": "Yaguachi",
+      "general": true,
+      "antecedente": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Urbanización Valle de Jerusalén, cantón Yaguachi",
+      "lat": -2.105,
+      "lon": -79.685,
+      "fecha": "2024-02-21",
+      "quien": "Policía Nacional / Fiscalía",
+      "detalle": "Allanamiento: unas 1,23 toneladas de cocaína (1.257 paquetes), 7 armas cortas, 9 fusiles, 3.962 municiones, 10 chalecos policiales y 7 vehículos; 3 detenidos, 2 de ellos policías en servicio activo, con prisión preventiva.",
+      "fuente": "El Universo, 23 feb 2024",
+      "url": "https://www.eluniverso.com/noticias/ecuador/dictan-prision-preventiva-a-dos-policias-implicados-en-el-trafico-de-123-toneladas-de-cocaina-nota/",
+      "zona": "Yaguachi",
+      "antecedente": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sector General Pedro J. Montero, Yaguachi",
+      "lat": -2.12,
+      "lon": -79.6,
+      "fecha": "2025-03-22",
+      "quien": "Fuerzas Armadas",
+      "detalle": "Operación militar: desmantelado un punto de extracción ilegal de combustible (pozo y perforación al poliducto) en una vivienda; unos 3.500 galones en un camión abandonado. Sin detenidos.",
+      "fuente": "El Universo, 22 mar 2025",
+      "url": "https://www.eluniverso.com/noticias/ecuador/desmantelan-sitio-de-extraccion-ilegal-de-combustible-en-yaguachi-provincia-del-guayas-nota/",
+      "zona": "Yaguachi",
+      "antecedente": true
     }
   ],
   "zonas_criticas": [
@@ -6231,5 +6328,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa"
 }
