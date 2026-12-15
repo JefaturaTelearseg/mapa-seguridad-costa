@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-14T17:50:00-05:00",
-  "actualizado_texto": "lunes 14 dic 2026, 17:50",
+  "actualizado": "2026-12-15T06:00:00-05:00",
+  "actualizado_texto": "martes 15 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 14 dic (17:50). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 15 dic (06:00). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos al 14 dic (17:50). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos al 15 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 14 dic (17:50). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 15 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 14 dic (17:50). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 15 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "operativo",
-      "texto": "Decreto 558: nuevo estado de excepción por 60 días desde las 00:00 del 15 dic en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; suspende inviolabilidad de domicilio y correspondencia (allanamientos de Policía y FF.AA.)."
+      "texto": "Decreto 558: estado de excepción vigente desde las 00:00 de hoy 15 dic, por 60 días, en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; suspende inviolabilidad de domicilio y correspondencia (allanamientos de Policía y FF.AA.)."
     },
     {
       "tipo": "alta",
-      "texto": "12–14 dic: 4 muertos en tres ataques en Durán (Cali Murillo, María Luisa, Los Helechos); 3 asesinados en Uzhuplaya y 1 frente a una clínica en Pasaje; 1 asesinado en un centro comercial de Machala."
+      "texto": "14 dic: 2 asesinados desde un vehículo negro en Mapasingue Este (Guayaquil); 2 funcionarios municipales asesinados en la vía Ventanas–Puebloviejo (Los Ríos); 1 asesinado en Puerto Hualtaco (Huaquillas) y 1 en un centro comercial de Machala. 12–13 dic: 4 muertos en Durán."
     }
   ],
   "toque_de_queda": null,
@@ -3109,17 +3109,6 @@
       "general": true
     },
     {
-      "tipo": "ataque",
-      "lugar": "Av. Nicolás Lapentti, Durán",
-      "lat": -2.181,
-      "lon": -79.815,
-      "fecha": "2026-08-16",
-      "quien": "Ataque armado",
-      "detalle": "4 fallecidos y 1 herido cerca de un centro comercial. La Policía investiga un ajuste de cuentas.",
-      "fuente": "Extra, 16 ago 2026",
-      "url": "https://www.extra.ec/noticia/guayaquil/ataque-armado-duran-deja-cuatro-muertos-dos-hermanos-menores-edad-160674.html"
-    },
-    {
       "tipo": "operativo",
       "lugar": "Recinto La Clementina, Yaguachi",
       "lat": -2.11,
@@ -6121,6 +6110,39 @@
       "detalle": "Mañana del lunes: un hombre asesinado a tiros en un centro comercial de Machala. Sin detalles de detenidos.",
       "fuente": "Radio Pichincha, 14 dic 2026",
       "url": "https://www.radiopichincha.com/muertes-violentas-cuatro-provincias-ecuador/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cooperativa 27 de Enero, Mapasingue Este, norte de Guayaquil",
+      "lat": -2.158,
+      "lon": -79.935,
+      "fecha": "2026-12-14",
+      "quien": "Desconocidos en un vehículo negro (sin banda identificada)",
+      "detalle": "Hacia las 14:00, 2 hombres que estaban estacionados en una moto fueron asesinados a tiros por ocupantes de un vehículo negro que huyeron. La Policía levantó 8 indicios balísticos. Sin detenidos.",
+      "fuente": "Extra, 14 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/paso-mapasingue-vehiculo-negro-ocho-indicios-ataque-mortal-170830.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Vía E25, tramo Ventanas – Puebloviejo (Los Ríos)",
+      "lat": -1.47,
+      "lon": -79.46,
+      "fecha": "2026-12-14",
+      "quien": "Desconocidos en motocicleta (sin banda identificada)",
+      "detalle": "Dos funcionarios del área de movilidad del Municipio de Ventanas fueron asesinados cuando regresaban a Babahoyo; el vehículo quedó a un lado de la vía con ambos cuerpos. Dinased investiga; el robo es una de las hipótesis.",
+      "fuente": "ALDIA, 14 dic 2026",
+      "url": "https://www.aldia.com.ec/consternacion-en-los-rios-dos-funcionarios-del-municipio-de-ventanas-fueron-asesinados-cuando-regresaban-a-babahoyo/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Puerto Hualtaco, Huaquillas (El Oro)",
+      "lat": -3.46,
+      "lon": -80.225,
+      "fecha": "2026-12-14",
+      "quien": "Desconocidos (sin banda identificada)",
+      "detalle": "Mañana del lunes: un hombre murió en el sitio tras recibir varios disparos en Puerto Hualtaco. Sin detenidos.",
+      "fuente": "Machala Móvil, 14 dic 2026",
+      "url": "https://machalamovil.com/violento-ataque-armado-cobra-una-vida-en-el-sector-puerto-hualtaco/"
     }
   ],
   "zonas_criticas": [
@@ -6209,5 +6231,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil"
 }
