@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-16T06:00:00-05:00",
-  "actualizado_texto": "miércoles 16 dic 2026, 06:00",
+  "actualizado": "2026-12-16T18:00:00-05:00",
+  "actualizado_texto": "miércoles 16 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal), un día después de iniciar el estado de excepción. 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); sin detenidos al 16 dic (18:00). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 16 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 9 dic: choque de bus con camión camaronero en el Km 25 (tránsito, no delictivo)."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 16 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos en Yaguachi."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 16 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 16 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 16 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 16 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Se cargó como antecedente el rescate de 3 secuestrados en Progreso (ene 2025)."
     },
     {
       "tipo": "alta",
-      "texto": "El Oro: 14 dic, 8 asesinatos en menos de 24 h (5 en Machala); 15 dic, explosivos destruyeron 2 casas en Santa Rosa (panfletos extorsivos) y un estudiante asesinado en el centro de Machala. Daule: 15 dic, disparos contra militares (1 detenido)."
+      "texto": "Durán: 15 dic, dos ataques en lavadoras de carros (Liga Cantonal y La Primavera), 1 muerta y 1 herido; 5 adolescentes aislados (conflicto Latin King – Chone Killers según la Policía). El Oro sigue con explosivos y sicariatos (Machala, Santa Rosa)."
     },
     {
       "tipo": "operativo",
-      "texto": "Decreto 558: estado de excepción vigente desde el 15 dic por 60 días en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo, sin toque de queda. 7–13 dic: 25 operativos Libertad, 40 aprehendidos y 14 secuestrados liberados."
+      "texto": "16 dic: 13 detenidos y arsenal con lanzagranadas en San Lorenzo (Esmeraldas); 9 detenidos por secuestro extorsivo en Los Esteros y Nueva Prosperina (Guayaquil). Estado de excepción (Decreto 558) vigente desde el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -578,10 +578,10 @@
         "chonekillers"
       ],
       "disputa": false,
-      "fecha": "2026-10-01",
-      "detalle": "Principal bastión de los Latin Kings, aliados de Los Lobos. Chone Killers fragmentado en varias facciones. 227 homicidios de enero a agosto de 2026.",
-      "fuente": "Infobae, 1 oct 2026",
-      "url": "https://www.infobae.com/america/america-latina/2026/10/01/guerra-entre-bandas-en-ecuador-los-antiguos-aliados-se-enfrentan-y-los-enemigos-ahora-pactan/"
+      "fecha": "2026-12-15",
+      "detalle": "15 dic 2026: dos ataques armados en lavadoras de carros (Liga Cantonal y La Primavera): 1 mujer asesinada y 1 herido; 5 adolescentes aislados. La Policía describe a Latin King y Chone Killers como las estructuras en conflicto en Durán. Principal bastión de los Latin Kings, aliados de Los Lobos. Chone Killers fragmentado en varias facciones. 227 homicidios de enero a agosto de 2026.",
+      "fuente": "Extra, 16 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/duran-cinco-menores-aislados-hechos-violentos-asesinato-171015.html"
     },
     {
       "id": "arbolito",
@@ -6264,6 +6264,77 @@
       "detalle": "Balance del 7 al 13 dic: 25 operativos antisecuestro y antiextorsión en Guayas, Esmeraldas, Los Ríos, Manabí, El Oro, Pichincha y la Sierra; 40 aprehendidos (13 vinculados a G200, Los Lobos, La Mafia y Tiguerones), 14 víctimas liberadas, 51 celulares y 5 vehículos; unos USD 1,3 millones de pagos evitados. La fuente no precisa cantones.",
       "fuente": "El Universo / Extra, 15 dic 2026",
       "url": "https://www.eluniverso.com/politica/seguridad/policia-aprehendio-a-40-personas-y-libero-a-14-victimas-de-secuestro-durante-varios-operativos-en-el-pais-nota/"
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Taura",
+      "lugar": "Sector Taura, parroquia Taura (Naranjal)",
+      "lat": -2.33,
+      "lon": -79.71,
+      "fecha": "2023-01-13",
+      "quien": "Grupo armado con logística organizada (sin nombre en la fuente)",
+      "detalle": "La Cámara Nacional de Acuacultura documentó 10 incidentes delictivos en 40 días contra camaroneras del sector Taura, con pérdidas superiores a USD 150.000: robo de camarón y de balanceado de alta proteína, que se vende en el mercado negro. La Policía reconoció falta de vehículos blindados y anunció estrategias con el sector. Sin detenidos reportados.",
+      "fuente": "El Universo, 13 ene 2023",
+      "url": "https://www.eluniverso.com/noticias/seguridad/perdidas-por-mas-de-150-mil-reportan-camaroneras-que-han-sido-blanco-de-la-delincuencia-en-sector-de-taura-nota/",
+      "antecedente": true
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Sabana Grande",
+      "lugar": "Distrito Progreso (parroquia Progreso) y vía a la Costa, km 30",
+      "lat": -2.4,
+      "lon": -80.37,
+      "fecha": "2025-01-03",
+      "quien": "Policía Nacional (Zona 8), con apoyo de helicóptero",
+      "detalle": "Tras varios allanamientos, la Policía rescató al mediodía a 3 personas secuestradas desde el 30 dic 2024 y retenidas en un inmueble del distrito Progreso; 1 detenido. El helicóptero policial aterrizó en la vía a la Costa. Sin pago de rescate según la Policía. Ubicación aproximada.",
+      "fuente": "El Universo, 3 ene 2025",
+      "url": "https://www.eluniverso.com/noticias/seguridad/operativo-policial-con-helicoptero-permitio-rescate-de-tres-personas-secuestradas-en-el-distrito-progreso-nota/",
+      "antecedente": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sectores Liga Cantonal y La Primavera, Durán (Guayas)",
+      "lat": -2.175,
+      "lon": -79.835,
+      "fecha": "2026-12-15",
+      "quien": "Policía Nacional (Distrito Durán); conflicto Latin King – Chone Killers según la Policía",
+      "detalle": "Tarde del martes: dos ataques armados en lavadoras de carros. En Liga Cantonal fue asesinada la dueña del local; en La Primavera un hombre resultó herido. La Policía aisló a 5 adolescentes (uno vinculado al crimen), que según la investigación recibían órdenes desde la cárcel; se decomisaron 2 pistolas, 9 cartuchos, una moto y una casa usada para albergar a menores.",
+      "fuente": "Extra, 16 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/duran-cinco-menores-aislados-hechos-violentos-asesinato-171015.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Los Esteros y Nueva Prosperina, Guayaquil",
+      "lat": -2.12,
+      "lon": -79.96,
+      "fecha": "2026-12-16",
+      "quien": "Fiscalía y Policía Nacional",
+      "detalle": "Madrugada: 7 allanamientos y 9 detenidos por presunta delincuencia organizada vinculada a secuestro extorsivo y robo. Decomiso de armas de fuego, municiones de varios calibres, equipos electrónicos y vehículos. No se precisó grupo criminal.",
+      "fuente": "Primicias / Metro Ecuador, 16 dic 2026",
+      "url": "https://www.primicias.ec/sucesos/detenidos-guayaquil-secuestro-extorsivo-operativo-fiscalia-nueva-prosperina-139570/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sector La Carbonera, cantón San Lorenzo (Esmeraldas)",
+      "lat": 1.24,
+      "lon": -78.83,
+      "fecha": "2026-12-16",
+      "quien": "Policía Nacional (Bloque de Seguridad)",
+      "detalle": "Los sospechosos dispararon contra los agentes: 13 detenidos y decomiso de 12 armas (8 fusiles, 1 ametralladora, 1 lanzagranadas MGL, 2 pistolas), 8 elementos explosivos, 3.433 municiones y 46 alimentadores. Sin heridos reportados. No se nombró grupo criminal.",
+      "fuente": "Primicias / El Diario, 16 dic 2026",
+      "url": "https://www.primicias.ec/sucesos/detenidos-armas-operativo-carbonera-san-lorenzo-esmeraldas-policia-139618/"
+    },
+    {
+      "tipo": "operativo",
+      "general": true,
+      "lugar": "El Oro (Pasaje – sector Barbones, Machala), Guayas y Los Ríos",
+      "lat": -3.33,
+      "lon": -79.81,
+      "fecha": "2026-12-16",
+      "quien": "Policía Nacional",
+      "detalle": "Balance de 6 operativos antiextorsión en cinco provincias (incluye Loja y Tungurahua): 22 aprehendidos según la Policía (4 menores en Pasaje), una adulta mayor secuestrada rescatada y USD 66.000 en pagos extorsivos neutralizados. Sectores en Guayas y Los Ríos no precisados.",
+      "fuente": "TC Televisión, 16 dic 2026",
+      "url": "https://tctelevision.com/lo-ultimo/noticias/policia-detiene-a-22-presuntos-extorsionadores-en-seis-operativos-realizados-en-cinco-provincias/"
     }
   ],
   "zonas_criticas": [
@@ -6352,5 +6423,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa, TC Televisión"
 }
