@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-15T18:00:00-05:00",
-  "actualizado_texto": "martes 15 dic 2026, 18:00",
+  "actualizado": "2026-12-16T06:00:00-05:00",
+  "actualizado_texto": "miércoles 16 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: noche del 11 dic, balacera entre Policía y secuestradores en el recinto San Gerardo (puente del río Bulu Bulu); 3 secuestrados rescatados, captores huyeron. Sin hechos nuevos al 15 dic (18:00). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal), un día después de iniciar el estado de excepción. 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos al 15 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 2–3 dic: operativo Libertad 1300 contra Las Águilas (12 aprehendidos)."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 16 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 9 dic: choque de bus con camión camaronero en el Km 25 (tránsito, no delictivo)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 15 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 16 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 15 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 16 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo)."
     },
     {
       "tipo": "alta",
-      "texto": "El Oro: 14 dic, 8 asesinatos en menos de 24 h (5 en Machala); 15 dic, ataque con explosivos destruyó 2 casas en Santa Rosa (panfletos extorsivos) y un estudiante asesinado en el centro de Machala. Daule: 15 dic, sujetos dispararon contra militares (1 detenido)."
+      "texto": "El Oro: 14 dic, 8 asesinatos en menos de 24 h (5 en Machala); 15 dic, explosivos destruyeron 2 casas en Santa Rosa (panfletos extorsivos) y un estudiante asesinado en el centro de Machala. Daule: 15 dic, disparos contra militares (1 detenido)."
     },
     {
       "tipo": "operativo",
-      "texto": "Decreto 558: estado de excepción vigente desde las 00:00 del 15 dic, por 60 días, en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo. Sin toque de queda; permite allanamientos de Policía y FF.AA."
+      "texto": "Decreto 558: estado de excepción vigente desde el 15 dic por 60 días en Guayas, El Oro, Los Ríos, Manabí, Santa Elena, Esmeraldas y Santo Domingo, sin toque de queda. 7–13 dic: 25 operativos Libertad, 40 aprehendidos y 14 secuestrados liberados."
     }
   ],
   "toque_de_queda": null,
@@ -173,7 +173,7 @@
       ],
       "disputa": false,
       "fecha": "2026-12-08",
-      "detalle": "Habitantes y analistas señalan a Las Águilas (alineadas con Los Choneros) como la banda que controla la parroquia: vacunas de USD 5.000–8.000 al año a comerciantes, amenazas a docentes y 8 muertes violentas en 2024. En julio de 2025 aparecieron panfletos extorsivos firmados por \"La Mafia\". El 17 abr 2026 el Ejército capturó en Churute a un presunto integrante de Las Águilas de una red que extorsionaba camaroneras de Taura, Churute y Puerto Inca. 8 dic 2026: El Comercio y EFE describen a Los Águilas como el grupo que opera en Taura, mencionado por un testigo del caso Las Malvinas.",
+      "detalle": "Habitantes y analistas señalan a Las Águilas (alineadas con Los Choneros) como la banda que controla la parroquia: vacunas de USD 5.000–8.000 al año a comerciantes, amenazas a docentes y 8 muertes violentas en 2024. En julio de 2025 aparecieron panfletos extorsivos firmados por \"La Mafia\". El 17 abr 2026 el Ejército capturó en Churute a un presunto integrante de Las Águilas de una red que extorsionaba camaroneras de Taura, Churute y Puerto Inca. 8 dic 2026: El Comercio y EFE describen a Los Águilas como el grupo que opera en Taura, mencionado por un testigo del caso Las Malvinas. 15 dic 2026: asesinada la teniente política de Taura y Jesús María en el recinto Rosa Elvira; medios locales hablan de posible represalia de un grupo criminal no nombrado.",
       "fuente": "Expreso, 2 feb 2025 / El Universo, 17 jul 2025 / El Diario, 17 abr 2026 / El Comercio, 8 dic 2026",
       "url": "https://www.expreso.ec/actualidad/taura-miedo-policia-nacional-fuerzas-armadas-aguilas-extorsion-vacunas-muertes-violentas-230020.html"
     },
@@ -6240,6 +6240,30 @@
       "url": "https://www.eluniverso.com/noticias/ecuador/desmantelan-sitio-de-extraccion-ilegal-de-combustible-en-yaguachi-provincia-del-guayas-nota/",
       "zona": "Yaguachi",
       "antecedente": true
+    },
+    {
+      "tipo": "ataque",
+      "zona": "Taura",
+      "lugar": "Recinto Rosa Elvira, parroquia Taura (Naranjal) – zona limítrofe Durán–Naranjal",
+      "lat": -2.29,
+      "lon": -79.72,
+      "fecha": "2026-12-15",
+      "quien": "Desconocidos (sicariato según medios locales); la Policía no se había pronunciado",
+      "detalle": "La teniente política de las parroquias Taura y Jesús María (35 años) fue asesinada a tiros mientras hacía un recorrido por el recinto Rosa Elvira, a menos de 24 h de entrar en vigor el estado de excepción del Decreto 558. Medios locales sugieren una represalia de un grupo criminal, sin nombrarlo. Sin detenidos reportados. Ubicación del recinto aproximada.",
+      "fuente": "Primicias / Vistazo / Centro TV, 15 dic 2026",
+      "url": "https://www.primicias.ec/sucesos/crimen-asesinato-irene-martinez-teniente-politica-taura-guayas-139543/"
+    },
+    {
+      "tipo": "operativo",
+      "general": true,
+      "lugar": "Guayas, El Oro, Manabí, Los Ríos y Esmeraldas (sectores no precisados)",
+      "lat": -2.19,
+      "lon": -79.89,
+      "fecha": "2026-12-13",
+      "quien": "Policía Nacional (DINAE) – operativos Libertad",
+      "detalle": "Balance del 7 al 13 dic: 25 operativos antisecuestro y antiextorsión en Guayas, Esmeraldas, Los Ríos, Manabí, El Oro, Pichincha y la Sierra; 40 aprehendidos (13 vinculados a G200, Los Lobos, La Mafia y Tiguerones), 14 víctimas liberadas, 51 celulares y 5 vehículos; unos USD 1,3 millones de pagos evitados. La fuente no precisa cantones.",
+      "fuente": "El Universo / Extra, 15 dic 2026",
+      "url": "https://www.eluniverso.com/politica/seguridad/policia-aprehendio-a-40-personas-y-libero-a-14-victimas-de-secuestro-durante-varios-operativos-en-el-pais-nota/"
     }
   ],
   "zonas_criticas": [
@@ -6248,7 +6272,7 @@
       "lat": -2.32,
       "lon": -79.7,
       "radio_m": 7000,
-      "detalle": "Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). 8 dic 2026: a dos años del caso Las Malvinas, la sentencia contra 16 militares de la FAE sigue apelada y la investigación del asesinato está estancada (un testigo vincula a Las Águilas). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos. 11 dic 2026: en el recinto San Gerardo (puente del río Bulu Bulu) la Policía se enfrentó a tiros con secuestradores y rescató a 3 personas raptadas tras una alerta desde el Km 26; los atacantes huyeron (Extra).",
+      "detalle": "15 dic 2026: la teniente política de Taura y Jesús María fue asesinada a tiros (sicariato, según medios locales) en el recinto Rosa Elvira, en el límite Durán–Naranjal; sin detenidos (Primicias/Vistazo). Punto crítico de la vía E-40 con asaltos a carga y robos a piscinas acuícolas. 10 nov 2026: la UNASE rescató a 2 personas secuestradas cuando viajaban en un camión por Taura (pedían USD 200.000). En enero de 2025, 15 hombres con fusiles irrumpieron en una camaronera. En mayo de 2026 la Policía detuvo a 8 personas en una pista ilegal de narcoavionetas. Moradores han denunciado falta de patrullaje policial y militar (Expreso, 2025). 15 nov 2026: el Presidente anunció un aeropuerto internacional junto a la base militar de Taura (sin detalles técnicos ni de seguridad). 20 nov 2026: desborde del río Culebra en el recinto Cascajal (Taura). 8 dic 2026: a dos años del caso Las Malvinas, la sentencia contra 16 militares de la FAE sigue apelada y la investigación del asesinato está estancada (un testigo vincula a Las Águilas). Antecedente: 23 dic 2024, la Fiscalía allanó la Base Aérea de Taura por el caso de los 4 menores desaparecidos. 11 dic 2026: en el recinto San Gerardo (puente del río Bulu Bulu) la Policía se enfrentó a tiros con secuestradores y rescató a 3 personas raptadas tras una alerta desde el Km 26; los atacantes huyeron (Extra).",
       "fuente": "Primicias / Metro Ecuador / El Universo",
       "url": "https://www.primicias.ec/seguridad/asaltos-extorsion-puntos-criticos-cadena-logistica-exportacion-guayas-eloro-76025/",
       "zona": "Taura"
