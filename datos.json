@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-17T06:00:00-05:00",
-  "actualizado_texto": "jueves 17 dic 2026, 06:00",
+  "actualizado": "2026-12-17T18:00:00-05:00",
+  "actualizado_texto": "jueves 17 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); sin detenidos ni banda identificada al 17 dic (06:00). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 17 dic (18:00) sigue sin detenidos ni banda identificada (medios locales hablan de posible represalia, sin confirmar). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 17 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Se cargaron 2 antecedentes de 2025 (Tres Postes y secuestro de pareja)."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 17 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Se cargaron 2 antecedentes de 2025 (Tres Postes y secuestro de pareja)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 17 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 17 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 17 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes y pleamar: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 17 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes y pleamar: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Durán: 15 dic, dos ataques en lavadoras de carros (Liga Cantonal y La Primavera), 1 muerta y 1 herido; 5 adolescentes aislados (conflicto Latin King – Chone Killers según la Policía). El Oro sigue con explosivos y sicariatos (Machala, Santa Rosa)."
+      "texto": "El Oro: 16 dic (22:05), 2 asesinados y explosivo a 150 m en el barrio Lucha de los Pobres, Machala (zona de Lobos y Sao Box). Durán: 5 menores aislados por el ataque del 15 dic en Liga Cantonal (reclutados por Chone Killers según la Policía)."
     },
     {
       "tipo": "operativo",
-      "texto": "16 dic: 13 detenidos y arsenal en La Carbonera, San Lorenzo (Esmeraldas); 9 detenidos por secuestro extorsivo en Guayaquil; operativo militar en Guasmo Sur. Estado de excepción (Decreto 558) vigente desde el 15 dic, sin toque de queda."
+      "texto": "17 dic: 6 detenidos en Machala, Pasaje y Guayaquil por red que contaminaba contenedores con cocaína; 16 dic: rescate en 40 min de un secuestrado en el Suburbio (2 detenidos); 345 kg de cocaína en Daule. Estado de excepción (Decreto 558) vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -777,8 +777,8 @@
         "aguilas"
       ],
       "disputa": true,
-      "fecha": "2026-12-02",
-      "detalle": "Primicias (29 oct 2026) nombra a Los Lobos, Lobos Espejo, Sao Box y Los Choneros en disputa por el microtráfico, con ataques coordinados en moto; Puerto Bolívar es el distrito más violento y Las Kattyas (norte) también es foco. 406 muertes violentas de enero a septiembre de 2026 (+52,6 %). Entre el 26 y el 28 oct no hubo homicidios: la Policía lo atribuye a las inundaciones. 31 oct 2026: explosivo detonado en un camión de gas en el barrio Autoridad Portuaria de Puerto Bolívar; la Policía lo atribuye a la disputa Lobos–Sao Box. 2 dic 2026: la Policía atribuye la masacre de 5 personas en Puerto Bolívar (30 nov) a una represalia; El Diario la enmarca en la disputa territorial entre Los Lobos y Las Águilas en Machala y vincula a las víctimas con Sao Box. El Oro suma 964 muertes violentas en 2026.",
+      "fecha": "2026-12-16",
+      "detalle": "Primicias (29 oct 2026) nombra a Los Lobos, Lobos Espejo, Sao Box y Los Choneros en disputa por el microtráfico, con ataques coordinados en moto; Puerto Bolívar es el distrito más violento y Las Kattyas (norte) también es foco. 406 muertes violentas de enero a septiembre de 2026 (+52,6 %). Entre el 26 y el 28 oct no hubo homicidios: la Policía lo atribuye a las inundaciones. 31 oct 2026: explosivo detonado en un camión de gas en el barrio Autoridad Portuaria de Puerto Bolívar; la Policía lo atribuye a la disputa Lobos–Sao Box. 2 dic 2026: la Policía atribuye la masacre de 5 personas en Puerto Bolívar (30 nov) a una represalia; El Diario la enmarca en la disputa territorial entre Los Lobos y Las Águilas en Machala y vincula a las víctimas con Sao Box. El Oro suma 964 muertes violentas en 2026. 16 dic 2026: 2 asesinados y un explosivo detonado en el barrio Lucha de los Pobres (este de Machala); la Policía señala presencia de Los Lobos y Sao Box en ese sector.",
       "fuente": "El Diario, 2 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/masacre-en-puerto-bolivar-en-represalia-por-crimen-artista-urbano-tiwinza-02122026/"
     },
@@ -6373,6 +6373,52 @@
       "detalle": "Operativo militar: 1 aprehendido; se hallaron USD 1.460 en efectivo, paquetes de camaretas, celulares y una tableta. No se informó el origen del dinero.",
       "fuente": "Metro Ecuador, 16 dic 2026",
       "url": "https://www.metroecuador.com.ec/noticias/2026/12/16/hallan-dinero-en-efectivo-y-paquetes-de-camaretas-durante-operativo-militar-en-el-guasmo-sur-de-guayaquil/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Lucha de los Pobres, este de Machala (El Oro)",
+      "lat": -3.258,
+      "lon": -79.945,
+      "fecha": "2026-12-16",
+      "quien": "Policía Nacional (ECU 911)",
+      "detalle": "Hacia las 22:05 del miércoles, dos personas en moto asesinaron a tiros a 2 hombres dentro de una vivienda; unos 4–5 minutos después detonó un artefacto explosivo (3–4 lb, en un saco de yute) a unos 150 m, con daños en 3 viviendas. La Policía investiga si ambos hechos están ligados y señala presencia de Los Lobos y Sao Box en el sector (sin vínculo confirmado con las víctimas). Sin detenidos.",
+      "fuente": "Extra, 17 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/violencia-machala-dos-asesinatos-atentado-explosivo-cuatro-minutos-171131.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Machala y Pasaje (El Oro) y distrito Florida, Guayaquil",
+      "lat": -3.3,
+      "lon": -79.88,
+      "fecha": "2026-12-17",
+      "quien": "Policía Nacional (UIPA, GEMA) y Fiscalía",
+      "detalle": "Madrugada: allanamientos en El Oro, Guayas y Pichincha tras 10 meses de investigación contra una red transnacional que contaminaba contenedores de exportación con cocaína (método «gancho ciego») rumbo a Europa. 6 detenidos; decomiso de celulares, 8 GPS, computadoras, dinero y documentos.",
+      "fuente": "Policía Nacional / Vistazo, 17 dic 2026",
+      "url": "https://noticias.policia.gob.ec/golpe-al-narcotrafico-mas-de-7-toneladas-de-cocaina-y-seis-detenidos-tras-10-meses-de-investigacion/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Cantón Daule (Guayas)",
+      "lat": -1.862,
+      "lon": -79.977,
+      "fecha": "2026-12-14",
+      "quien": "Policía Nacional (Antidrogas, GEMA)",
+      "detalle": "En un inmueble de Daule se hallaron 345,6 kg de cocaína tratada químicamente para parecer chocolate (10 sacos), además de 1 arma, 17 cartuchos y selladoras; 2 mujeres detenidas. Publicado el 16 dic.",
+      "fuente": "Extra, 16 dic 2026",
+      "url": "https://www.extra.ec/noticia/justicia/parecia-chocolate-droga-decomisan-345-kilos-operativo-daule-171070.html",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Suburbio, suroeste de Guayaquil (Distrito Portete)",
+      "lat": -2.213,
+      "lon": -79.918,
+      "fecha": "2026-12-16",
+      "quien": "Policía Nacional (Distrito Portete)",
+      "detalle": "Hacia las 12:45 un comerciante fue secuestrado a punta de pistola por 3 hombres en una tricimoto y retenido en una casa; pedían USD 3.000. La Policía lo rescató ileso unos 40 minutos después: 2 detenidos y 1 prófugo.",
+      "fuente": "Extra, 16 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/pedian-3-000-liberarlo-secuestro-guayaquil-duro-apenas-40-minutos-171091.html"
     }
   ],
   "zonas_criticas": [
