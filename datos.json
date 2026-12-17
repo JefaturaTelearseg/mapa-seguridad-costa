@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-16T18:00:00-05:00",
-  "actualizado_texto": "miércoles 16 dic 2026, 18:00",
+  "actualizado": "2026-12-17T06:00:00-05:00",
+  "actualizado_texto": "jueves 17 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); sin detenidos al 16 dic (18:00). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); sin detenidos ni banda identificada al 17 dic (06:00). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 16 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos en Yaguachi."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 17 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Se cargaron 2 antecedentes de 2025 (Tres Postes y secuestro de pareja)."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 16 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 17 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 16 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Se cargó como antecedente el rescate de 3 secuestrados en Progreso (ene 2025)."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 17 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes y pleamar: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
@@ -24,7 +24,7 @@
     },
     {
       "tipo": "operativo",
-      "texto": "16 dic: 13 detenidos y arsenal con lanzagranadas en San Lorenzo (Esmeraldas); 9 detenidos por secuestro extorsivo en Los Esteros y Nueva Prosperina (Guayaquil). Estado de excepción (Decreto 558) vigente desde el 15 dic, sin toque de queda."
+      "texto": "16 dic: 13 detenidos y arsenal en La Carbonera, San Lorenzo (Esmeraldas); 9 detenidos por secuestro extorsivo en Guayaquil; operativo militar en Guasmo Sur. Estado de excepción (Decreto 558) vigente desde el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6335,6 +6335,44 @@
       "detalle": "Balance de 6 operativos antiextorsión en cinco provincias (incluye Loja y Tungurahua): 22 aprehendidos según la Policía (4 menores en Pasaje), una adulta mayor secuestrada rescatada y USD 66.000 en pagos extorsivos neutralizados. Sectores en Guayas y Los Ríos no precisados.",
       "fuente": "TC Televisión, 16 dic 2026",
       "url": "https://tctelevision.com/lo-ultimo/noticias/policia-detiene-a-22-presuntos-extorsionadores-en-seis-operativos-realizados-en-cinco-provincias/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "lugar": "Recinto Tres Postes, entre Yaguachi y Jujan",
+      "lat": -1.935,
+      "lon": -79.645,
+      "fecha": "2025-09-14",
+      "quien": "Bloque de Seguridad / Policía Nacional",
+      "detalle": "Operativo en el recinto Tres Postes: 6 hombres armados detenidos (dijeron ser guardias privados con permisos, pero estaban en un lugar no autorizado); intentaron lanzar las armas a un estero y fueron recuperadas. Esa noche 2 personas fueron asesinadas en el mismo recinto; Expreso atribuye los crímenes a Los Lobos según fuentes reservadas. El recinto quedó bajo custodia militar.",
+      "fuente": "Expreso, 14 sep 2025",
+      "url": "https://www.expreso.ec/actualidad/operativo-en-recinto-3-postes-seis-detenidos-y-dos-asesinatos-atribuidos-los-lobos-257017.html",
+      "antecedente": true
+    },
+    {
+      "tipo": "ataque",
+      "zona": "Yaguachi",
+      "general": true,
+      "lugar": "Cantón Yaguachi (sector no precisado)",
+      "lat": -2.12,
+      "lon": -79.69,
+      "fecha": "2025-03-19",
+      "quien": "Policía Nacional (Distrito Samborondón)",
+      "detalle": "Secuestro de una pareja en la mañana en el cantón Yaguachi; la Policía la halló con heridas en la cabeza dentro de un vehículo en el km 25 de la vía a la cabecera de Samborondón y aprehendió a 3 hombres con antecedentes (robo, drogas, armas, secuestro extorsivo). Decomiso: 1 arma, 17 cartuchos y uniformes de tipo policial. Víctimas estables.",
+      "fuente": "El Universo, 19 mar 2025",
+      "url": "https://www.eluniverso.com/noticias/seguridad/policia-aprehendio-a-presuntos-responsables-de-secuestro-de-una-pareja-en-yaguachi-nota/",
+      "antecedente": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sector Guasmo Sur, Guayaquil",
+      "lat": -2.272,
+      "lon": -79.885,
+      "fecha": "2026-12-16",
+      "quien": "Fuerza de Tarea Conjunta Guayas (FF.AA.)",
+      "detalle": "Operativo militar: 1 aprehendido; se hallaron USD 1.460 en efectivo, paquetes de camaretas, celulares y una tableta. No se informó el origen del dinero.",
+      "fuente": "Metro Ecuador, 16 dic 2026",
+      "url": "https://www.metroecuador.com.ec/noticias/2026/12/16/hallan-dinero-en-efectivo-y-paquetes-de-camaretas-durante-operativo-militar-en-el-guasmo-sur-de-guayaquil/"
     }
   ],
   "zonas_criticas": [
