@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-17T18:00:00-05:00",
-  "actualizado_texto": "jueves 17 dic 2026, 18:00",
+  "actualizado": "2026-12-18T06:00:00-05:00",
+  "actualizado_texto": "viernes 18 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 17 dic (18:00) sigue sin detenidos ni banda identificada (medios locales hablan de posible represalia, sin confirmar). 11 dic: balacera Policía–secuestradores en San Gerardo. Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 18 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 17 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Se cargaron 2 antecedentes de 2025 (Tres Postes y secuestro de pareja)."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 18 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 17 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 18 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 17 dic (18:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes y pleamar: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 18 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias fuertes: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "El Oro: 16 dic (22:05), 2 asesinados y explosivo a 150 m en el barrio Lucha de los Pobres, Machala (zona de Lobos y Sao Box). Durán: 5 menores aislados por el ataque del 15 dic en Liga Cantonal (reclutados por Chone Killers según la Policía)."
+      "texto": "El Oro: 9 asesinatos entre el 14 y 16 dic según reporte policial (Machala Móvil); 16 dic, 2 muertos y explosivo en Lucha de los Pobres, Machala. Santa Elena: 17 dic, joven asesinado por motorizados en La Libertad."
     },
     {
       "tipo": "operativo",
-      "texto": "17 dic: 6 detenidos en Machala, Pasaje y Guayaquil por red que contaminaba contenedores con cocaína; 16 dic: rescate en 40 min de un secuestrado en el Suburbio (2 detenidos); 345 kg de cocaína en Daule. Estado de excepción (Decreto 558) vigente, sin toque de queda."
+      "texto": "17 dic: FF.AA. aprehenden a 2 con armas y droga en La Libertad; 6 detenidos en Machala, Pasaje y Guayaquil por red que contaminaba contenedores. Estado de excepción (Decreto 558) vigente en 7 provincias desde el 15 dic, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6419,6 +6419,29 @@
       "detalle": "Hacia las 12:45 un comerciante fue secuestrado a punta de pistola por 3 hombres en una tricimoto y retenido en una casa; pedían USD 3.000. La Policía lo rescató ileso unos 40 minutos después: 2 detenidos y 1 prófugo.",
       "fuente": "Extra, 16 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/pedian-3-000-liberarlo-secuestro-guayaquil-duro-apenas-40-minutos-171091.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Ernesto González, cantón La Libertad (Santa Elena)",
+      "lat": -2.233,
+      "lon": -80.905,
+      "fecha": "2026-12-17",
+      "quien": "Desconocidos (2 hombres en moto); Policía Nacional en el lugar",
+      "detalle": "Noche del jueves: un joven de 25 años fue asesinado de un disparo en la cabeza por dos hombres que se movilizaban en una motocicleta; se escucharon al menos tres detonaciones. Sin detenidos ni banda identificada.",
+      "fuente": "Extra, 17 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/violencia-santa-elena-joven-25-anos-asesinado-libertad-171238.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Cantón La Libertad (Santa Elena), sector no precisado",
+      "lat": -2.228,
+      "lon": -80.9,
+      "general": true,
+      "fecha": "2026-12-17",
+      "quien": "Fuerzas Armadas",
+      "detalle": "Operativo militar: 2 hombres aprehendidos; decomiso de 2 armas de fuego, municiones de fogueo y presuntas sustancias sujetas a fiscalización (cantidades no detalladas).",
+      "fuente": "El Diario, 17 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/detienen-a-dos-hombres-e-incautan-armas-y-droga-en-la-libertad-santa-elena-17122026/"
     }
   ],
   "zonas_criticas": [
