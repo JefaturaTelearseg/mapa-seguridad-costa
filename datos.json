@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-18T06:00:00-05:00",
-  "actualizado_texto": "viernes 18 dic 2026, 06:00",
+  "actualizado": "2026-12-18T18:00:00-05:00",
+  "actualizado_texto": "viernes 18 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 18 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
-    },
-    {
-      "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 18 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 18 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 18 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos delictivos nuevos al 18 dic (06:00). Último: 1 dic, operativo Fénix 0686 con allanamientos en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias fuertes: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: operativo Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta por lluvias fuertes: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "El Oro: 9 asesinatos entre el 14 y 16 dic según reporte policial (Machala Móvil); 16 dic, 2 muertos y explosivo en Lucha de los Pobres, Machala. Santa Elena: 17 dic, joven asesinado por motorizados en La Libertad."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 18 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Puná: sin hechos delictivos nuevos al 18 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+    },
+    {
+      "tipo": "alta",
+      "texto": "17 dic: 3 muertos en dos ataques de motorizados en Durán (Los Tubos y Valparaíso); joven asesinado en Floresta 2 (sospechoso, presunto Lagarto, capturado en el Guasmo); policía hallado asesinado en la vía San Juan–Babahoyo."
     },
     {
       "tipo": "operativo",
-      "texto": "17 dic: FF.AA. aprehenden a 2 con armas y droga en La Libertad; 6 detenidos en Machala, Pasaje y Guayaquil por red que contaminaba contenedores. Estado de excepción (Decreto 558) vigente en 7 provincias desde el 15 dic, sin toque de queda."
+      "texto": "18 dic: Apolo 44 con 17 aprehendidos y 15 armas en Guayaquil, Durán y Samborondón; 9 detenidos de una célula de Los Lobos (Manabí, Guayaquil, Santa Elena); Amanecer I con 12 detenidos. Estado de excepción (Decreto 558) vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -306,10 +306,10 @@
         "lagartos"
       ],
       "disputa": false,
-      "fecha": "2026-08-21",
-      "detalle": "Presencia fuerte de Los Lagartos, cerca del Puerto y del canal de acceso. Pacto de apoyo con Los Lobos.",
-      "fuente": "Primicias, 21 ago 2026",
-      "url": "https://www.primicias.ec/seguridad/nueva-trilogia-criminal-lobos-lagartos-latin-kings-bandas-criminales-guayas-mapa-delictivo-130674/"
+      "fecha": "2026-12-17",
+      "detalle": "17 dic 2026: tras un asesinato a tiros en Floresta 2, la Policía capturó al sospechoso en una cooperativa del Guasmo; según Extra, se presume que pertenece a Los Lagartos. Presencia fuerte de Los Lagartos, cerca del Puerto y del canal de acceso. Pacto de apoyo con Los Lobos.",
+      "fuente": "Extra, 18 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/sur-guayaquil-acribillan-hombre-antecedentes-sospechoso-capturado-guasmo-171276.html"
     },
     {
       "id": "floresta",
@@ -6442,6 +6442,87 @@
       "detalle": "Operativo militar: 2 hombres aprehendidos; decomiso de 2 armas de fuego, municiones de fogueo y presuntas sustancias sujetas a fiscalización (cantidades no detalladas).",
       "fuente": "El Diario, 17 dic 2026",
       "url": "https://www.eldiario.ec/seguridad/detienen-a-dos-hombres-e-incautan-armas-y-droga-en-la-libertad-santa-elena-17122026/"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Sabana Grande",
+      "lugar": "Sector Bajada de Progreso (límite parroquia Progreso – cantón Playas)",
+      "lat": -2.41,
+      "lon": -80.38,
+      "fecha": "2026-12-17",
+      "quien": "Fuerzas Armadas (Ejército)",
+      "detalle": "Operativo militar en la Bajada de Progreso: 2 hombres aprehendidos y 27 envolturas con presunta droga (tipo y peso por confirmar en laboratorio). Sin víctimas; la Fiscalía evaluará el caso. No se nombró banda.",
+      "fuente": "El Diario, 17 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/detienen-a-dos-hombres-y-hallan-27-envolturas-con-droga-en-bajada-de-progreso-guayas-17122026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Floresta 2 – Guasmo, sur de Guayaquil",
+      "lat": -2.255,
+      "lon": -79.885,
+      "fecha": "2026-12-17",
+      "quien": "Policía Nacional (captura del sospechoso)",
+      "detalle": "Hacia las 21:10 del jueves, un joven de 20 años fue baleado varias veces por un hombre armado y murió en un hospital cercano. El atacante huyó en moto hacia el Guasmo y fue capturado en una vivienda de una cooperativa del sector; según el medio, se presume que pertenece a Los Lagartos.",
+      "fuente": "Extra, 18 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/sur-guayaquil-acribillan-hombre-antecedentes-sospechoso-capturado-guasmo-171276.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Los Tubos y cooperativa Valparaíso, Durán (Guayas)",
+      "lat": -2.18,
+      "lon": -79.83,
+      "fecha": "2026-12-17",
+      "quien": "Policía Nacional (Distrito Durán)",
+      "detalle": "Dos ataques de motorizados armados el jueves: poco antes de las 13:00 en Los Tubos asesinaron a un padre y a su hijo de unos 17 años mientras esperaban un bus; en la tarde, en la cooperativa Valparaíso, mataron a otro hombre. 3 muertos, sin detenidos; la Policía identificó 2 motos con 4 ocupantes.",
+      "fuente": "Extra, 18 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/ataques-duran-dejaron-tres-victimas-tubos-padre-hijo-sorprendidos-171293.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil, Durán y Samborondón (Zona 8, 10 distritos)",
+      "lat": -2.17,
+      "lon": -79.9,
+      "fecha": "2026-12-18",
+      "quien": "Policía Nacional (Zona 8)",
+      "detalle": "Operativo Apolo 44 en la madrugada: 17 aprehendidos (1 adolescente), 15 armas de fuego, 4 alimentadoras, armas blancas, dinero, droga y vehículos recuperados; además 117 botellas de licor adulterado y 46 cartones de pirotecnia (plan Diciembre Seguro). Objetivos: Águilas, Lobos, Lagartos, Latin Kings, Mafia 18, Carniceros, Choneros y Freddy Krueger, entre otros (sin precisar sectores).",
+      "fuente": "El Universo, 18 dic 2026",
+      "url": "https://www.eluniverso.com/politica/seguridad/apolo-44-mas-de-15-aprehendidos-armas-decomisadas-y-licor-adulterado-incautado-en-guayaquil-duran-y-samborondon-nota/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Manabí, Guayaquil y Santa Elena",
+      "lat": -1.05,
+      "lon": -80.45,
+      "fecha": "2026-12-18",
+      "quien": "Fiscalía y Policía Nacional",
+      "detalle": "Allanamientos en la madrugada contra una célula de Los Lobos con actividad principal en Manabí (narcotráfico, homicidios, secuestros, extorsión y robo de vehículos): 9 detenidos. Según la Policía, la célula reclutaba a funcionarios judiciales y abogados para ayudar a miembros con órdenes de captura.",
+      "fuente": "El Comercio / Extra, 18 dic 2026",
+      "url": "https://www.elcomercio.com/actualidad/seguridad/nueve-detenidos-operativo-contra-los-lobos-tres-provincias-ecuador/",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil, Durán, Samborondón, Manabí y Santa Elena",
+      "lat": -2.12,
+      "lon": -79.86,
+      "fecha": "2026-12-18",
+      "quien": "Ministerio del Interior",
+      "detalle": "Operativo Amanecer I: 16 allanamientos simultáneos y 12 detenidos de una organización financiada por el narcotráfico, investigada por delincuencia organizada, secuestro, extorsión, robo de vehículos y tenencia ilegal de armas. No se nombró la banda.",
+      "fuente": "El Universo, 18 dic 2026",
+      "url": "https://www.eluniverso.com/politica/seguridad/operativo-amanecer-i-deja-12-detenidos-tras-16-allanamientos-en-tres-provincias-nota/",
+      "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Vía San Juan – Babahoyo, entre recintos La Aurora y Bola de Oro, Puebloviejo (Los Ríos)",
+      "lat": -1.62,
+      "lon": -79.52,
+      "fecha": "2026-12-17",
+      "quien": "Dinased / Fiscalía",
+      "detalle": "Hacia las 21:50 se halló el cuerpo de un cabo segundo de la Policía (Distrito Babahoyo), con un disparo; viajaba en moto, que no estaba en el lugar. Caso clasificado preliminarmente como robo con resultado de muerte; sin detenidos. Moradores reportan robos frecuentes de motos en ese tramo.",
+      "fuente": "Extra, 18 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/tatuaje-permitio-reconocer-hijo-policia-asesinado-rios-171321.html"
     }
   ],
   "zonas_criticas": [
@@ -6461,7 +6542,7 @@
       "lat": -2.495,
       "lon": -80.2,
       "radio_m": 9000,
-      "detalle": "Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial. 1 dic 2026: operativo Fénix 0686 con allanamientos en Progreso y otros sectores (13 detenidos por un secuestro extorsivo de marzo en Guayaquil). Oct 2026: en Progreso un presunto extorsionador murió en un enfrentamiento con la Policía durante una entrega controlada de dinero (Expreso, 17 oct).",
+      "detalle": "17 dic 2026: operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de presunta droga (El Diario). Zona de unas 50 camaroneras a lo largo de la vía Progreso – San Lorenzo del Mate – Sabana Grande – Puerto Sabana Grande (ubicación aproximada). No hay reportes públicos recientes de robos en el sector; en la misma parroquia Progreso se hallaron en septiembre de 2026 16 fusiles y 5 motores fuera de borda escondidos en una camaronera. El 21 ago 2026 los militares hallaron 14 restos óseos humanos en la bajada de Progreso. En ago 2026 la Policía desarticuló en el barrio Caribe de Progreso un grupo de secuestro extorsivo (3 aprehendidos). 18 sep 2026: 4 detenidos por asaltos a carga en la vía Cerecita–Progreso. 30 sep 2026: 2 secuestrados liberados en el distrito Progreso; 3 detenidos que la Policía vincula a la Mafia 18. Antecedentes en Progreso: 20 ene 2026, 300 paquetes de presunta cocaína en una bodega; 14 jul 2026, 3 detenidos de Los Fatales y un cuerpo enterrado en el sector San Luis. 2 nov 2026: crecida de un estero en la comuna Sabana Grande arrastró una camioneta (sin víctimas). Antecedentes en camaroneras de Progreso: robo de armas (feb 2025) y 4 Tiguerones capturados (mar 2025). Antecedente: 17 jun 2024, 4 aprehendidos por secuestro y extorsión tras allanamientos en San Lorenzo del Mate. 27 nov 2026: inundaciones por lluvia en la bajada de Progreso y El Manantial. 1 dic 2026: operativo Fénix 0686 con allanamientos en Progreso y otros sectores (13 detenidos por un secuestro extorsivo de marzo en Guayaquil). Oct 2026: en Progreso un presunto extorsionador murió en un enfrentamiento con la Policía durante una entrega controlada de dinero (Expreso, 17 oct).",
       "fuente": "El Universo / Expreso",
       "url": "https://www.expreso.ec/justicia/hallan-16-fusiles-operativo-camaronera-guayas-hay-4-detenidos-294966.html"
     },
