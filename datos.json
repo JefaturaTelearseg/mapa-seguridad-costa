@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-19T06:00:00-05:00",
-  "actualizado_texto": "sábado 19 dic 2026, 06:00",
+  "actualizado": "2026-12-19T18:00:00-05:00",
+  "actualizado_texto": "sábado 19 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 19 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 19 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
@@ -12,15 +12,15 @@
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 19 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 19 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 19 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 19 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "alta",
-      "texto": "17 dic: 3 muertos en dos ataques de motorizados en Durán (Los Tubos y Valparaíso); joven asesinado en Floresta 2 (sospechoso, presunto Lagarto, capturado en el Guasmo); policía hallado asesinado en la vía San Juan–Babahoyo."
+      "texto": "17–18 dic: 3 muertos en dos ataques en Durán (Los Tubos y Valparaíso); joven asesinado en un bus interprovincial en Isidro Ayora; 18 dic: hombre asesinado y una niña herida en el barrio Jaime Roldós, La Libertad (Santa Elena)."
     },
     {
       "tipo": "operativo",
@@ -6523,6 +6523,41 @@
       "detalle": "Hacia las 21:50 se halló el cuerpo de un cabo segundo de la Policía (Distrito Babahoyo), con un disparo; viajaba en moto, que no estaba en el lugar. Caso clasificado preliminarmente como robo con resultado de muerte; sin detenidos. Moradores reportan robos frecuentes de motos en ese tramo.",
       "fuente": "Extra, 18 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/tatuaje-permitio-reconocer-hijo-policia-asesinado-rios-171321.html"
+    },
+    {
+      "tipo": "camaronera",
+      "zona": "Puná",
+      "antecedente": true,
+      "lugar": "Sur de la Isla Puná, detrás de la isla Verde (ruta Guayaquil – Isla Puná)",
+      "lat": -2.85,
+      "lon": -80.12,
+      "fecha": "2022-04-09",
+      "quien": "ECU 911 Samborondón / Policía Nacional / FF.AA. / Capitanía de Guayaquil",
+      "detalle": "Robo a una embarcación por presuntos piratas hacia la 1:17 del sábado 9 de abril en el sector sur de la isla, en la ruta Guayaquil–Puná. Se activó la búsqueda con apoyo de un helicóptero naval; los asaltantes no fueron localizados. La nota no indica el año (el 9 de abril cayó en sábado en 2022).",
+      "fuente": "ECU 911 (boletín, abr 2022)",
+      "url": "https://www.ecu911.gob.ec/continuan-las-labores-de-busqueda-de-los-presuntos-piratas-ante-robo-a-embarcacion-cerca-de-isla-puna/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cantón Isidro Ayora (Guayas), cerca del puente Bachillero – ruta Paján–Guayaquil",
+      "lat": -1.88,
+      "lon": -80.15,
+      "fecha": "2026-12-17",
+      "quien": "Policía Nacional",
+      "detalle": "En la tarde del jueves, dos hombres en moto asesinaron de tres disparos a un joven de 18 años dentro de un bus interprovincial de la ruta Paján–Guayaquil. Los atacantes huyeron; sin detenidos ni banda identificada. El bus quedó retenido para la investigación.",
+      "fuente": "Extra, 19 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/joven-18-anos-murio-ataque-armado-bus-interprovincial-guayas-171387.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Jaime Roldós, cantón La Libertad (Santa Elena)",
+      "lat": -2.235,
+      "lon": -80.905,
+      "fecha": "2026-12-18",
+      "quien": "Policía Nacional",
+      "detalle": "En la tarde del viernes, bajo un fuerte aguacero, un hombre de 35 años fue asesinado de cinco disparos por dos sujetos en moto; una niña resultó herida en una pierna. Posible crimen selectivo; sin detenidos ni banda identificada.",
+      "fuente": "Extra, 19 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/asesinaron-portal-casa-caia-torrencial-aguacero-171391.html"
     }
   ],
   "zonas_criticas": [
@@ -6611,5 +6646,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa, TC Televisión"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa, TC Televisión, ECU 911"
 }
