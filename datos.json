@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-19T18:00:00-05:00",
-  "actualizado_texto": "sábado 19 dic 2026, 18:00",
+  "actualizado": "2026-12-20T06:00:00-05:00",
+  "actualizado_texto": "domingo 20 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 19 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 20 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: operativo Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta por lluvias fuertes: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 20 dic. Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 19 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 20 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 19 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 20 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "alta",
-      "texto": "17–18 dic: 3 muertos en dos ataques en Durán (Los Tubos y Valparaíso); joven asesinado en un bus interprovincial en Isidro Ayora; 18 dic: hombre asesinado y una niña herida en el barrio Jaime Roldós, La Libertad (Santa Elena)."
+      "texto": "19 dic: ataque armado con 1 muerto y 1 herido en el barrio 12 de Octubre (Manta) y 2 motociclistas baleados en la vía San Vicente–Bahía de Caráquez. 17–18 dic: 3 muertos en Durán (Los Tubos y Valparaíso) y ataque en La Libertad (Santa Elena)."
     },
     {
       "tipo": "operativo",
-      "texto": "18 dic: Apolo 44 con 17 aprehendidos y 15 armas en Guayaquil, Durán y Samborondón; 9 detenidos de una célula de Los Lobos (Manabí, Guayaquil, Santa Elena); Amanecer I con 12 detenidos. Estado de excepción (Decreto 558) vigente, sin toque de queda."
+      "texto": "18 dic: extraditado desde Perú un sospechoso del crimen de un policía en Machala (vinculado a Sao Box); Apolo 44 con 17 aprehendidos en Guayaquil, Durán y Samborondón. 17 dic: 40 años de prisión a un integrante de Los Lobos por 4 asesinatos en Naranjal. Estado de excepción (Decreto 558) vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6558,6 +6558,63 @@
       "detalle": "En la tarde del viernes, bajo un fuerte aguacero, un hombre de 35 años fue asesinado de cinco disparos por dos sujetos en moto; una niña resultó herida en una pierna. Posible crimen selectivo; sin detenidos ni banda identificada.",
       "fuente": "Extra, 19 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/asesinaron-portal-casa-caia-torrencial-aguacero-171391.html"
+    },
+    {
+      "tipo": "operativo",
+      "zona": "Yaguachi",
+      "general": true,
+      "lugar": "Yaguachi (distribución) – Durán y distritos Portete, Modelo y Pascuales de Guayaquil",
+      "lat": -2.095,
+      "lon": -79.69,
+      "fecha": "2025-11-27",
+      "quien": "Policía Nacional (Zona 8)",
+      "detalle": "Madrugada, tras 8 meses de investigación: golpe a una facción de Las Águilas que empaquetaba droga en Durán y la distribuía en Guayaquil y Yaguachi, usando a menores de edad. 25 detenidos (10 por orden judicial y 15 capturados antes en flagrancia). Decomiso: 4.600 g de clorhidrato de cocaína (unas 46.000 dosis), USD 664, 17 celulares, 4 balanzas, 3 motos, 3 vehículos.",
+      "fuente": "Primicias, 27 nov 2025",
+      "url": "https://www.primicias.ec/sucesos/policia-banda-aguilas-integrantes-hijos-distribucion-droga-guayaquil-duran-110442/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio 12 de Octubre, Manta (Manabí)",
+      "lat": -0.958,
+      "lon": -80.72,
+      "fecha": "2026-12-19",
+      "quien": "Policía Nacional",
+      "detalle": "Ataque armado en medio de las inundaciones por lluvias: 1 joven muerto y 1 herido. La Policía investiga; sin detenidos ni banda identificada.",
+      "fuente": "El Diario, 19 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/ataque-armado-deja-un-muerto-y-un-herido-en-el-barrio-12-de-octubre-en-manta-19122026"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Vía San Vicente – Bahía de Caráquez, pasando el puente Los Caras (Manabí)",
+      "lat": -0.6,
+      "lon": -80.42,
+      "fecha": "2026-12-19",
+      "quien": "Policía Nacional",
+      "detalle": "En la tarde del sábado, un hombre y una mujer que iban en moto fueron baleados por desconocidos que también iban en moto; ambos cayeron en la calzada. Se hallaron 3 casquillos. Sin detenidos ni banda identificada; estado de las víctimas no confirmado.",
+      "fuente": "El Diario, 19 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/ataque-armado-en-bahia-de-caraquez-dos-motociclistas-son-victimas-de-sicariato-19122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Machala (El Oro)",
+      "lat": -3.259,
+      "lon": -79.96,
+      "fecha": "2026-12-18",
+      "quien": "Policía Nacional / Ministerio del Interior (con Policía de Perú)",
+      "detalle": "Extraditado desde Perú (capturado en Piura en abril 2026) un sospechoso del ataque del 2 feb 2025 en una clínica del centro de Machala, donde murió un cabo segundo de la Policía. La Policía lo vincula a Sao Box (narcotráfico, extorsión y homicidios en El Oro y Azuay).",
+      "fuente": "Extra, 18 dic 2026",
+      "url": "https://www.extra.ec/noticia/justicia/alias-churon-vuelve-ecuador-enfrentar-proceso-asesinato-policia-machala-171281.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Recinto San Francisco, Naranjal (Guayas)",
+      "lat": -2.67,
+      "lon": -79.62,
+      "fecha": "2026-12-17",
+      "quien": "Fiscalía General del Estado",
+      "detalle": "Sentencia de 40 años de prisión a un integrante de Los Lobos, coautor del asesinato de 4 personas el 6 ene 2026 en el recinto San Francisco (hombres con ropa similar a uniformes militares entraron a una vivienda: 1 muerto en el sitio y 3 secuestrados y luego asesinados). Multa de 1.500 salarios básicos y reparación de USD 40.000. Otro sospechoso sigue prófugo.",
+      "fuente": "El Comercio, 17 dic 2026 (act. 19 dic)",
+      "url": "https://www.elcomercio.com/actualidad/seguridad/40-anos-prision-asesinato-naranjal-cuatro-personas-los-lobos-2026/"
     }
   ],
   "zonas_criticas": [
