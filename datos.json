@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-20T06:00:00-05:00",
-  "actualizado_texto": "domingo 20 dic 2026, 06:00",
+  "actualizado": "2026-12-20T18:00:00-05:00",
+  "actualizado_texto": "domingo 20 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 20 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 20 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 20 dic. Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 20 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Lluvias fuertes: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 20 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 20 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 20 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 20 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "alta",
-      "texto": "19 dic: ataque armado con 1 muerto y 1 herido en el barrio 12 de Octubre (Manta) y 2 motociclistas baleados en la vía San Vicente–Bahía de Caráquez. 17–18 dic: 3 muertos en Durán (Los Tubos y Valparaíso) y ataque en La Libertad (Santa Elena)."
+      "texto": "18 dic: policías recibidos a tiros en la coop. Mélida Toral (Isla Trinitaria, Guayaquil); hallado arsenal con 4 fusiles. 19 dic: ataque con 1 muerto y 1 herido en el barrio 12 de Octubre (Manta) y 2 motociclistas baleados en la vía San Vicente–Bahía. 17–18 dic: 3 muertos en Durán."
     },
     {
       "tipo": "operativo",
@@ -6615,6 +6615,17 @@
       "detalle": "Sentencia de 40 años de prisión a un integrante de Los Lobos, coautor del asesinato de 4 personas el 6 ene 2026 en el recinto San Francisco (hombres con ropa similar a uniformes militares entraron a una vivienda: 1 muerto en el sitio y 3 secuestrados y luego asesinados). Multa de 1.500 salarios básicos y reparación de USD 40.000. Otro sospechoso sigue prófugo.",
       "fuente": "El Comercio, 17 dic 2026 (act. 19 dic)",
       "url": "https://www.elcomercio.com/actualidad/seguridad/40-anos-prision-asesinato-naranjal-cuatro-personas-los-lobos-2026/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cooperativa Mélida Toral, Isla Trinitaria (sur de Guayaquil)",
+      "lat": -2.245,
+      "lon": -79.905,
+      "fecha": "2026-12-18",
+      "quien": "Policía Nacional (Distrito Esteros)",
+      "detalle": "Al atender una alerta por un enfrentamiento a balazos entre grupos delictivos, los policías fueron recibidos a tiros; patrullas con impactos, sin agentes heridos. Los atacantes huyeron por el manglar, sin aprehendidos. En allanamientos se halló un arsenal oculto: 4 fusiles y 96 municiones. Moradores hostiles; la Policía se retiró del sector.",
+      "fuente": "Extra, 19 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/policias-atacados-tiros-isla-trinitaria-guayaquil-fusiles-171404.html"
     }
   ],
   "zonas_criticas": [
