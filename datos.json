@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-21T06:00:00-05:00",
-  "actualizado_texto": "lunes 21 dic 2026, 06:00",
+  "actualizado": "2026-12-21T18:00:00-05:00",
+  "actualizado_texto": "lunes 21 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 21 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 21 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 21 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias de El Niño hasta Navidad: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 21 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias de El Niño hasta Navidad: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 21 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 21 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 21 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 21 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "alta",
-      "texto": "20 dic: 3 muertos (uno colateral) en ataque en la Cdla. Martha de Roldós, norte de Guayaquil. 18 dic: policías recibidos a tiros en la coop. Mélida Toral (Isla Trinitaria), hallado arsenal con 4 fusiles. 19 dic: 1 muerto y 1 herido en el barrio 12 de Octubre (Manta)."
+      "texto": "21 dic: 3 muertos en dos ataques en el Suburbio y El Cisne (suroeste de Guayaquil). 20 dic: 3 muertos en la Cdla. Martha de Roldós (norte). 18 dic: policías recibidos a tiros en la coop. Mélida Toral (Isla Trinitaria), hallado arsenal con 4 fusiles."
     },
     {
       "tipo": "info",
@@ -6637,6 +6637,28 @@
       "detalle": "Hacia las 02:30 del domingo, atacantes que se movilizaban en un vehículo negro dispararon en el sector conocido como La Olla: 3 hombres muertos, uno de ellos víctima colateral. Sin banda identificada ni detenidos; la Policía montó controles vehiculares en la vía principal de la ciudadela.",
       "fuente": "Extra, 20 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/ataque-ciudadela-martha-roldos-guayaquil-dejo-tres-victimas-colateral-171468.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Suburbio de Guayaquil (calles 16 y San Martín)",
+      "lat": -2.205,
+      "lon": -79.905,
+      "fecha": "2026-12-21",
+      "quien": "Policía Nacional",
+      "detalle": "Lunes: ataque armado dejó 2 hombres muertos en la vía; uno aún tenía signos vitales al llegar la Policía tras alerta del ECU 911. Se levantaron indicios balísticos; motivo desconocido, sin detenidos.",
+      "fuente": "Extra, 21 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/ataque-armado-suburbio-guayaquil-deja-dos-hombres-fallecidos-171536.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector El Cisne, suroeste de Guayaquil (Distrito Portete)",
+      "lat": -2.214,
+      "lon": -79.913,
+      "fecha": "2026-12-21",
+      "quien": "Policía Nacional (Distrito Portete)",
+      "detalle": "Lunes: un joven de 21 años que caminaba por la vereda fue asesinado de disparos en la cabeza. La Policía busca a los atacantes; motivo desconocido, sin detenidos.",
+      "fuente": "Extra, 21 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/asesinan-joven-21-anos-caminaba-suroeste-guayaquil-171561.html"
     }
   ],
   "zonas_criticas": [
