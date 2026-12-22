@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-22T06:00:00-05:00",
-  "actualizado_texto": "martes 22 dic 2026, 06:00",
+  "actualizado": "2026-12-22T18:00:00-05:00",
+  "actualizado_texto": "martes 22 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 22 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 22 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 22 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias de El Niño hasta Navidad: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 22 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta de lluvias hasta el 25 dic y aguaje del 23 al 26: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 22 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 22 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 22 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 22 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 22 dic: lluvias fuertes y tormentas en la isla (Inamhi); aguaje máximo 23–26 dic."
+    },
+    {
+      "tipo": "operativo",
+      "texto": "22 dic: 18 detenidos de Los Águilas en Guayaquil, Nobol, Pedro Carbo, Isidro Ayora y Jipijapa por asaltos a contenedores en la vía a Daule (Km 26) y vía a Jipijapa; perjuicio de USD 2 millones. Alerta para traslados de carga."
     },
     {
       "tipo": "alta",
-      "texto": "Fin de semana 19–21 dic: 5 muertos en Los Ríos (niña de 4 años en Quevedo, 2 hombres y un adolescente en Babahoyo); 20 dic: mesera asesinada en un bar de Salinas. 21 dic: 3 muertos en el Suburbio y El Cisne (Guayaquil)."
-    },
-    {
-      "tipo": "info",
-      "texto": "Costa en alerta roja por lluvias de El Niño hasta Navidad; 21 dic clases no presenciales en Manabí, Santa Elena y cantones de Guayas y Los Ríos. 18 dic: Apolo 44 con 17 aprehendidos (Guayaquil, Durán, Samborondón). Estado de excepción (Decreto 558) vigente, sin toque de queda."
+      "texto": "21–22 dic: asesinatos en Puerto Lisa y Mapasingue Este (Guayaquil) y en el barrio Aire Libre de Esmeraldas, donde la noche del 20 dic otro ataque dejó 2 muertos y 7 heridos. Estado de excepción (Decreto 558) vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6716,6 +6716,61 @@
       "fuente": "ALDIA, 21 dic 2026",
       "url": "https://www.aldia.com.ec/cuatro-anos-muere-los-rios/",
       "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil, Nobol, Pedro Carbo e Isidro Ayora (Guayas) y Jipijapa (Manabí)",
+      "lat": -1.91,
+      "lon": -80.0,
+      "fecha": "2026-12-22",
+      "quien": "Policía Nacional y Fiscalía",
+      "detalle": "Madrugada del 22 dic, tras 8 meses de investigación: 18 allanamientos y 18 detenidos de Los Águilas, investigados por asaltos a contenedores y carga en la vía a Daule (Km 26) y la vía a Jipijapa; 15 vehículos, celulares, dinero, armas y municiones decomisados. Perjuicio estimado de USD 2 millones; entre los detenidos hay choferes reclutados. Nota: el Km 26 citado es el de la vía a Daule, no el de Virgen de Fátima en Yaguachi.",
+      "fuente": "Vistazo / Metro Ecuador, 22 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-12-22-aguilas-robo-contenedores-guayas-manabi-HE11378870"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Puerto Lisa, Suburbio de Guayaquil",
+      "lat": -2.214,
+      "lon": -79.918,
+      "fecha": "2026-12-21",
+      "quien": "Desconocidos",
+      "detalle": "En la tarde, un joven de 21 años fue asesinado a tiros durante un partido de fútbol barrial en un polifuncional. Sin detenidos ni banda identificada.",
+      "fuente": "Extra, 22 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/joven-21-anos-perdio-vida-partido-futbol-barrial-puerto-lisa-guayaquil-171635.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Mapasingue Este, norte de Guayaquil",
+      "lat": -2.158,
+      "lon": -79.925,
+      "fecha": "2026-12-22",
+      "quien": "Desconocidos",
+      "detalle": "Hacia las 05:00 se halló el cuerpo de un hombre con lesiones y quemaduras detrás de una unidad educativa; moradores oyeron detonaciones. La Policía cree que el crimen ocurrió en el lugar. Sin detenidos; no se ha confirmado relación con las disputas entre grupos de la zona.",
+      "fuente": "Extra, 22 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/encuentran-cuerpo-hombre-quemaduras-detras-unidad-educativa-mapasingue-171642.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Aire Libre, ingreso a la ciudad de Esmeraldas",
+      "lat": 0.94,
+      "lon": -79.66,
+      "fecha": "2026-12-21",
+      "quien": "Desconocidos",
+      "detalle": "En la tarde, un hombre fue asesinado con al menos 7 disparos junto a una tienda y una parada de buses. Sin detenidos; móvil no establecido.",
+      "fuente": "Extra, 22 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/mochito-acribillado-esmeraldas-muleta-quedo-20-metros-cadaver-171628.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio Aire Libre, ciudad de Esmeraldas",
+      "lat": 0.941,
+      "lon": -79.661,
+      "fecha": "2026-12-20",
+      "quien": "Desconocidos",
+      "detalle": "En la noche, un ataque armado a unos 200 m del crimen del 21 dic dejó 2 muertos y al menos 7 heridos.",
+      "fuente": "Extra, 22 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/mochito-acribillado-esmeraldas-muleta-quedo-20-metros-cadaver-171628.html"
     }
   ],
   "zonas_criticas": [
@@ -6771,7 +6826,7 @@
       "lat": -2.86,
       "lon": -80.12,
       "radio_m": 13000,
-      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná. Antecedentes 2023: 12 abr, 6 trabajadores heridos con perdigones en la ruta Guayaquil–Puná; 19 jun, robo de unas 30.000 libras de camarón en el norte de la isla. Antecedente: ene 2020, piratas mataron a un pescador cerca de Boya 3 (3 pescadores baleados en diez días).",
+      "detalle": "Campamentos de Los Lobos confirmados por la Armada; ataques con explosivos a embarcaciones (jul 2025), asalto a barcaza con 2 guardias muertos (jul 2025), 6 guardias desaparecidos custodiando camarón (jun 2026) y el 28 oct 2026 el incendio y hundimiento de la estación guardacostas flotante «Lago San Pablo» al sur de la isla (la Armada lo considera preliminarmente accidental). Antecedentes: en 2024 piratas saquearon Puerto Arturo y 17 familias huyeron; secuestro en La Pólvora (oct 2024). En feb 2026 la Armada destruyó en el norte de la isla un puesto clandestino de vigilancia de embarcaciones. 16 nov 2026: detonaciones e incendio de una lancha que llevaba combustible en el atracadero de Barrio Lindo (moradores hablan de ataque armado a dos embarcaciones; sin heridos ni detenidos). Del caso de los 6 guardias desaparecidos (jun 2026), uno fue hallado sin vida flotando cerca de la isla; los otros cinco seguían sin ser localizados. 16 nov 2026: detonaciones e incendio de una lancha en el atracadero de Barrio Lindo. Antecedente: 7 jul 2021, un pescador asesinado por piratas en la zona de pesca cerca de Puná. Antecedentes 2023: 12 abr, 6 trabajadores heridos con perdigones en la ruta Guayaquil–Puná; 19 jun, robo de unas 30.000 libras de camarón en el norte de la isla. Antecedente: ene 2020, piratas mataron a un pescador cerca de Boya 3 (3 pescadores baleados en diez días). 22 dic 2026: sin hechos delictivos nuevos; lluvias fuertes y tormentas sobre la isla (Inamhi) y aguaje máximo del 23 al 26 dic.",
       "fuente": "Primicias, 29 oct 2026",
       "url": "https://www.primicias.ec/sucesos/estacion-guardacostas-armada-hundimiento-incendio-isla-puna-guayaquil-135955/",
       "zona": "Puná"
