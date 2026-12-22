@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-21T18:00:00-05:00",
-  "actualizado_texto": "lunes 21 dic 2026, 18:00",
+  "actualizado": "2026-12-22T06:00:00-05:00",
+  "actualizado_texto": "martes 22 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 21 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 22 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 21 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias de El Niño hasta Navidad: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 22 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta roja por lluvias de El Niño hasta Navidad: vigilar esteros y accesos."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 21 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 22 dic (06:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: operativo Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 21 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
+      "texto": "Puná: sin hechos delictivos nuevos al 22 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 28 oct: se hundió la estación guardacostas móvil «Lago San Pablo» al sur de la isla."
     },
     {
       "tipo": "alta",
-      "texto": "21 dic: 3 muertos en dos ataques en el Suburbio y El Cisne (suroeste de Guayaquil). 20 dic: 3 muertos en la Cdla. Martha de Roldós (norte). 18 dic: policías recibidos a tiros en la coop. Mélida Toral (Isla Trinitaria), hallado arsenal con 4 fusiles."
+      "texto": "Fin de semana 19–21 dic: 5 muertos en Los Ríos (niña de 4 años en Quevedo, 2 hombres y un adolescente en Babahoyo); 20 dic: mesera asesinada en un bar de Salinas. 21 dic: 3 muertos en el Suburbio y El Cisne (Guayaquil)."
     },
     {
       "tipo": "info",
@@ -6659,6 +6659,63 @@
       "detalle": "Lunes: un joven de 21 años que caminaba por la vereda fue asesinado de disparos en la cabeza. La Policía busca a los atacantes; motivo desconocido, sin detenidos.",
       "fuente": "Extra, 21 dic 2026",
       "url": "https://www.extra.ec/noticia/guayaquil/asesinan-joven-21-anos-caminaba-suroeste-guayaquil-171561.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cdla. Santa Paula, cantón Salinas (Santa Elena)",
+      "lat": -2.205,
+      "lon": -80.965,
+      "fecha": "2026-12-20",
+      "quien": "Desconocidos (2 hombres en moto)",
+      "detalle": "En la noche, dos hombres entraron a un bar haciéndose pasar por clientes y mataron a tiros a una mesera extranjera de 27 años; huyeron en moto. La Policía revisa cámaras; sin detenidos ni banda identificada.",
+      "fuente": "Extra, 21 dic 2026",
+      "url": "https://extra.ec/noticia/ecuador/mataron-colombiana-atendia-bar-salinas-171551.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Quevedo (Los Ríos), sector no precisado",
+      "lat": -1.022,
+      "lon": -79.463,
+      "fecha": "2026-12-19",
+      "quien": "Desconocidos",
+      "detalle": "Sicarios que perseguían a un hombre dispararon contra una vivienda donde se refugió; una niña de 4 años fue alcanzada y murió en una clínica. La Policía busca a un sospechoso.",
+      "fuente": "ALDIA, 21 dic 2026",
+      "url": "https://www.aldia.com.ec/cuatro-anos-muere-los-rios/",
+      "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Parroquia San Camilo, Quevedo (Los Ríos)",
+      "lat": -1.035,
+      "lon": -79.475,
+      "fecha": "2026-12-19",
+      "quien": "Desconocidos (2 hombres en moto)",
+      "detalle": "En la mañana, un hombre murió en un intento de robo por dos motorizados; su acompañante quedó herido.",
+      "fuente": "ALDIA, 21 dic 2026",
+      "url": "https://www.aldia.com.ec/cuatro-anos-muere-los-rios/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Centro de Babahoyo (Los Ríos)",
+      "lat": -1.802,
+      "lon": -79.534,
+      "fecha": "2026-12-20",
+      "quien": "Desconocidos",
+      "detalle": "Dos hombres fueron asesinados a tiros cuando llegaban a una celebración; los atacantes huyeron. Sin detenidos.",
+      "fuente": "ALDIA, 21 dic 2026",
+      "url": "https://www.aldia.com.ec/cuatro-anos-muere-los-rios/"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Babahoyo (Los Ríos), sector no precisado",
+      "lat": -1.8,
+      "lon": -79.53,
+      "fecha": "2026-12-19",
+      "quien": "Desconocidos",
+      "detalle": "Un adolescente de 15 años fue baleado cerca de una tienda mientras asistía a un velorio; murió horas después. Balance del fin de semana en Los Ríos: 5 muertos.",
+      "fuente": "ALDIA, 21 dic 2026",
+      "url": "https://www.aldia.com.ec/cuatro-anos-muere-los-rios/",
+      "general": true
     }
   ],
   "zonas_criticas": [
