@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-22T18:00:00-05:00",
-  "actualizado_texto": "martes 22 dic 2026, 18:00",
+  "actualizado": "2026-12-23T06:00:00-05:00",
+  "actualizado_texto": "miércoles 23 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 22 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
-    },
-    {
-      "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 22 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. 1 dic: Fénix 0686 en Progreso (13 detenidos por secuestro extorsivo). Alerta de lluvias hasta el 25 dic y aguaje del 23 al 26: vigilar esteros y accesos."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 23 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos delictivos nuevos al 22 dic (18:00). Último: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura (rescatadas). 3 dic: Libertad 1300 con 12 aprehendidos. Las Águilas siguen señaladas en Tres Postes y Km 26."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 23 dic (06:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 22 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. 22 dic: lluvias fuertes y tormentas en la isla (Inamhi); aguaje máximo 23–26 dic."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 23 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
+    },
+    {
+      "tipo": "camaronera",
+      "texto": "Puná: sin hechos delictivos nuevos al 23 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "operativo",
-      "texto": "22 dic: 18 detenidos de Los Águilas en Guayaquil, Nobol, Pedro Carbo, Isidro Ayora y Jipijapa por asaltos a contenedores en la vía a Daule (Km 26) y vía a Jipijapa; perjuicio de USD 2 millones. Alerta para traslados de carga."
+      "texto": "22 dic: 12 detenidos de una facción de Los Lobos (minería ilegal) en Esmeraldas, Imbabura, Cotopaxi y Pichincha. El Oro suma al menos 47 muertes violentas del 1 al 20 dic (Machala Móvil)."
     },
     {
       "tipo": "alta",
-      "texto": "21–22 dic: asesinatos en Puerto Lisa y Mapasingue Este (Guayaquil) y en el barrio Aire Libre de Esmeraldas, donde la noche del 20 dic otro ataque dejó 2 muertos y 7 heridos. Estado de excepción (Decreto 558) vigente, sin toque de queda."
+      "texto": "22 dic: abogado asesinado a tiros en la plaza Badaracco, sur de Manta. Estado de excepción (Decreto 558) vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6771,6 +6771,29 @@
       "detalle": "En la noche, un ataque armado a unos 200 m del crimen del 21 dic dejó 2 muertos y al menos 7 heridos.",
       "fuente": "Extra, 22 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/mochito-acribillado-esmeraldas-muleta-quedo-20-metros-cadaver-171628.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Plaza comercial Badaracco, barrio San Carlos, sur de Manta (Manabí)",
+      "lat": -0.962,
+      "lon": -80.715,
+      "fecha": "2026-12-22",
+      "quien": "Desconocidos",
+      "detalle": "Martes 22 dic: un abogado fue asesinado a tiros en el ingreso a un gimnasio del centro comercial; murió en el lugar. Cerca, en la vía al coliseo de Tohallí, se halló un vehículo quemado, sin vínculo confirmado. Sin banda identificada.",
+      "fuente": "El Diario, 22 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/asesinan-a-un-abogado-en-manta-su-padre-tambien-fue-victima-de-un-ataque-en-2024-22122026/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Esmeraldas (y Sierra: Ibarra, Latacunga, Quito), sector no precisado",
+      "lat": 0.968,
+      "lon": -79.652,
+      "fecha": "2026-12-22",
+      "quien": "Policía Nacional / Ministerio del Interior",
+      "detalle": "Operativo contra una facción de Los Lobos dedicada a minería ilegal: 12 detenidos en cuatro provincias; decomiso de 1 arma de fuego, 3 vehículos y 13 celulares. Investigan delincuencia organizada y tenencia ilegal de armas.",
+      "fuente": "Vistazo (EFE), 22 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-22-12-detienen-presuntos-miembros-los-lobos-mineria-ilegal-cuatro-provincias-JL11380339",
+      "general": true
     }
   ],
   "zonas_criticas": [
