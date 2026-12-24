@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-23T18:00:00-05:00",
-  "actualizado_texto": "miércoles 23 dic 2026, 18:00",
+  "actualizado": "2026-12-24T06:00:00-05:00",
+  "actualizado_texto": "jueves 24 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 23 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 24 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 23 dic (18:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 24 dic (06:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 23 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 24 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 23 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
+      "texto": "Puná: sin hechos delictivos nuevos al 24 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "operativo",
@@ -24,7 +24,7 @@
     },
     {
       "tipo": "alta",
-      "texto": "22 dic: abogado asesinado a tiros en la plaza Badaracco, sur de Manta. Estado de excepción (Decreto 558) vigente, sin toque de queda."
+      "texto": "23 dic: doble crimen a tiros en una vivienda de Bastión Popular (norte de Guayaquil), sin detenidos. Estado de excepción (Decreto 558) vigente, sin toque de queda; Nochebuena con alto movimiento en vías y muelles."
     }
   ],
   "toque_de_queda": null,
@@ -6794,6 +6794,28 @@
       "fuente": "Vistazo (EFE), 22 dic 2026",
       "url": "https://www.vistazo.com/seguridad/2026-22-12-detienen-presuntos-miembros-los-lobos-mineria-ilegal-cuatro-provincias-JL11380339",
       "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Bastión Popular (entre bloques 1A y 2), norte de Guayaquil",
+      "lat": -2.092,
+      "lon": -79.93,
+      "fecha": "2026-12-23",
+      "quien": "Desconocidos (banda no identificada)",
+      "detalle": "Madrugada del miércoles: ataque a tiros dentro de una vivienda dejó 2 hombres muertos, uno de 19 años sin antecedentes. Según moradores, unos 4 hombres huyeron en una camioneta blanca. Alerta vía ECU 911; Dinased y Criminalística en el sitio, sin detenidos.",
+      "fuente": "Extra, 23 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/bastion-popular-joven-19-anos-asesinado-vivienda-171776.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Suburbio de Guayaquil (calle Capitán Nájera, entre la 29 y la 30)",
+      "lat": -2.205,
+      "lon": -79.915,
+      "fecha": "2026-12-23",
+      "quien": "Fiscalía General del Estado / Policía Judicial",
+      "detalle": "Prisión preventiva para un procesado por el asesinato de 5 personas halladas atadas y baleadas dentro de un vehículo en el Suburbio (30 ago 2026). Fue capturado el 10 dic con orden de detención; cámaras municipales lo registraron abandonando el carro. Instrucción fiscal de 90 días.",
+      "fuente": "Primicias, 23 dic 2026",
+      "url": "https://www.primicias.ec/sucesos/guayaquil-prision-preventiva-alias-federico-asesinato-cuerpos-vehiculo-suburbio-140165/"
     }
   ],
   "zonas_criticas": [
