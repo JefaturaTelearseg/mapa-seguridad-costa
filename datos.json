@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-24T06:00:00-05:00",
-  "actualizado_texto": "jueves 24 dic 2026, 06:00",
+  "actualizado": "2026-12-24T18:00:00-05:00",
+  "actualizado_texto": "jueves 24 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 24 dic (06:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 24 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 24 dic (06:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 24 dic (18:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 24 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 24 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 24 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
+      "texto": "Puná: sin hechos delictivos nuevos al 24 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "operativo",
