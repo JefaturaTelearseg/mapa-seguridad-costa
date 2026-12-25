@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-24T18:00:00-05:00",
-  "actualizado_texto": "jueves 24 dic 2026, 18:00",
+  "actualizado": "2026-12-25T06:00:00-05:00",
+  "actualizado_texto": "viernes 25 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: 15 dic, asesinada a tiros la teniente política de Taura y Jesús María en el recinto Rosa Elvira (límite Durán–Naranjal); al 24 dic (18:00) sigue sin detenidos ni banda identificada. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura."
+      "texto": "Taura: sin hechos nuevos al 25 dic (06:00). 15 dic: asesinada a tiros la teniente política de Taura y Jesús María (recinto Rosa Elvira, límite Durán–Naranjal), sin detenidos. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura en el feriado."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 24 dic (18:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima); perjuicio de USD 2 millones. Último hecho en la zona: 11 dic, secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 25 dic (06:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima). 11 dic: secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 24 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Aguaje del 23 al 26 dic y lluvias: vigilar esteros y accesos."
+      "texto": "Puná: sin hechos delictivos nuevos al 25 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje hasta el 26 dic y feriado: reforzar vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 24 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje máximo 23–26 dic: reforzar vigilancia nocturna en esteros y muelles."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 25 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Lluvias y aguaje: vigilar esteros y accesos."
     },
     {
       "tipo": "operativo",
-      "texto": "22 dic: 12 detenidos de una facción de Los Lobos (minería ilegal) en Esmeraldas, Imbabura, Cotopaxi y Pichincha. El Oro suma al menos 47 muertes violentas del 1 al 20 dic (Machala Móvil)."
+      "texto": "24 dic: operativo Apolo 45 en Guayaquil y Durán, 30 allanamientos, 16 aprehendidos, 12 armas y 23 vehículos robados recuperados; golpe a Chone Killers, Freddy Krueger, Tiguerones Igualitos, Lobos y Mafia 18."
     },
     {
       "tipo": "alta",
-      "texto": "23 dic: doble crimen a tiros en una vivienda de Bastión Popular (norte de Guayaquil), sin detenidos. Estado de excepción (Decreto 558) vigente, sin toque de queda; Nochebuena con alto movimiento en vías y muelles."
+      "texto": "Nochebuena: 2 muertos y 1 herido en ataques armados en Salinas y La Libertad (Santa Elena). Estado de excepción (Decreto 558) vigente en 7 provincias, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -578,10 +578,10 @@
         "chonekillers"
       ],
       "disputa": false,
-      "fecha": "2026-12-15",
-      "detalle": "15 dic 2026: dos ataques armados en lavadoras de carros (Liga Cantonal y La Primavera): 1 mujer asesinada y 1 herido; 5 adolescentes aislados. La Policía describe a Latin King y Chone Killers como las estructuras en conflicto en Durán. Principal bastión de los Latin Kings, aliados de Los Lobos. Chone Killers fragmentado en varias facciones. 227 homicidios de enero a agosto de 2026.",
-      "fuente": "Extra, 16 dic 2026",
-      "url": "https://www.extra.ec/noticia/ecuador/duran-cinco-menores-aislados-hechos-violentos-asesinato-171015.html"
+      "fecha": "2026-12-24",
+      "detalle": "24 dic 2026: el operativo Apolo 45 (Guayaquil y Durán) golpeó células de Chone Killers, banda que según la fuente opera sobre todo en Durán y el sur de Guayaquil; 16 aprehendidos y 12 armas en 30 allanamientos. Antecedente: 15 dic 2026: dos ataques armados en lavadoras de carros (Liga Cantonal y La Primavera): 1 mujer asesinada y 1 herido; 5 adolescentes aislados. La Policía describe a Latin King y Chone Killers como las estructuras en conflicto en Durán. Principal bastión de los Latin Kings, aliados de Los Lobos. Chone Killers fragmentado en varias facciones. 227 homicidios de enero a agosto de 2026.",
+      "fuente": "Alert Manta, 24 dic 2026",
+      "url": "https://alertmanta.com/noticias/operativo-apolo-45-guayaquil-duran-16-aprehendidos-12-armas-chone-killers-freddy-krueger"
     },
     {
       "id": "arbolito",
@@ -6816,6 +6816,41 @@
       "detalle": "Prisión preventiva para un procesado por el asesinato de 5 personas halladas atadas y baleadas dentro de un vehículo en el Suburbio (30 ago 2026). Fue capturado el 10 dic con orden de detención; cámaras municipales lo registraron abandonando el carro. Instrucción fiscal de 90 días.",
       "fuente": "Primicias, 23 dic 2026",
       "url": "https://www.primicias.ec/sucesos/guayaquil-prision-preventiva-alias-federico-asesinato-cuerpos-vehiculo-suburbio-140165/"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Guayaquil (distritos Esteros, Sur, Portete, Nueva Prosperina, Ceibos, 9 de Octubre y Modelo) y Durán",
+      "lat": -2.19,
+      "lon": -79.9,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional (Zona 8) / Ministerio del Interior",
+      "detalle": "Operativo Apolo 45: 30 allanamientos simultáneos en vísperas del feriado dejaron 16 aprehendidos (9 con antecedentes por drogas, tentativa de asesinato y tenencia ilegal de armas), 12 armas de fuego, 50 municiones, 244 fundas de marihuana, cápsulas de cocaína, 6 cámaras de videovigilancia, 3.000 unidades de pirotecnia y 23 vehículos robados recuperados (7 autos, 16 motos). Golpe a cinco organizaciones: Tiguerones Igualitos, Los Lobos, Mafia 18, Freddy Krueger y Chone Killers.",
+      "fuente": "El Hoy / Alert Manta / Ecuavisa, 24 dic 2026",
+      "url": "https://www.ecuavisa.com/seguridad/operativo-apolo-16-detenidos-12-armas-incautadas-guayaquil-20261224-0030.html",
+      "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Barrio 25 de Septiembre, cantón La Libertad (Santa Elena)",
+      "lat": -2.233,
+      "lon": -80.905,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional (Subzona Santa Elena)",
+      "detalle": "En la noche previa a Navidad, un hombre de 23 años fue atacado a tiros por dos sujetos armados; según la Policía el ataque fue dirigido y la víctima tenía amenazas de muerte. Sin detenidos.",
+      "fuente": "Extra, 24 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/dos-personas-asesinadas-ataques-armados-visperas-navidad-santa-elena-171856.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Cantón Salinas (Santa Elena), sector no precisado",
+      "lat": -2.214,
+      "lon": -80.958,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional (Subzona Santa Elena)",
+      "detalle": "Ataque armado en vísperas de Navidad: un hombre de 22 años murió y un joven de 18 resultó herido (bajo resguardo policial en el hospital de Salinas). Sin detenidos.",
+      "fuente": "Extra, 24 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/dos-personas-asesinadas-ataques-armados-visperas-navidad-santa-elena-171856.html",
+      "general": true
     }
   ],
   "zonas_criticas": [
@@ -6904,5 +6939,5 @@
       "url": "https://www.elcomercio.com/actualidad/negocios/robos-camaroneras-productores-inseguridad-embarcaciones/"
     }
   ],
-  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa, TC Televisión, ECU 911"
+  "fuentes": "Policía Nacional, Fuerzas Armadas, Armada del Ecuador, Ministerio del Interior, SNGR, Cámara Nacional de Acuacultura, Primicias, El Universo, El Diario, El Comercio, Extra, Vistazo, Metro Ecuador, Expreso, El Mercurio, Teleamazonas, AFP, La República, El Telégrafo, Notimundo, KCH FM, Fiscalía General del Estado, Infobae, Diario Correo, Centro TV, EFE, Radio Naval, La Primera Estación, Ecuador 221, Reuters, Radio Pichincha, ALDIA, Machala Móvil, La Prensa, TC Televisión, ECU 911, El Hoy, Alert Manta, Ecuavisa"
 }
