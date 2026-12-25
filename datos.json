@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-25T06:00:00-05:00",
-  "actualizado_texto": "viernes 25 dic 2026, 06:00",
+  "actualizado": "2026-12-25T18:00:00-05:00",
+  "actualizado_texto": "viernes 25 dic 2026, 18:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: sin hechos nuevos al 25 dic (06:00). 15 dic: asesinada a tiros la teniente política de Taura y Jesús María (recinto Rosa Elvira, límite Durán–Naranjal), sin detenidos. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura en el feriado."
+      "texto": "Taura: sin hechos nuevos al 25 dic (18:00). 15 dic: asesinada a tiros la teniente política de Taura y Jesús María (recinto Rosa Elvira, límite Durán–Naranjal), sin detenidos. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura en el feriado."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 25 dic (06:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima). 11 dic: secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 25 dic (18:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima). 11 dic: secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 25 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje hasta el 26 dic y feriado: reforzar vigilancia nocturna en esteros y muelles."
+      "texto": "Puná: sin hechos delictivos nuevos al 25 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje hasta el 26 dic y feriado: reforzar vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 25 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Lluvias y aguaje: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 25 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Lluvias y aguaje: vigilar esteros y accesos."
     },
     {
       "tipo": "operativo",
-      "texto": "24 dic: operativo Apolo 45 en Guayaquil y Durán, 30 allanamientos, 16 aprehendidos, 12 armas y 23 vehículos robados recuperados; golpe a Chone Killers, Freddy Krueger, Tiguerones Igualitos, Lobos y Mafia 18."
+      "texto": "24 dic: Apolo 45 en Guayaquil y Durán (16 aprehendidos, 12 armas). Manabí: liberada la adolescente secuestrada en Portoviejo; 14 aprehendidos en Portoviejo, Manta y Montecristi."
     },
     {
       "tipo": "alta",
-      "texto": "Nochebuena: 2 muertos y 1 herido en ataques armados en Salinas y La Libertad (Santa Elena). Estado de excepción (Decreto 558) vigente en 7 provincias, sin toque de queda."
+      "texto": "Navidad: 2 asesinatos en el noroeste de Guayaquil (mercado Casuarina y Colinas de la Florida) y alerta de explosivos en El Cisne; 2 muertos en Salinas y La Libertad en Nochebuena. Estado de excepción vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6851,6 +6851,51 @@
       "fuente": "Extra, 24 dic 2026",
       "url": "https://www.extra.ec/noticia/ecuador/dos-personas-asesinadas-ataques-armados-visperas-navidad-santa-elena-171856.html",
       "general": true
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Exterior del mercado municipal Casuarina, noroeste de Guayaquil (Distrito Nueva Prosperina)",
+      "lat": -2.118,
+      "lon": -79.955,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional",
+      "detalle": "Nochebuena, hacia las 14:00: un comerciante fue asesinado a tiros frente a la puerta 8 del mercado, a pocos metros de una UPC. Moradores atribuyen la ola de violencia a disputas entre bandas, sin vínculo confirmado. Sin detenidos.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/navidad-violenta-guayaquil-hombre-asesinado-frente-mercado-casuarina-171910.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Colinas de la Florida, noroeste de Guayaquil (Distrito Nueva Prosperina)",
+      "lat": -2.112,
+      "lon": -79.958,
+      "fecha": "2026-12-25",
+      "quien": "Policía Nacional, Criminalística, Dinased, ECU 911",
+      "detalle": "Mañana de Navidad: un hombre fue baleado varias veces y murió pese a la atención de paramédicos; la ambulancia habría tardado unos 50 minutos. 10 indicios balísticos. Sin banda identificada ni detenidos.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/navidad-violenta-guayaquil-asesinan-hombre-colinas-florida-171921.html"
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Sector El Cisne, suroeste de Guayaquil",
+      "lat": -2.214,
+      "lon": -79.92,
+      "fecha": "2026-12-25",
+      "quien": "Policía Nacional (GIR)",
+      "detalle": "Alerta por posibles explosivos en una vivienda: la zona fue aislada y evacuada durante unas 2 horas; 1 detenido. Se verifica si las cajas son camaretas o explosivos tipo 'tumbacasas' usados en extorsiones. Sin banda nombrada.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/guayaquil/adulto-mayor-78-anos-detenido-operativo-presuntos-explosivos-171944.html",
+      "general": true
+    },
+    {
+      "tipo": "operativo",
+      "lugar": "Portoviejo, Manta y Montecristi (Manabí)",
+      "lat": -1.055,
+      "lon": -80.454,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional (Unase), Ministerio del Interior",
+      "detalle": "Operaciones Libertad 1314 y 1329: liberada el 23 dic la adolescente secuestrada con su hermano el 1 dic en Portoviejo (pedían USD 1 millón; el hermano fue rescatado el 7 dic en Manta). 14 aprehendidos (1 adolescente) en Portoviejo, Manta, Montecristi, La Maná y Quito; 3 armas, 21 municiones, 16 celulares y 30 envolturas de droga. Se buscan 2 cabecillas en el exterior. Sin banda nombrada.",
+      "fuente": "Vistazo, 24 dic 2026",
+      "url": "https://www.vistazo.com/seguridad/2026-12-24-liberan-adolescente-secuestrada-junto-hermano-portoviejo-14-aprehendidos-KL11382877"
     }
   ],
   "zonas_criticas": [
