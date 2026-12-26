@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-25T18:00:00-05:00",
-  "actualizado_texto": "viernes 25 dic 2026, 18:00",
+  "actualizado": "2026-12-26T06:00:00-05:00",
+  "actualizado_texto": "sábado 26 dic 2026, 06:00",
   "alertas": [
     {
       "tipo": "critica",
-      "texto": "Taura: sin hechos nuevos al 25 dic (18:00). 15 dic: asesinada a tiros la teniente política de Taura y Jesús María (recinto Rosa Elvira, límite Durán–Naranjal), sin detenidos. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura en el feriado."
+      "texto": "Taura: sin hechos nuevos al 26 dic (06:00). 15 dic: asesinada a tiros la teniente política de Taura y Jesús María (recinto Rosa Elvira), sin detenidos. 11 dic: balacera Policía–secuestradores en San Gerardo (3 rescatados). Reforzar custodia de traslados por la vía a Taura tras el feriado."
     },
     {
       "tipo": "alta",
-      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 25 dic (18:00). 22 dic: 18 detenidos de Los Águilas que asaltaban contenedores en la vía a Daule y el Km 26 (Virgen de Fátima). 11 dic: secuestro de 3 personas desde el redondel de Virgen de Fátima hacia Taura."
+      "texto": "Yaguachi / Km 26: sin hechos nuevos en el cantón al 26 dic (06:00). 22 dic: 18 detenidos de Los Águilas por asaltos a contenedores (incluye Km 26 / Virgen de Fátima). 3 dic: Libertad 1300, 12 aprehendidos por secuestros extorsivos de viajeros llevados al Km 26."
     },
     {
       "tipo": "camaronera",
-      "texto": "Puná: sin hechos delictivos nuevos al 25 dic (18:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Aguaje hasta el 26 dic y feriado: reforzar vigilancia nocturna en esteros y muelles."
+      "texto": "Puná: sin hechos delictivos nuevos al 26 dic (06:00). Último: noche del 16 nov, detonaciones e incendio de lanchas en el atracadero de Barrio Lindo. Fin del aguaje y lluvias fuertes previstas: mantener vigilancia nocturna en esteros y muelles."
     },
     {
       "tipo": "camaronera",
-      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 25 dic (18:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Lluvias y aguaje: vigilar esteros y accesos."
+      "texto": "Sabana Grande / Progreso: sin hechos nuevos al 26 dic (06:00). Último: 17 dic, operativo militar en la Bajada de Progreso con 2 aprehendidos y 27 envolturas de droga. Alerta de lluvias fuertes en la Costa: vigilar esteros y accesos."
+    },
+    {
+      "tipo": "alta",
+      "texto": "Navidad: 4 asesinatos en El Oro (El Guabo y Pasaje, más un caso en Huaquillas), 1 en el centro de Manta y 2 en el noroeste de Guayaquil; alerta de explosivos en El Cisne."
     },
     {
       "tipo": "operativo",
-      "texto": "24 dic: Apolo 45 en Guayaquil y Durán (16 aprehendidos, 12 armas). Manabí: liberada la adolescente secuestrada en Portoviejo; 14 aprehendidos en Portoviejo, Manta y Montecristi."
-    },
-    {
-      "tipo": "alta",
-      "texto": "Navidad: 2 asesinatos en el noroeste de Guayaquil (mercado Casuarina y Colinas de la Florida) y alerta de explosivos en El Cisne; 2 muertos en Salinas y La Libertad en Nochebuena. Estado de excepción vigente, sin toque de queda."
+      "texto": "24 dic: Apolo 45 en Guayaquil y Durán (16 aprehendidos, 12 armas). Estado de excepción vigente, sin toque de queda."
     }
   ],
   "toque_de_queda": null,
@@ -6896,6 +6896,50 @@
       "detalle": "Operaciones Libertad 1314 y 1329: liberada el 23 dic la adolescente secuestrada con su hermano el 1 dic en Portoviejo (pedían USD 1 millón; el hermano fue rescatado el 7 dic en Manta). 14 aprehendidos (1 adolescente) en Portoviejo, Manta, Montecristi, La Maná y Quito; 3 armas, 21 municiones, 16 celulares y 30 envolturas de droga. Se buscan 2 cabecillas en el exterior. Sin banda nombrada.",
       "fuente": "Vistazo, 24 dic 2026",
       "url": "https://www.vistazo.com/seguridad/2026-12-24-liberan-adolescente-secuestrada-junto-hermano-portoviejo-14-aprehendidos-KL11382877"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Vía a la parroquia Barbones, cerca del sector Parlamento, cantón El Guabo (El Oro)",
+      "lat": -3.19,
+      "lon": -79.86,
+      "fecha": "2026-12-24",
+      "quien": "Policía Nacional, ECU 911, Dirección de Muertes Violentas",
+      "detalle": "Nochebuena, hacia las 21:30: un adolescente de 17 años fue asesinado a tiros frente a una tienda. Sin banda identificada ni detenidos.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/violencia-oro-cuatro-personas-asesinadas-navidad-171927.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector Valeriano Naula, cantón Pasaje (El Oro)",
+      "lat": -3.33,
+      "lon": -79.81,
+      "fecha": "2026-12-25",
+      "quien": "Policía Nacional, Criminalística, Dirección de Muertes Violentas",
+      "detalle": "Hacia las 02:00 de Navidad, un hombre de 30 años fue hallado muerto a tiros sobre su motocicleta. Indicios balísticos recogidos; móvil y vínculos con bandas sin establecer. Sin detenidos.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/violencia-oro-cuatro-personas-asesinadas-navidad-171927.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Sector La Guabita, parroquia Buenavista, cantón Pasaje (El Oro)",
+      "lat": -3.3,
+      "lon": -79.77,
+      "fecha": "2026-12-25",
+      "quien": "Policía Nacional, Criminalística",
+      "detalle": "Navidad: ataque armado dejó un hombre de 29 años muerto y una mujer de 30 herida de bala en la cabeza (trasladada a Machala). Sin banda identificada ni detenidos. En total, El Oro registró 4 muertes violentas en la noche de Navidad.",
+      "fuente": "Extra, 25 dic 2026",
+      "url": "https://www.extra.ec/noticia/ecuador/violencia-oro-cuatro-personas-asesinadas-navidad-171927.html"
+    },
+    {
+      "tipo": "ataque",
+      "lugar": "Calle 11, cerca del Mercado Central, centro de Manta (Manabí)",
+      "lat": -0.952,
+      "lon": -80.722,
+      "fecha": "2026-12-25",
+      "quien": "Policía Nacional",
+      "detalle": "Viernes de Navidad: un hombre de 36 años fue baleado varias veces en una calle comercial y murió en una clínica. Sin detenidos ni banda identificada; el distrito suma 478 muertes violentas en 2026 según el medio.",
+      "fuente": "El Diario, 25 dic 2026",
+      "url": "https://www.eldiario.ec/seguridad/gabriel-franco-fue-asesinado-en-el-centro-de-manta-durante-navidad-25122026/"
     }
   ],
   "zonas_criticas": [
